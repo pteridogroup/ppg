@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Docker wrapper: builds the image on first use, then runs lookup.js in it.
+# Same arguments as lookup.js; use "-" to read IDs from stdin. Only the container's
+# network access is needed (no volumes are mounted).
+# The image tag is a hash of lookup.js and the Dockerfile, so an edited script gets a
+# fresh image instead of silently running an old copy.
+set -euo pipefail
+DIR="$(dirname "$(readlink -f "$0")")"
+HASH="$(cat "$DIR/lookup.js" "$DIR/Dockerfile" | sha256sum | cut -c1-12)"
+IMAGE="${RHAKHIS_IMAGE:-rhakhis-lookup:$HASH}"
+docker image inspect "$IMAGE" >/dev/null 2>&1 || docker build -q -t "$IMAGE" -f "$DIR/Dockerfile" "$DIR" >&2
+exec docker run --rm -i --init --ipc=host "$IMAGE" "$@"
