@@ -13,3 +13,6 @@ data/*
 
 /.quarto/
 /.vscode/
+/logs/
+
+**/*.quarto_ipynb
