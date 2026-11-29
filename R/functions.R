@@ -59,8 +59,9 @@ load_ppg_from_wfo <- function(wfo_backbone_zip) {
 #'
 #' Stops with a descriptive error if any row has an `acceptedNameUsageID`
 #' identical to its own `taxonID`. Such rows are errors in Rhakhis that must be
-#' fixed there. Runs after the known export errors are corrected
-#' (export_fixes).
+#' fixed there. Runs after the known export errors are corrected (export_fixes)
+#' and the live Rhakhis patch is applied, so an error fixed in live Rhakhis is
+#' already gone.
 #'
 #' @param ppg A data frame of PPG data with Darwin Core columns.
 #'
@@ -95,8 +96,8 @@ check_self_accepted <- function(ppg) {
 #' Tidy Raw PPG Data (No Validation)
 #'
 #' Removes duplicates, selects the PPG columns and standardizes values. Does not
-#' check the result (see validate_ppg()), so known export errors can be
-#' corrected first.
+#' check the result, so it also works on an export that has errors (used by
+#' the Rhakhis patch skill to rebuild the table the pipeline would see).
 #'
 #' @param ppg_raw A data frame containing raw PPG taxonomic data, typically
 #'   produced by load_ppg_from_wfo().
@@ -151,7 +152,8 @@ tidy_ppg <- function(ppg_raw) {
 #' Known Errors in the Rhakhis Export, and Their Corrections
 #'
 #' Records that the Rhakhis export (_uber.zip) gets wrong although live
-#' Rhakhis has them right, so that waiting for a new export doesn't fix them.
+#' Rhakhis has them right, so that neither waiting for a new export nor the
+#' live Rhakhis patch (which only fetches recently edited records) fixes them.
 #' One row per field: `export_value` is the wrong value in the export,
 #' `fixed_value` the value in live Rhakhis. Report each to the Rhakhis
 #' maintainers, and remove its rows once the export is fixed
@@ -239,19 +241,27 @@ validate_ppg <- function(ppg) {
   )
 }
 
-#' Check and Validate PPG Taxonomic Data
+#' Patch, Check and Validate PPG Taxonomic Data
 #'
-#' Checks the tidied and corrected export for taxa that are their own
-#' accepted name and validates it according to Darwin Core standards.
+#' Applies the live Rhakhis patch (if any) to the tidied and corrected export,
+#' then checks for taxa that are their own accepted name and validates the
+#' result according to Darwin Core standards.
 #'
 #' @param ppg_export Tidied PPG data with known export errors corrected:
 #'   `fix_export_errors(tidy_ppg(load_ppg_from_wfo(...)))`.
+#' @param patch Optional Rhakhis patch (see the `rhakhis-patch` skill and
+#'   apply_ppg_patch() in R/functions_patch.R, which must be sourced). `NULL`
+#'   (default) for none.
 #'
 #' @return A cleaned and validated data frame of PPG taxonomic records,
 #'   suitable for downstream analysis.
 #'
-clean_ppg <- function(ppg_export) {
-  ppg_export |>
+clean_ppg <- function(ppg_export, patch = NULL) {
+  ppg <- ppg_export
+  if (!is.null(patch)) {
+    ppg <- apply_ppg_patch(ppg, patch)
+  }
+  ppg |>
     # Give a clear error for self-referencing accepted names before the
     # generic dwctaxon validation
     check_self_accepted() |>

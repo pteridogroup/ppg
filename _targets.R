@@ -1,5 +1,6 @@
 source("R/packages.R")
 source("R/functions.R")
+source("R/functions_patch.R")
 
 # Need to increase download timeout for WFO data
 timeout_old <- getOption("timeout")
@@ -24,7 +25,19 @@ tar_plan(
   # Tidy, and correct known errors in the export (export_fixes in
   # R/functions.R; warns when a fix is no longer needed)
   ppg_export = fix_export_errors(tidy_ppg(ppg_raw)),
-  ppg = clean_ppg(ppg_export),
+  # Patch: live Rhakhis edits not yet in the export (which lags by days).
+  # Queries Rhakhis read-only on every run; see .claude/skills/rhakhis-patch
+  tar_target(
+    rhakhis_patch,
+    make_rhakhis_patch(ppg_export),
+    cue = tar_cue(mode = "always")
+  ),
+  # Record the patch (data/rhakhis_patch/) so it is reviewed and committed
+  tar_file(
+    rhakhis_patch_files,
+    write_rhakhis_patch(rhakhis_patch, "data/rhakhis_patch")
+  ),
+  ppg = clean_ppg(ppg_export, patch = rhakhis_patch$patch),
   # Make family-level tree ---
   phy_family = make_family_tree(),
   # Get families in 'phylogenetic' order
@@ -54,7 +67,9 @@ tar_plan(
     ppg_csv,
     write_csv_tar(ppg, "data/ppg.csv")
   ),
-  # Commit and push ppg_md and ppg_csv if modified
-  ppg_data_status = check_git_status(c(ppg_md, ppg_csv)),
+  # Commit and push the data files if modified
+  ppg_data_status = check_git_status(
+    c(ppg_md, ppg_csv, rhakhis_patch_files)
+  ),
   last_commit = commit_and_push(ppg_data_status$modified_files)
 )

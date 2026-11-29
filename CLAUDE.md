@@ -65,3 +65,13 @@ diffs `data/ppg.csv` against the last version tag by `taxonID`, summarizes
 additions/removals/taxonomic-status flips/other field changes, and
 recommends which part of the version number to bump. Invoke it whenever
 asked to summarize changes since the last release or draft release notes.
+
+## Rhakhis patch (live edits ahead of the export)
+
+The `_uber.zip` export the pipeline downloads lags live Rhakhis by days, so
+on every run the pipeline also queries live Rhakhis (read-only) for recent
+edits and applies them as a patch (targets `rhakhis_patch`,
+`rhakhis_patch_files`, `ppg`; output in `data/rhakhis_patch/`). See the
+`rhakhis-patch` skill (`.claude/skills/rhakhis-patch/SKILL.md`). Live lookups
+of single names go through the read-only `rhakhis` skill
+(`.claude/skills/rhakhis/`).

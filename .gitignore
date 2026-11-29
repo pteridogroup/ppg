@@ -9,6 +9,7 @@ cron-log*
 data/*
 !data/ppg.csv
 !data/ppg.md
+!data/rhakhis_patch/
 
 /.quarto/
 /.vscode/
