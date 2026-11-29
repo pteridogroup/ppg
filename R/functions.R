@@ -58,9 +58,9 @@ load_ppg_from_wfo <- function(wfo_backbone_zip) {
 #' Check for Taxa That Are Their Own Accepted Name
 #'
 #' Stops with a descriptive error if any row has an `acceptedNameUsageID`
-#' identical to its own `taxonID`. The data come from the live Rhakhis export,
-#' so such rows are errors in Rhakhis that must be fixed there (not patched
-#' in this pipeline).
+#' identical to its own `taxonID`. Such rows are errors in Rhakhis that must be
+#' fixed there. Runs after the known export errors are corrected
+#' (export_fixes).
 #'
 #' @param ppg A data frame of PPG data with Darwin Core columns.
 #'
@@ -92,20 +92,17 @@ check_self_accepted <- function(ppg) {
   )
 }
 
-#' Clean and Validate PPG Taxonomic Data
+#' Tidy Raw PPG Data (No Validation)
 #'
-#' This function processes raw PPG (Pteridophyte Phylogeny Group) taxonomic
-#' data by removing duplicates, selecting relevant columns, standardizing
-#' values, and validating the resulting data frame according to Darwin Core
-#' standards.
+#' Removes duplicates, selects the PPG columns and standardizes values. Does not
+#' check the result (see validate_ppg()), so known export errors can be
+#' corrected first.
 #'
 #' @param ppg_raw A data frame containing raw PPG taxonomic data, typically
 #'   produced by load_ppg_from_wfo().
 #'
-#' @return A cleaned and validated data frame of PPG taxonomic records,
-#'   suitable for downstream analysis.
-#'
-clean_ppg <- function(ppg_raw) {
+#' @return A tidied data frame with the PPG (Darwin Core) columns.
+tidy_ppg <- function(ppg_raw) {
   ppg_raw |>
     mutate(
       keep = case_when(
@@ -148,29 +145,117 @@ clean_ppg <- function(ppg_raw) {
         .default = taxonomicStatus
       ),
       nomenclaturalStatus = str_to_lower(nomenclaturalStatus)
-    ) |>
+    )
+}
+
+#' Known Errors in the Rhakhis Export, and Their Corrections
+#'
+#' Records that the Rhakhis export (_uber.zip) gets wrong although live
+#' Rhakhis has them right, so that waiting for a new export doesn't fix them.
+#' One row per field: `export_value` is the wrong value in the export,
+#' `fixed_value` the value in live Rhakhis. Report each to the Rhakhis
+#' maintainers, and remove its rows once the export is fixed
+#' (fix_export_errors() warns when a fix no longer matches the export).
+export_fixes <- tibble::tribble(
+  ~taxonID, ~field, ~export_value, ~fixed_value,
+  # Matoniales: exported as a synonym of itself with no parent (seen in the
+  # exports of 2026-11-21 and 2026-11-28); accepted under Polypodiidae in
+  # live Rhakhis (checked 2026-11-29)
+  "wfo-9000000318", "taxonomicStatus", "synonym", "accepted",
+  "wfo-9000000318", "acceptedNameUsageID", "wfo-9000000318", NA,
+  "wfo-9000000318", "parentNameUsageID", NA, "wfo-4100003344"
+)
+
+#' Correct Known Errors in the Rhakhis Export
+#'
+#' Applies `fixes` (see `export_fixes`) to the tidied export. The fixes for a
+#' taxon are applied only if every one of its fields still has the wrong
+#' `export_value`; otherwise none are applied and a warning says the fix
+#' looks out of date (the export was probably corrected, so the rows can be
+#' removed from `export_fixes`). Each applied fix is reported with a message.
+#'
+#' @param ppg Tidied PPG data (tidy_ppg()).
+#' @param fixes Tibble with columns taxonID, field, export_value, fixed_value.
+#'
+#' @return `ppg` with the fixes applied.
+fix_export_errors <- function(ppg, fixes = export_fixes) {
+  same <- function(a, b) (is.na(a) & is.na(b)) | (!is.na(a) & !is.na(b) & a == b)
+  for (id in unique(fixes$taxonID)) {
+    fx <- fixes[fixes$taxonID == id, ]
+    row <- match(id, ppg$taxonID)
+    current <- if (is.na(row)) {
+      rep(NA_character_, nrow(fx))
+    } else {
+      vapply(fx$field, function(f) as.character(ppg[[f]][row]), character(1))
+    }
+    if (is.na(row) || !all(same(current, fx$export_value))) {
+      warning(
+        "Export fix for ", id, " not applied: the export no longer has the ",
+        "known wrong values (", paste0(fx$field, " = ", current, collapse = ", "),
+        "). If the export is now correct, remove the fix from export_fixes ",
+        "in R/functions.R.",
+        call. = FALSE
+      )
+      next
+    }
+    for (i in seq_len(nrow(fx))) {
+      ppg[[fx$field[i]]][row] <- fx$fixed_value[i]
+    }
+    message(
+      "Corrected known export error for ", id, " ", ppg$scientificName[row],
+      ": ", paste0(fx$field, " -> ", fx$fixed_value, collapse = ", ")
+    )
+  }
+  ppg
+}
+
+#' Validate PPG Taxonomic Data
+#'
+#' Validates a PPG data frame according to Darwin Core standards, with the
+#' settings used for the PPG database.
+#'
+#' @param ppg A data frame of PPG data, e.g. from tidy_ppg().
+#'
+#' @return `ppg`, if valid; otherwise an error.
+validate_ppg <- function(ppg) {
+  dwctaxon::dct_validate(
+    ppg,
+    valid_tax_status = "accepted, synonym, unchecked, variant",
+    extra_cols = "created",
+    check_taxon_id = TRUE,
+    check_tax_status = TRUE,
+    check_mapping_accepted = TRUE,
+    check_mapping_parent = TRUE,
+    check_mapping_accepted_status = TRUE,
+
+    # Don't check basionyms for now
+    check_mapping_original = FALSE,
+
+    # Enable when https://github.com/ropensci/dwctaxon/issues/118 is fixed
+    check_sci_name = FALSE,
+    check_status_diff = FALSE,
+
+    check_col_names = TRUE
+  )
+}
+
+#' Check and Validate PPG Taxonomic Data
+#'
+#' Checks the tidied and corrected export for taxa that are their own
+#' accepted name and validates it according to Darwin Core standards.
+#'
+#' @param ppg_export Tidied PPG data with known export errors corrected:
+#'   `fix_export_errors(tidy_ppg(load_ppg_from_wfo(...)))`.
+#'
+#' @return A cleaned and validated data frame of PPG taxonomic records,
+#'   suitable for downstream analysis.
+#'
+clean_ppg <- function(ppg_export) {
+  ppg_export |>
     # Give a clear error for self-referencing accepted names before the
     # generic dwctaxon validation
     check_self_accepted() |>
-    # Validate
-    dwctaxon::dct_validate(
-      valid_tax_status = "accepted, synonym, unchecked, variant",
-      extra_cols = "created",
-      check_taxon_id = TRUE,
-      check_tax_status = TRUE,
-      check_mapping_accepted = TRUE,
-      check_mapping_parent = TRUE,
-      check_mapping_accepted_status = TRUE,
-
-      # Don't check basionyms for now
-      check_mapping_original = FALSE,
-
-      # Enable when https://github.com/ropensci/dwctaxon/issues/118 is fixed
-      check_sci_name = FALSE,
-      check_status_diff = FALSE,
-
-      check_col_names = TRUE
-    )
+    validate_ppg()
 }
 
 #' Get Ladderized Tip Labels from a Phylogenetic Tree

@@ -21,7 +21,10 @@ tar_plan(
   ),
   # Load and clean PPG data ----
   ppg_raw = load_ppg_from_wfo(wfo_backbone_zip),
-  ppg = clean_ppg(ppg_raw),
+  # Tidy, and correct known errors in the export (export_fixes in
+  # R/functions.R; warns when a fix is no longer needed)
+  ppg_export = fix_export_errors(tidy_ppg(ppg_raw)),
+  ppg = clean_ppg(ppg_export),
   # Make family-level tree ---
   phy_family = make_family_tree(),
   # Get families in 'phylogenetic' order
