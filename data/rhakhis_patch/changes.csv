@@ -1,0 +1,21 @@
+taxonID,scientificName,field,export,rhakhis
+wfo-0001112251,Trichomanes opacum,parentNameUsageID,wfo-3500001693,NA
+wfo-0001112251,Trichomanes opacum,taxonomicStatus,accepted,synonym
+wfo-0001112251,Trichomanes opacum,acceptedNameUsageID,NA,wfo-0001112245
+wfo-0001116350,Trichomanes osmundioides,(record),present,deprecated: dropped
+wfo-0000146144,Maschalosorus mougeotii,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001124361,Trichomanes spicatum,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001124362,Feea spicata,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001124363,Ptilophyllum spicatum,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001124364,Trichomanes platyrachis,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001221312,Trichomanes spicisorum,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001221483,Feea polypodina,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001277345,Hymenostachys osmundoides,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-1000074854,Feea osmundoides,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
+wfo-0001332873,Lycopodium oellgaardii,scientificName,Lycopodium oellgaardii,Lycopodium × oellgaardii
+wfo-1000069946,Urostachys helleri,scientificName,Urostachys helleri,Urostachys × helleri
+wfo-0001269523,Huperzia helleri,scientificName,Huperzia helleri,Huperzia × helleri
+wfo-1000069993,Urostachys sulcinervius,scientificName,Urostachys sulcinervius,Urostachys × sulcinervius
+wfo-1000073849,Huperzia sulcinervia,scientificName,Huperzia sulcinervia,Huperzia × sulcinervia
+wfo-0001108995,Lycopodium helleri,scientificName,Lycopodium helleri,Lycopodium × helleri
+wfo-0001115048,Lycopodium sulcinervium,scientificName,Lycopodium sulcinervium,Lycopodium × sulcinervium
