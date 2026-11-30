@@ -1,4 +1,18 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-1200097211,Ctenitis subconnexa var. subconnexa,NA,variety,wfo-0001117848,valid,NA,accepted,NA,2024-05-03,2026-11-30
+modify,wfo-0001392781,Ctenitis pulverulentum var. heydei,(C.Chr.) Stolze,variety,NA,NA,NA,synonym,wfo-0001039301,2022-04-16,2026-11-30
+modify,wfo-1200097209,Ctenitis kinabaluensis var. kinabaluensis,NA,variety,wfo-0001117845,valid,NA,accepted,NA,2024-05-03,2026-11-30
+modify,wfo-0001416030,Arachniodes simplicior var. major,(Tagawa) Ohwi,variety,NA,valid,J. Jap. Bot. 37: 76 (1962),synonym,wfo-0001125364,2022-04-16,2026-11-30
+modify,wfo-0001034790,Arachniodes holttumii,(Tagawa) Seriz.,species,NA,NA,J. Jap. Bot. 48: 219 (1973),synonym,wfo-0001125364,2022-04-16,2026-11-30
+modify,wfo-0001375314,Lunathyrium petersenii var. yakusimense,(H.Itô) Seriz.,variety,NA,NA,Sci. Rep. Takao Mus. Nat. Hist. 5: 21 (1973),synonym,wfo-0001375192,2022-04-16,2026-11-30
+modify,wfo-0001375192,Deparia petersenii var. yakusimensis,(H.Itô) M.Kato,variety,wfo-0001114366,valid,"J. Fac. Sci. Univ. Tokyo, Sect. 3, Bot. 13(4): 424 (1984)",accepted,NA,2022-04-16,2026-11-30
+modify,wfo-0001320681,Deparia conilii f. yakusimensis,(H.Itô) Nakaike,form,NA,NA,New Fl. Jap. Pterid. 840 (1992),synonym,wfo-0001375192,2022-04-16,2026-11-30
+modify,wfo-0001114385,Diplazium grammitoides f. yakusimense,H.Itô,form,NA,NA,J. Jap. Bot. 12: 624 1937,synonym,wfo-0001375192,2022-04-16,2026-11-30
+modify,wfo-1200130725,Arachniodes rhomboidea var. yakusimensis,(H.Ito) W.C.Shieh,variety,NA,valid,Fl. Taiwan 1: 365 (1975),synonym,wfo-0001114731,2026-11-10,2026-11-30
+drop,wfo-1000075048,Phlegmariurus portoricensis,(Underw. & F.E.Lloyd) comb. ined.,species,wfo-4000029272,valid,NA,accepted,NA,2024-09-16,2026-11-26
+modify,wfo-0001108742,Urostachys portoricensis,Herter,species,NA,NA,Repert. Spec. Nov. Regni Veg. 19: 163 (1923),synonym,wfo-0001039348,2022-04-16,2026-11-29
+modify,wfo-0001109004,Lycopodium portoricense,Underw. & F.E.Lloyd,species,NA,NA,Bull. Torrey Bot. Club 33: 108 (1906),synonym,wfo-0001039348,2022-04-16,2026-11-29
+modify,wfo-0001116231,Lycopodium tortile,Christ,species,NA,NA,"Bull. Soc. Bot. Genève ser. 2, 1: 235 (1909)",synonym,wfo-0001039348,2022-04-16,2026-11-29
 modify,wfo-0001112251,Trichomanes opacum,Bosch,species,NA,valid,Ned. Kruidk. Arch. 5(2): 175,synonym,wfo-0001112245,2022-04-16,2026-11-28
 drop,wfo-0001116350,Trichomanes osmundioides,DC. ex Poir.,species,wfo-4100006932,valid,Encycl. [J. Lamarck & al.] 8: 65 (1808),accepted,NA,2022-04-16,2026-10-23
 modify,wfo-0000146144,Maschalosorus mougeotii,Bosch,species,NA,NA,Verslagen Meded. Afd. Natuurk. Kon. Akad. Wetensch. 11: 320 (1861),synonym,wfo-0000146580,2022-04-16,2026-11-28

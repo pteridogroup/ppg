@@ -1,4 +1,25 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-1200097211,Ctenitis subconnexa var. subconnexa,parentNameUsageID,NA,wfo-0001117848
+wfo-1200097211,Ctenitis subconnexa var. subconnexa,nomenclaturalStatus,NA,valid
+wfo-1200097211,Ctenitis subconnexa var. subconnexa,taxonomicStatus,unchecked,accepted
+wfo-0001392781,Ctenitis pulverulentum var. heydei,taxonomicStatus,unchecked,synonym
+wfo-0001392781,Ctenitis pulverulentum var. heydei,acceptedNameUsageID,NA,wfo-0001039301
+wfo-1200097209,Ctenitis kinabaluensis var. kinabaluensis,parentNameUsageID,NA,wfo-0001117845
+wfo-1200097209,Ctenitis kinabaluensis var. kinabaluensis,nomenclaturalStatus,NA,valid
+wfo-1200097209,Ctenitis kinabaluensis var. kinabaluensis,taxonomicStatus,unchecked,accepted
+wfo-0001416030,Arachniodes simplicior var. major,taxonomicStatus,unchecked,synonym
+wfo-0001416030,Arachniodes simplicior var. major,acceptedNameUsageID,NA,wfo-0001125364
+wfo-0001034790,Arachniodes holttumii,acceptedNameUsageID,wfo-0001110707,wfo-0001125364
+wfo-0001375314,Lunathyrium petersenii var. yakusimense,scientificNameAuthorship,(H.Ito) Seriz.,(H.Itô) Seriz.
+wfo-0001375192,Deparia petersenii var. yakusimensis,scientificNameAuthorship,(H.Ito) M.Kato,(H.Itô) M.Kato
+wfo-0001320681,Deparia conilii f. yakusimensis,scientificNameAuthorship,(H.Ito) Nakaike,(H.Itô) Nakaike
+wfo-0001114385,Diplazium grammitoides f. yakusimense,acceptedNameUsageID,wfo-0001114731,wfo-0001375192
+wfo-1200130725,Arachniodes rhomboidea var. yakusimensis,taxonomicStatus,unchecked,synonym
+wfo-1200130725,Arachniodes rhomboidea var. yakusimensis,acceptedNameUsageID,NA,wfo-0001114731
+wfo-1000075048,Phlegmariurus portoricensis,(record),present,deprecated: dropped
+wfo-0001108742,Urostachys portoricensis,acceptedNameUsageID,wfo-1000075048,wfo-0001039348
+wfo-0001109004,Lycopodium portoricense,acceptedNameUsageID,wfo-1000075048,wfo-0001039348
+wfo-0001116231,Lycopodium tortile,acceptedNameUsageID,wfo-1000075048,wfo-0001039348
 wfo-0001112251,Trichomanes opacum,parentNameUsageID,wfo-3500001693,NA
 wfo-0001112251,Trichomanes opacum,taxonomicStatus,accepted,synonym
 wfo-0001112251,Trichomanes opacum,acceptedNameUsageID,NA,wfo-0001112245
