@@ -297,18 +297,7 @@ make_family_tree <- function() {
   taxonomy <- ftol_taxonomy |>
     # Subset to only species in tree
     filter(species %in% phy$tip.label) |>
-    select(species, family) |>
-    # Make corrections for new families
-    mutate(
-      family = case_when(
-        str_detect(species, "Arthropteris") ~ "Arthropteridaceae",
-        str_detect(species, "Draconopteris") ~ "Pteridryaceae",
-        str_detect(species, "Malaifilix") ~ "Pteridryaceae",
-        str_detect(species, "Polydictyum") ~ "Pteridryaceae",
-        str_detect(species, "Pteridrys") ~ "Pteridryaceae",
-        .default = family
-      )
-    )
+    select(species, family)
 
   # Analyze monophyly of each family
   family_mono_test <- MonoPhy::AssessMonophyly(

@@ -2063,7 +2063,7 @@
     },
     "ftolr": {
       "Package": "ftolr",
-      "Version": "1.7.0",
+      "Version": "1.10.0",
       "Source": "GitHub",
       "Title": "Data for the Fern Tree of Life (FTOL)",
       "Authors@R": "person( \"Joel\", \"Nitta\", email = \"joelnitta@gmail.com\",  role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-4719-7472\"))",
@@ -2086,7 +2086,7 @@
         "patrick"
       ],
       "Depends": [
-        "R (>= 2.10)"
+        "R (>= 3.5)"
       ],
       "LazyData": "true",
       "LazyDataCompression": "bzip2",
@@ -2095,11 +2095,10 @@
       "Maintainer": "Joel Nitta <joelnitta@gmail.com>",
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
-      "RemoteRepo": "ftolr",
       "RemoteUsername": "fernphy",
-      "RemotePkgRef": "fernphy/ftolr",
-      "RemoteRef": "HEAD",
-      "RemoteSha": "e6f8e9b2273b3c205562b30cc769045f64113b71"
+      "RemoteRepo": "ftolr",
+      "RemoteRef": "v1.10.0",
+      "RemoteSha": "40e30b0053b9dc956c7a54a301b5bcc6ecc21243"
     },
     "gargle": {
       "Package": "gargle",
