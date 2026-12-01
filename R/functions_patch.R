@@ -47,8 +47,12 @@ rhakhis_to_ppg_row <- function(rec, export_row = NULL) {
   wfo <- rec$wfo
 
   # Name string: Rhakhis gives HTML, and the hybrid sign is a flag on the taxon
+  # (placement), not on the name. A synonym's placement is its accepted
+  # taxon, so the flag only applies to the taxon's own accepted name; the
+  # export likewise writes synonyms of hybrids without the sign
   name <- strip_html(rec$fullNameString)
-  if (isTRUE(tp$isHybrid)) {
+  is_taxon_name <- identical(val(tp$acceptedName$wfo), val(wfo))
+  if (isTRUE(tp$isHybrid) && is_taxon_name) {
     if (identical(rec$rank$name, "species")) {
       name <- stringr::str_replace(name, "^(\\S+) ", "\\1 × ")
     } else {
