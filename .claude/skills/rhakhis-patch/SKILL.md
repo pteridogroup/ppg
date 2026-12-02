@@ -70,8 +70,9 @@ Details worth knowing:
   minute) fill the request cap quickly, which is why the window is no wider. The list covers all of WFO, about 150
   changes a day at 50 per request (measured 2026-11-29), so each day of
   window costs about 3 requests. Hitting `max_pages` stops the run with an
-  error, by design. The cap is 20 (agreed with the user 2026-11-29, about 6
-  days of lag); don't raise it without the user's OK.
+  error, by design. The cap is 40 (raised from 20 with the user's OK on
+  2026-12-02, after 1000+ changes in 5 days of lag hit the old cap); don't
+  raise it without the user's OK.
 - **Scope:** an edited name is in scope if its ID, genus, accepted name or
   parent is in the export. A *new* name is added only if its parent or
   accepted name is in PPG; others go to `review.csv` and are left out.
