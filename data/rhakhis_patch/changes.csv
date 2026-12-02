@@ -1,4 +1,53 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-0001111721,Bolbitis gemmifer,scientificName,Bolbitis gemmifer,Bolbitis gemmifera
+wfo-1200114816,Dryopteris dilatata var. dumetorum,taxonomicStatus,unchecked,synonym
+wfo-1200114816,Dryopteris dilatata var. dumetorum,acceptedNameUsageID,NA,wfo-1200102803
+wfo-1200133897,Dryopteris dilatata var. deltoidea,taxonomicStatus,unchecked,synonym
+wfo-1200133897,Dryopteris dilatata var. deltoidea,acceptedNameUsageID,NA,wfo-1200102803
+wfo-1200102803,Dryopteris dilatata subsp. dilatata,scientificNameAuthorship,(Hoffm.) A.Gray,NA
+wfo-1200114833,Dryopteris dilatata var. chanteriae,taxonomicStatus,unchecked,synonym
+wfo-1200114833,Dryopteris dilatata var. chanteriae,acceptedNameUsageID,NA,wfo-1200102803
+wfo-1200113978,Dryopteris complexa var. occidentalis,taxonomicStatus,unchecked,synonym
+wfo-1200113978,Dryopteris complexa var. occidentalis,acceptedNameUsageID,NA,wfo-0000142762
+wfo-1200097213,Teratophyllum aculeatum var. aculeatum,parentNameUsageID,NA,wfo-0001257046
+wfo-1200097213,Teratophyllum aculeatum var. aculeatum,nomenclaturalStatus,NA,valid
+wfo-1200097213,Teratophyllum aculeatum var. aculeatum,taxonomicStatus,unchecked,accepted
+wfo-1200113976,Dryopteris complexa subsp. convoluta,taxonomicStatus,unchecked,synonym
+wfo-1200113976,Dryopteris complexa subsp. convoluta,acceptedNameUsageID,NA,wfo-0000142762
+wfo-1200114028,Dryopteris complexa var. contorta,taxonomicStatus,unchecked,synonym
+wfo-1200114028,Dryopteris complexa var. contorta,acceptedNameUsageID,NA,wfo-0000142751
+wfo-1200113979,Dryopteris complexa subsp. complanata,taxonomicStatus,unchecked,synonym
+wfo-1200113979,Dryopteris complexa subsp. complanata,acceptedNameUsageID,NA,wfo-0000142750
+wfo-0001386381,Dryopteris clintoniana var. genuina,nomenclaturalStatus,NA,invalid
+wfo-0001386381,Dryopteris clintoniana var. genuina,taxonomicStatus,unchecked,synonym
+wfo-0001386381,Dryopteris clintoniana var. genuina,acceptedNameUsageID,NA,wfo-0001109078
+wfo-0001110100,Dryopteris caudiculatus,taxonomicStatus,unchecked,synonym
+wfo-0001110100,Dryopteris caudiculatus,acceptedNameUsageID,NA,wfo-0000152842
+wfo-0001121301,Lycopodium hygrometicum,taxonomicStatus,unchecked,synonym
+wfo-0001121301,Lycopodium hygrometicum,acceptedNameUsageID,NA,wfo-0001119230
+wfo-1000041574,Lycopodium hygrophilum,parentNameUsageID,NA,wfo-4000022509
+wfo-1000041574,Lycopodium hygrophilum,nomenclaturalStatus,NA,valid
+wfo-1000041574,Lycopodium hygrophilum,taxonomicStatus,synonym,accepted
+wfo-1000041574,Lycopodium hygrophilum,acceptedNameUsageID,wfo-0000748050,NA
+wfo-1200113962,Dryopteris affinis f. dilatata,taxonomicStatus,unchecked,synonym
+wfo-1200113962,Dryopteris affinis f. dilatata,acceptedNameUsageID,NA,wfo-0001425773
+wfo-1200113961,Aspidium filix-mas var. dilatatum,taxonomicStatus,unchecked,synonym
+wfo-1200113961,Aspidium filix-mas var. dilatatum,acceptedNameUsageID,NA,wfo-0001425773
+wfo-1200133890,Dryopteris acuminata var. ogatana,taxonomicStatus,unchecked,synonym
+wfo-1200133890,Dryopteris acuminata var. ogatana,acceptedNameUsageID,NA,wfo-0001125964
+wfo-0000157884,Cyrtomium guatemalense,scientificNameAuthorship,(Underw.) Morton,(Underw.) C.V.Morton
+wfo-0000157884,Cyrtomium guatemalense,taxonomicStatus,unchecked,synonym
+wfo-0000157884,Cyrtomium guatemalense,acceptedNameUsageID,NA,wfo-0001113077
+wfo-0000157890,Ctenitis hirtula,taxonomicStatus,unchecked,synonym
+wfo-0000157890,Ctenitis hirtula,acceptedNameUsageID,NA,wfo-0000140042
+wfo-1000071702,Polypodium hirsutum,nomenclaturalStatus,illegitimate,NA
+wfo-0000152609,Phegopteris lasiernos,scientificNameAuthorship,Mett.,(Spreng.) Mett.
+wfo-0000152609,Phegopteris lasiernos,nomenclaturalStatus,NA,valid
+wfo-0001115450,Megalastrum lasiernos,scientificNameAuthorship,(Sprengel) A.R.Sm. & R.C.Moran,(Spreng.) A.R.Sm. & R.C.Moran
+wfo-0001115450,Megalastrum lasiernos,parentNameUsageID,wfo-4000023486,NA
+wfo-0001115450,Megalastrum lasiernos,taxonomicStatus,accepted,synonym
+wfo-0001115450,Megalastrum lasiernos,acceptedNameUsageID,NA,wfo-0000140042
+wfo-0000149521,Polypodium hirtulum,scientificNameAuthorship,Kze.; Steud.,Kunze ex Steud.
 wfo-1200097211,Ctenitis subconnexa var. subconnexa,parentNameUsageID,NA,wfo-0001117848
 wfo-1200097211,Ctenitis subconnexa var. subconnexa,nomenclaturalStatus,NA,valid
 wfo-1200097211,Ctenitis subconnexa var. subconnexa,taxonomicStatus,unchecked,accepted
@@ -33,10 +82,4 @@ wfo-0001221312,Trichomanes spicisorum,acceptedNameUsageID,wfo-0001116350,wfo-000
 wfo-0001221483,Feea polypodina,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
 wfo-0001277345,Hymenostachys osmundoides,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
 wfo-1000074854,Feea osmundoides,acceptedNameUsageID,wfo-0001116350,wfo-0000146580
-wfo-0001332873,Lycopodium oellgaardii,scientificName,Lycopodium oellgaardii,Lycopodium × oellgaardii
-wfo-1000069946,Urostachys helleri,scientificName,Urostachys helleri,Urostachys × helleri
-wfo-0001269523,Huperzia helleri,scientificName,Huperzia helleri,Huperzia × helleri
-wfo-1000069993,Urostachys sulcinervius,scientificName,Urostachys sulcinervius,Urostachys × sulcinervius
-wfo-1000073849,Huperzia sulcinervia,scientificName,Huperzia sulcinervia,Huperzia × sulcinervia
-wfo-0001108995,Lycopodium helleri,scientificName,Lycopodium helleri,Lycopodium × helleri
-wfo-0001115048,Lycopodium sulcinervium,scientificName,Lycopodium sulcinervium,Lycopodium × sulcinervium
+wfo-0001404510,Dryopteris × convoluta nothosubsp. inconspicua,scientificName,Dryopteris × convoluta nothosubsp. inconspicua,Dryopteris convoluta subsp. inconspicua

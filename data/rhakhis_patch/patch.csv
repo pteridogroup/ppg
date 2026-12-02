@@ -1,4 +1,27 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-0001111721,Bolbitis gemmifera,(Hieron.) C.Chr.,species,wfo-4000004901,valid,Ind. Suppl. III: 48 (1934),accepted,NA,2022-04-16,2026-12-01
+modify,wfo-1200114816,Dryopteris dilatata var. dumetorum,(Sm.) Soó,variety,NA,invalid,Acta Bot. Acad. Sci. Hung. 18(1-2): 177 (1973),synonym,wfo-1200102803,2025-10-27,2026-11-30
+modify,wfo-1200133897,Dryopteris dilatata var. deltoidea,(Milde) Takeda,variety,NA,valid,Bot. Mag. (Tokyo) 24: 179 (1910),synonym,wfo-1200102803,2026-11-10,2026-11-30
+modify,wfo-1200102803,Dryopteris dilatata subsp. dilatata,NA,subspecies,wfo-0001108304,valid,Manual (Gray) 631 (1848),accepted,NA,2024-08-13,2026-11-30
+modify,wfo-1200114833,Dryopteris dilatata var. chanteriae,(T.Moore) Soó,variety,NA,invalid,Acta Bot. Acad. Sci. Hung. 18(1-2): 177 (1973),synonym,wfo-1200102803,2025-10-27,2026-11-30
+modify,wfo-1200113978,Dryopteris complexa var. occidentalis,(Fraser-Jenk.) Fraser-Jenk.,variety,NA,valid,Fern Gaz. 22(5): 236 (2024),synonym,wfo-0000142762,2025-08-15,2026-11-30
+modify,wfo-1200097213,Teratophyllum aculeatum var. aculeatum,NA,variety,wfo-0001257046,valid,NA,accepted,NA,2024-05-03,2026-11-30
+modify,wfo-1200113976,Dryopteris complexa subsp. convoluta,(Fraser-Jenk.) Fraser-Jenk.,subspecies,NA,valid,Fern Gaz. 22(5): 236 (2024),synonym,wfo-0000142762,2025-08-15,2026-11-30
+modify,wfo-1200114028,Dryopteris complexa var. contorta,(Fraser-Jenk.) Fraser-Jenk.,variety,NA,valid,Fern Gaz. 22(5): 235 (2024),synonym,wfo-0000142751,2025-08-15,2026-11-30
+modify,wfo-1200113979,Dryopteris complexa subsp. complanata,(Fraser-Jenk.) Fraser-Jenk.,subspecies,NA,valid,Fern Gaz. 22(5): 236 (2024),synonym,wfo-0000142750,2025-08-15,2026-11-30
+modify,wfo-0001386381,Dryopteris clintoniana var. genuina,Wherry,variety,NA,invalid,Amer. Fern J. 27(1): 2. 1937 [27 Mar 1937],synonym,wfo-0001109078,2022-04-16,2026-11-30
+modify,wfo-0001110100,Dryopteris caudiculatus,(Sieber ex Kunze) C.Chr.,species,NA,NA,"Cat. Pl. Madagasc., Pterid. 25. 1932 (1932)",synonym,wfo-0000152842,2022-04-16,2026-11-30
+modify,wfo-0001121301,Lycopodium hygrometicum,Mart.,species,NA,invalid,Reise Bras. 2: 792 (1828),synonym,wfo-0001119230,2022-04-16,2026-11-30
+modify,wfo-1000041574,Lycopodium hygrophilum,Alderw.,species,wfo-4000022509,valid,"Bull. Jard. Bot. Buitenzorg Ser. 2, XXIV: 5 (1917)",accepted,NA,2022-12-01,2026-11-30
+modify,wfo-1200113962,Dryopteris affinis f. dilatata,(Luerss.) Fraser-Jenk.,form,NA,valid,Fern Gaz. 22(5): 222 (2024),synonym,wfo-0001425773,2025-08-15,2026-11-30
+modify,wfo-1200113961,Aspidium filix-mas var. dilatatum,Luerss.,variety,NA,valid,Pterid. Holst. 90 (1903),synonym,wfo-0001425773,2025-08-15,2026-11-30
+modify,wfo-1200133890,Dryopteris acuminata var. ogatana,(Koidz.) Tagawa,variety,NA,valid,Acta Phytotax. Geobot. 2: 190 (1933),synonym,wfo-0001125964,2026-11-10,2026-11-30
+modify,wfo-0000157884,Cyrtomium guatemalense,(Underw.) C.V.Morton,species,NA,NA,Amer. Fern J. 47(2): 55. 1957 [18 Jun 1957],synonym,wfo-0001113077,2022-04-16,2026-11-30
+modify,wfo-0000157890,Ctenitis hirtula,(Kunze) Brade,species,NA,NA,Bradea 1: 209. 1972,synonym,wfo-0000140042,2022-04-16,2026-11-30
+modify,wfo-1000071702,Polypodium hirsutum,Sw.,species,NA,NA,Kongl. Vetensk. Acad. Handl. 1817: 61 (1817),synonym,wfo-0000140042,2024-09-12,2026-11-30
+modify,wfo-0000152609,Phegopteris lasiernos,(Spreng.) Mett.,species,NA,valid,Abh. Senckenberg. Naturf. Ges. 2(2): 312 (1858),synonym,wfo-0000140042,2022-04-16,2026-11-30
+modify,wfo-0001115450,Megalastrum lasiernos,(Spreng.) A.R.Sm. & R.C.Moran,species,NA,valid,"Amer. Fern J. 77(4): 128. 1988 [1987, publ 3 May 1988]",synonym,wfo-0000140042,2022-04-16,2026-11-30
+modify,wfo-0000149521,Polypodium hirtulum,Kunze ex Steud.,species,NA,NA,Nomencl. Bot. 2: 341 (1824),synonym,wfo-0000140042,2022-04-16,2026-11-30
 modify,wfo-1200097211,Ctenitis subconnexa var. subconnexa,NA,variety,wfo-0001117848,valid,NA,accepted,NA,2024-05-03,2026-11-30
 modify,wfo-0001392781,Ctenitis pulverulentum var. heydei,(C.Chr.) Stolze,variety,NA,NA,NA,synonym,wfo-0001039301,2022-04-16,2026-11-30
 modify,wfo-1200097209,Ctenitis kinabaluensis var. kinabaluensis,NA,variety,wfo-0001117845,valid,NA,accepted,NA,2024-05-03,2026-11-30
@@ -24,10 +47,4 @@ modify,wfo-0001221312,Trichomanes spicisorum,Desv.,species,NA,NA,"Mag. Neuesten 
 modify,wfo-0001221483,Feea polypodina,Bory,species,NA,NA,Dict. Class. Hist. Nat. [Bory] 6: 446 (1824),synonym,wfo-0000146580,2022-04-16,2026-11-28
 modify,wfo-0001277345,Hymenostachys osmundoides,(DC. ex Poir.) C.Presl,species,NA,NA,Hymenophyllaceae [Presl] 11 (1843),synonym,wfo-0000146580,2022-04-16,2026-11-28
 modify,wfo-1000074854,Feea osmundoides,(DC.) Copel.,species,NA,NA,Philipp. J. Sci. 67: 74 (1938),synonym,wfo-0000146580,2024-09-13,2026-11-28
-modify,wfo-0001332873,Lycopodium × oellgaardii,"(Stoor, Boudrie, Jérôme, K.Horn & Bennert) B.Bock",species,NA,valid,Bull. Soc. Bot. Centre-Ouest 42: 275 (2012),synonym,wfo-0001328492,2022-04-16,2026-11-27
-modify,wfo-1000069946,Urostachys × helleri,(Herter) Herter ex Nessel,species,NA,NA,Bärlappgewächse 53 (1939),synonym,wfo-0001115047,2024-08-13,2026-11-27
-modify,wfo-0001269523,Huperzia × helleri,(Herter) Kartesz & Gandhi,species,NA,NA,Phytologia 70(3): 201 (1991),synonym,wfo-0001115047,2022-04-16,2026-11-27
-modify,wfo-1000069993,Urostachys × sulcinervius,(Spring) Herter ex Nessel,species,NA,NA,Bärlappgewächse 54 (1939),synonym,wfo-0001115047,2024-08-13,2026-11-27
-modify,wfo-1000073849,Huperzia × sulcinervia,(Spring) Rothm.,species,NA,NA,Feddes Repert. 54: 59 (1951),synonym,wfo-0001115047,2024-09-13,2026-11-27
-modify,wfo-0001108995,Lycopodium × helleri,Herter,species,NA,NA,"Bot. Jahrb. Syst. 43(1-2, Beibl. 98): 32, 43 (1909)",synonym,wfo-0001115047,2022-04-16,2025-03-19
-modify,wfo-0001115048,Lycopodium × sulcinervium,Spring,species,NA,NA,Monographie de la Famille des Lycopodiac?es 1 (1842),synonym,wfo-0001115047,2022-04-16,2025-03-19
+modify,wfo-0001404510,Dryopteris convoluta subsp. inconspicua,Fraser-Jenk.,subspecies,wfo-0000142762,valid,Fern Gaz. 18(1): 11. 2007 [5 May 2007],accepted,NA,2022-04-16,2024-12-16

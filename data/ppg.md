@@ -217,6 +217,10 @@
 
 *Lygodium* Sw.
 
+##### Family **Anemiaceae** Link
+
+*Anemia* Sw.
+
 ##### Family **Schizaeaceae** Kaulf.
 
 *Actinostachys* Wall.
@@ -226,10 +230,6 @@
 *Neoschizaea* D.V.S.Silva, A.C.P.Santiago & T.E.Almeida
 
 *Schizaea* Sm.
-
-##### Family **Anemiaceae** Link
-
-*Anemia* Sw.
 
 ### Order **Salviniales** Link
 
@@ -805,25 +805,13 @@
 
 *Thysanosoria* A.Gepp
 
-##### Family **Cryptocaulaceae** Sundue, T.Fujiw., Limpan. & L.Y.Kuo
-
-*Cryptocaulon* Vongthavone, Tagane, Sundue & T.Fujiw.
-
 ##### Family **Nephrolepidaceae** Pic.Serm.
 
 *Nephrolepis* Schott
 
-##### Family **Arthropteridaceae** Hong M.Liu, Hovenkamp & H.Schneid.
+##### Family **Cryptocaulaceae** Sundue, T.Fujiw., Limpan. & L.Y.Kuo
 
-*Arthropteris* J.Sm.
-
-##### Family **Tectariaceae** Panigrahi
-
-*Hypoderris* R.Br. ex Hook.
-
-*Tectaria* Cav.
-
-*Triplophyllum* Holttum
+*Cryptocaulon* Vongthavone, Tagane, Sundue & T.Fujiw.
 
 ##### Family **Pteridryaceae** Li Bing Zhang, X.M.Zhou, Liang Zhang & N.T.Lu
 
@@ -834,6 +822,18 @@
 *Polydictyum* C.Presl
 
 *Pteridrys* C.Chr. & Ching
+
+##### Family **Tectariaceae** Panigrahi
+
+*Hypoderris* R.Br. ex Hook.
+
+*Tectaria* Cav.
+
+*Triplophyllum* Holttum
+
+##### Family **Arthropteridaceae** Hong M.Liu, Hovenkamp & H.Schneid.
+
+*Arthropteris* J.Sm.
 
 ##### Family **Oleandraceae** Ching ex Pic.Serm.
 
