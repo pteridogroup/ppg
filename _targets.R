@@ -10,13 +10,45 @@ on.exit({
 })
 
 tar_plan(
-  # Download WFO backbone exported from Rhakhis
+  # Tests ----
+  # Unit tests (tests/testthat). They re-run when a test file or a tested
+  # function changes; list each tested function or object below so that
+  # targets tracks it (functions they call are tracked automatically).
+  tar_target(
+    test_files,
+    list.files("tests", pattern = "\\.R$", recursive = TRUE,
+               full.names = TRUE),
+    format = "file"
+  ),
+  tar_target(
+    tests,
+    {
+      list(
+        # R/functions.R
+        load_ppg_from_wfo, tidy_ppg, check_self_accepted, export_fixes,
+        fix_export_errors, validate_ppg, clean_ppg, get_ladderized_tips,
+        dwc_to_tl, write_csv_tar, set_taxon_priority,
+        # R/functions_patch.R
+        ppg_nom_status_pass, ppg_nom_status_na, ppg_compare_cols,
+        strip_html, rhakhis_to_ppg_row, diff_ppg_row, build_ppg_patch,
+        apply_ppg_patch, list_recent_rhakhis_changes, parse_rhakhis_time,
+        read_recent_cache, make_rhakhis_patch, write_rhakhis_patch
+      )
+      run_tests(test_files)
+    }
+  ),
+  # Download WFO backbone exported from Rhakhis. Waits for the tests, so
+  # that failing code neither queries Rhakhis nor commits data: everything
+  # else that touches Rhakhis or git is downstream of this target.
   tar_target(
     wfo_backbone_zip,
-    download_wfo_backbone(
-      url = "https://rhakhis-live.rbge.info/api/downloads/dwc/_uber.zip", # nolint
-      dest = "_targets/user/_uber.zip"
-    ),
+    {
+      tests
+      download_wfo_backbone(
+        url = "https://rhakhis-live.rbge.info/api/downloads/dwc/_uber.zip", # nolint
+        dest = "_targets/user/_uber.zip"
+      )
+    },
     cue = tar_cue(mode = "always"),
     format = "file"
   ),

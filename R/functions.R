@@ -19,6 +19,22 @@ download_wfo_backbone <- function(url, dest) {
   invisible(dest)
 }
 
+#' Run the Unit Tests
+#'
+#' Runs the testthat suite in `tests/testthat` and stops if any test fails,
+#' so that a pipeline step waiting on the tests does not run.
+#'
+#' @param test_files Paths of the test files (only so that targets re-runs
+#'   the tests when one changes).
+#'
+#' @return A data frame with one row per test (testthat's results).
+run_tests <- function(test_files) {
+  res <- testthat::test_dir(
+    "tests/testthat", stop_on_failure = TRUE, stop_on_warning = TRUE
+  )
+  as.data.frame(res)
+}
+
 #' Load PPG Data from WFO Backbone Zip File
 #'
 #' This function extracts and processes a Darwin Core (DwC) classification

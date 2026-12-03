@@ -28,6 +28,13 @@ network: `run_rhakhis_lookup()` is swapped for a fake (`mock_lookup()` in
 `tests/testthat/helper-fixtures.R`; `testthat::local_mocked_bindings()`
 needs a package, which this repo is not). Add tests when changing `R/`.
 
+The suite also runs inside the pipeline: the `tests` target
+(`run_tests()`) re-runs when a test file or a tested function changes, and
+`wfo_backbone_zip` waits on it, so failing code neither queries Rhakhis nor
+commits data. When adding a tested function, also list it in the `tests`
+target in `_targets.R` (targets only tracks what the command names);
+`tests/testthat/test-targets.R` fails, naming it, if you forget.
+
 ## `data/ppg.csv` schema
 
 One row per taxon. Key columns (DwC terms):
