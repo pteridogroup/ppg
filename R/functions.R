@@ -159,13 +159,10 @@ tidy_ppg <- function(ppg_raw) {
 #' maintainers, and remove its rows once the export is fixed
 #' (fix_export_errors() warns when a fix no longer matches the export).
 export_fixes <- tibble::tribble(
-  ~taxonID, ~field, ~export_value, ~fixed_value,
-  # Matoniales: exported as a synonym of itself with no parent (seen in the
-  # exports of 2026-11-21 and 2026-11-28); accepted under Polypodiidae in
-  # live Rhakhis (checked 2026-11-29)
-  "wfo-9000000318", "taxonomicStatus", "synonym", "accepted",
-  "wfo-9000000318", "acceptedNameUsageID", "wfo-9000000318", NA,
-  "wfo-9000000318", "parentNameUsageID", NA, "wfo-4100003344"
+  ~taxonID, ~field, ~export_value, ~fixed_value
+  # (none at present. Matoniales, wfo-9000000318, was exported as a synonym
+  # of itself in the exports of 2026-11-21 and 2026-11-28; the export was
+  # correct again by 2026-12-02, so its fix was removed.)
 )
 
 #' Correct Known Errors in the Rhakhis Export
