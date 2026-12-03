@@ -18,6 +18,16 @@ Key files:
   any changed data files to `main` as `Auto-update: <timestamp>` commits.
   Most commits on `main` are these automated commits, not manual edits.
 
+## Tests
+
+Unit tests for the functions in `R/` live in `tests/testthat/` (testthat).
+Run them from the project root with `Rscript tests/testthat.R`; the
+`Tests` workflow (`.github/workflows/tests.yml`) runs them on pushes and
+PRs that touch `R/`, `tests/`, `_targets.R` or `renv.lock`. They need no
+network: `run_rhakhis_lookup()` is swapped for a fake (`mock_lookup()` in
+`tests/testthat/helper-fixtures.R`; `testthat::local_mocked_bindings()`
+needs a package, which this repo is not). Add tests when changing `R/`.
+
 ## `data/ppg.csv` schema
 
 One row per taxon. Key columns (DwC terms):
