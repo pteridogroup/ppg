@@ -29,7 +29,9 @@ tar_plan(
   # Queries Rhakhis read-only on every run; see .claude/skills/rhakhis-patch
   tar_target(
     rhakhis_patch,
-    make_rhakhis_patch(ppg_export),
+    make_rhakhis_patch(
+      ppg_export, cache_file = ".cache/rhakhis/recent_changes.rds"
+    ),
     cue = tar_cue(mode = "always")
   ),
   # Record the patch (data/rhakhis_patch/) so it is reviewed and committed

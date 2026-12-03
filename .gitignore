@@ -16,3 +16,6 @@ data/*
 /logs/
 
 **/*.quarto_ipynb
+
+# Cache of the Rhakhis change list (restored by the CI workflow)
+/.cache/

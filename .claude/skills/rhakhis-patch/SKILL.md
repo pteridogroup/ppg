@@ -73,6 +73,13 @@ Details worth knowing:
   error, by design. The cap is 40 (raised from 20 with the user's OK on
   2026-12-02, after 1000+ changes in 5 days of lag hit the old cap); don't
   raise it without the user's OK.
+- **Cache of the change list:** `list_recent_rhakhis_changes(cache_file =)`
+  keeps the unfiltered list in `.cache/rhakhis/recent_changes.rds`
+  (gitignored; CI restores and saves it with actions/cache). A run then
+  requests only changes since a day before the newest cached one (about 3-5
+  requests) and merges them in. It never changes the result: a missing,
+  unreadable, other-server or too-short cache means the whole window is
+  requested, and `max_pages` still applies.
 - **Scope:** an edited name is in scope if its ID, genus, accepted name or
   parent is in the export. A *new* name is added only if its parent or
   accepted name is in PPG; others go to `review.csv` and are left out.

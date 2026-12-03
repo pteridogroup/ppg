@@ -334,11 +334,17 @@ apply_ppg_patch <- function(ppg, patch) {
 #' @param server "live" or "test".
 #' @param users_file Optional csv with an `orcid` column: list only these
 #'   editors' changes (misses everyone else's).
+#' @param cache_file Optional path of an `.rds` cache of the list. If it holds
+#'   a list from the same server that covers the whole window, only changes
+#'   since just before its newest one are requested and merged in, which saves
+#'   most of the requests. It never changes the result: if the cache is
+#'   missing, unreadable, from another server or does not reach back to the
+#'   window start, the whole window is requested. Not used with `users_file`.
 #'
 #' @return Tibble: wfo, genus, lastModified, acceptedWfo, parentWfo.
 list_recent_rhakhis_changes <- function(
   ppg_export, margin_days = 0, lookback_days = NULL, max_pages = 200,
-  server = "live", users_file = NULL
+  server = "live", users_file = NULL, cache_file = NULL
 ) {
   export_date <- max(as.Date(ppg_export$modified), na.rm = TRUE)
   since_time <- as.POSIXct(export_date - margin_days, tz = "UTC")
@@ -355,14 +361,30 @@ list_recent_rhakhis_changes <- function(
   } else {
     c("--user-file", users_file, "--only-active")
   }
+  use_cache <- !is.null(cache_file) && is.null(users_file)
+  cached <- if (use_cache) read_recent_cache(cache_file, server, since_time)
+  # Incremental pull: from a day before the newest cached change (overlap)
+  fetch_time <- since_time
+  if (!is.null(cached) && nrow(cached$changes) > 0) {
+    fetch_time <- max(
+      since_time, max(parse_rhakhis_time(cached$changes$lastModified)) - 86400
+    )
+  }
+  fetch_since <- format(fetch_time, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
+  if (!is.null(cached)) {
+    message(
+      "Using the cache of the Rhakhis change list (", nrow(cached$changes),
+      " changes); requesting only changes since ", fetch_since
+    )
+  }
   res <- run_rhakhis_lookup(c(
-    "--server", server, "--recent-since", since, "--max-pages", max_pages,
-    user_args
+    "--server", server, "--recent-since", fetch_since,
+    "--max-pages", max_pages, user_args
   ))
   if (res$status == 3) {
     stop(
       "The list of recent Rhakhis changes was cut off by max_pages = ",
-      max_pages, " before reaching ", since, ". Raise it only with the ",
+      max_pages, " before reaching ", fetch_since, ". Raise it only with the ",
       "user's OK (see the rhakhis skill).",
       call. = FALSE
     )
@@ -376,6 +398,22 @@ list_recent_rhakhis_changes <- function(
       parentWfo = x$parentWfo %||% NA_character_
     )
   })
+  if (!is.null(cached)) {
+    recent <- dplyr::bind_rows(recent, cached$changes)
+  }
+  if (nrow(recent) > 0) {
+    # Newest edit of each name; nothing older than the window
+    recent <- recent |>
+      dplyr::filter(parse_rhakhis_time(lastModified) >= since_time) |>
+      dplyr::arrange(dplyr::desc(parse_rhakhis_time(lastModified))) |>
+      dplyr::distinct(wfo, .keep_all = TRUE)
+  }
+  if (use_cache) {
+    fs::dir_create(fs::path_dir(cache_file))
+    saveRDS(
+      list(server = server, since = since_time, changes = recent), cache_file
+    )
+  }
   if (nrow(recent) == 0) {
     return(tibble::tibble(
       wfo = character(), genus = character(), lastModified = character(),
@@ -388,6 +426,36 @@ list_recent_rhakhis_changes <- function(
     recent,
     wfo %in% ids | genus %in% genera | acceptedWfo %in% ids | parentWfo %in% ids
   )
+}
+
+# Parse the ISO times lookup.js prints (e.g. "2026-12-02T18:20:51.000Z")
+parse_rhakhis_time <- function(x) {
+  as.POSIXct(x, format = "%Y-%m-%dT%H:%M:%OSZ", tz = "UTC")
+}
+
+# Read the change-list cache. NULL (so the whole window is requested) if it
+# is missing or unreadable, from another server, or starts after `since_time`.
+read_recent_cache <- function(cache_file, server, since_time) {
+  if (!file.exists(cache_file)) {
+    message("No cache of the Rhakhis change list; requesting the whole window")
+    return(NULL)
+  }
+  cached <- tryCatch(readRDS(cache_file), error = function(e) NULL)
+  ok <- is.list(cached) &&
+    identical(cached$server, server) &&
+    inherits(cached$since, "POSIXct") &&
+    cached$since <= since_time &&
+    is.data.frame(cached$changes) &&
+    all(c("wfo", "genus", "lastModified", "acceptedWfo", "parentWfo") %in%
+      names(cached$changes))
+  if (!ok) {
+    message(
+      "The cache of the Rhakhis change list is unusable or does not cover the ",
+      "window; requesting the whole window"
+    )
+    return(NULL)
+  }
+  cached
 }
 
 # Run lookup.js (Node >= 18 locally, else the Docker wrapper). stderr

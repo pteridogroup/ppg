@@ -60,5 +60,23 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      # Cache of the live-Rhakhis change list, so each run requests only the
+      # newest changes. Optional: without it the run requests the whole window.
+      - name: Restore Rhakhis change-list cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/rhakhis
+          key: rhakhis-recent-${{ github.run_id }}
+          restore-keys: rhakhis-recent-
+
       - name: Run targets pipeline
         run: Rscript -e 'targets::tar_make()'
+
+      # Save even if a later target failed: the file is only written after a
+      # complete, successful listing.
+      - name: Save Rhakhis change-list cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/rhakhis
+          key: rhakhis-recent-${{ github.run_id }}
