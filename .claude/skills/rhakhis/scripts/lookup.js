@@ -21,6 +21,11 @@
 //                            never printed or copied
 //   --only-active            with --user: skip listed editors with no changes in the window (one getMostActiveUsers
 //                            request), so a long list costs a few requests, not one per editor
+//   --recent-before ISO      --recent-since: resume an earlier, cut-off listing. Start the paging just above the first
+//                            change at or before this time, instead of at the newest change (not with --user)
+//   --start-offset N         with --recent-before: where that change is expected in the list (e.g. the number of
+//                            names changed after it). Checked with a one-change request; if wrong, the start is
+//                            found by bisection (a few one-change requests)
 //
 // Output: TSV (or JSON) on stdout; progress and errors on stderr. Only queries are sent, never mutations.
 // --recent-since prints a JSON array of {wfo, genus, status, lastModified (ISO), acceptedWfo, parentWfo}
@@ -46,7 +51,8 @@ const RECENT_FIELDS = `wfo genusString status lastModified
 
 function parseArgs(argv) {
   const o = { server: 'live', batch: 15, delay: 1500, names: false, json: false, curators: false, family: '',
-    recentSince: null, pageSize: 50, maxPages: 5, users: [], onlyActive: false, items: [] };
+    recentSince: null, recentBefore: null, startOffset: 0, pageSize: 50, maxPages: 5, users: [], onlyActive: false,
+    items: [] };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--server') o.server = argv[++i];
@@ -63,6 +69,8 @@ function parseArgs(argv) {
       o.users.push(...rows.map(x => (x || '').trim().replace(/^"|"$/g, '')).filter(Boolean));
     }
     else if (a === '--recent-since') o.recentSince = argv[++i];
+    else if (a === '--recent-before') o.recentBefore = argv[++i];
+    else if (a === '--start-offset') o.startOffset = Math.max(0, Math.floor(+argv[++i]) || 0);
     else if (a === '--batch') o.batch = Math.max(1, Math.min(25, +argv[++i]));
     else if (a === '--delay') o.delay = Math.max(500, +argv[++i]);
     else if (a === '--page-size') o.pageSize = Math.max(1, Math.min(200, +argv[++i]));
@@ -74,6 +82,11 @@ function parseArgs(argv) {
     if (Number.isNaN(Date.parse(o.recentSince))) { console.error('--recent-since needs an ISO date/time'); process.exit(2); }
   } else if (!o.items.length) { console.error('nothing to look up (use - for stdin)'); process.exit(2); }
   if (o.users.length && !o.recentSince) { console.error('--user works with --recent-since'); process.exit(2); }
+  if (o.recentBefore) {
+    if (!o.recentSince) { console.error('--recent-before works with --recent-since'); process.exit(2); }
+    if (o.users.length) { console.error('--recent-before does not work with --user'); process.exit(2); }
+    if (Number.isNaN(Date.parse(o.recentBefore))) { console.error('--recent-before needs an ISO date/time'); process.exit(2); }
+  }
   if (o.json && o.names) { console.error('--json works with WFO IDs, not --names'); process.exit(2); }
   return o;
 }
@@ -129,8 +142,8 @@ const row = (query, distance, n) => {
   if (o.recentSince) {
     const cutoff = Date.parse(o.recentSince) / 1000, byWfo = new Map();
     // One pass over the changes, optionally restricted to one editor (userId 0 = everyone)
-    const pass = async (userId, label) => {
-      let offset = 0, pages = 0, reached = false, n_ = 0;
+    const pass = async (userId, label, start = 0) => {
+      let offset = start, pages = 0, reached = false, n_ = 0;
       while (pages < o.maxPages) {
         const data = await post(`query { getRecentChanges(limit: ${o.pageSize}, offset: ${offset}${userId ? `, userId: ${userId}` : ''}) { ${RECENT_FIELDS} } }`);
         const page = data.getRecentChanges || [];
@@ -174,6 +187,31 @@ const row = (query, distance, n) => {
         await sleep(o.delay);
         if (!(await pass(id, `editor ${i + 1}/${todo.length}`))) reached = false;
       }
+    } else if (o.recentBefore) {
+      // Resume: start at the largest offset whose change is newer than `before`, so that no change at or before it
+      // is skipped (the list is newest first). Offsets shift as names are edited, so check the expected one first.
+      const before = Date.parse(o.recentBefore) / 1000;
+      const newer = async offset => {
+        const page = (await post(`query { getRecentChanges(limit: 1, offset: ${offset}) { lastModified } }`)).getRecentChanges || [];
+        await sleep(o.delay);
+        return page.length > 0 && page[0].lastModified > before;
+      };
+      let start = 0;
+      if (o.startOffset > 0) {
+        if (await newer(o.startOffset)) {
+          start = o.startOffset;
+        } else {
+          // Largest offset in [0, startOffset) that is still newer; offset 0 counts as newer
+          let lo = 0, hi = o.startOffset;
+          while (hi - lo > 1) {
+            const mid = Math.floor((lo + hi) / 2);
+            if (await newer(mid)) lo = mid; else hi = mid;
+          }
+          start = lo;
+        }
+      }
+      console.error(`resuming at offset ${start} (expected ${o.startOffset}), before ${o.recentBefore}`);
+      reached = await pass(0, 'page', start);
     } else {
       reached = await pass(0, 'page');
     }

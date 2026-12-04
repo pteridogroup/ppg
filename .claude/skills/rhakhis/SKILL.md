@@ -81,6 +81,13 @@ accepted_authors parent parent_rank`. `NOT_FOUND` in `status` means no match.
   for names changed since the cutoff, newest first, across all of WFO (filter locally). The
   rate varies a lot (about 13 changes per day on one sandbox sample, about 200 per day during
   a large batch edit).
+- **`--recent-before ISO` (with `--recent-since`, not `--user`):** resume a cut-off listing.
+  Paging starts just above the first change at or before that time rather than at the newest
+  change. `--start-offset N` gives the expected position (e.g. the number of names changed after
+  that time). It is checked with one single-change request, and if it is past the point, the
+  start is found by bisection (about 15 single-change requests for an offset of 20,000; these
+  don't count toward `--max-pages`). Used by the ppg pipeline's change-list cache (see the
+  `rhakhis-patch` skill).
 
 ## How it works
 
