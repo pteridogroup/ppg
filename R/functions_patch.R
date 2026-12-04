@@ -329,17 +329,20 @@ apply_ppg_patch <- function(ppg, patch) {
 #' @param lookback_days Optional: widen the window to at least this many days
 #'   ago. `NULL` (default) for no minimum. The list covers all of WFO (about
 #'   150 changes a day, 50 per request), so a wide window costs many requests.
-#' @param max_pages Cap on requests for the list (50 changes each). Reaching
-#'   it is an error, as the list would be incomplete.
+#' @param max_pages Cap on requests for the list per run (50 changes each).
+#'   Reaching it before the window start is an error, as the list would be
+#'   incomplete (with `cache_file`, the progress is saved first).
 #' @param server "live" or "test".
 #' @param users_file Optional csv with an `orcid` column: list only these
-#'   editors' changes (misses everyone else's).
-#' @param cache_file Optional path of an `.rds` cache of the list. If it holds
-#'   a list from the same server that covers the whole window, only changes
-#'   since just before its newest one are requested and merged in, which saves
-#'   most of the requests. It never changes the result: if the cache is
-#'   missing, unreadable, from another server or does not reach back to the
-#'   window start, the whole window is requested. Not used with `users_file`.
+#'   editors' changes (misses everyone else's). The cache is not used.
+#' @param cache_file Optional path of an `.rds` cache of the (unfiltered)
+#'   list, which saves most requests. It records how far back the list is
+#'   complete (`covered_from`). A run then requests the changes since a day
+#'   before the newest cached one, and, if the cached list does not yet reach
+#'   the window start (an earlier run was cut off by `max_pages`), resumes the
+#'   listing where that run stopped, within what is left of `max_pages`. A
+#'   missing, unreadable or other-server cache means the whole window is
+#'   requested. The cache never changes the result, only the requests.
 #'
 #' @return Tibble: wfo, genus, lastModified, acceptedWfo, parentWfo.
 list_recent_rhakhis_changes <- function(
@@ -351,45 +354,114 @@ list_recent_rhakhis_changes <- function(
   if (!is.null(lookback_days)) {
     since_time <- min(since_time, Sys.time() - lookback_days * 86400)
   }
-  since <- format(since_time, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
+  since <- format_rhakhis_time(since_time)
   message(
     "Export's latest modified date: ", export_date,
     "; listing Rhakhis edits since ", since
   )
-  user_args <- if (is.null(users_file)) {
-    character()
+  page_size <- 50
+
+  if (!is.null(users_file)) {
+    res <- fetch_recent_changes(
+      server, since, max_pages,
+      c("--user-file", users_file, "--only-active")
+    )
+    if (!res$complete) stop_cut_off(max_pages, since, saved = FALSE)
+    return(filter_recent_to_ppg(res$changes, ppg_export))
+  }
+
+  cached <- if (!is.null(cache_file)) read_recent_cache(cache_file, server)
+  pages_left <- max_pages
+  if (is.null(cached)) {
+    res <- fetch_recent_changes(server, since, pages_left)
+    pages_left <- 0
+    changes <- res$changes
+    covered_from <- if (res$complete) since_time else oldest_change(changes)
   } else {
-    c("--user-file", users_file, "--only-active")
-  }
-  use_cache <- !is.null(cache_file) && is.null(users_file)
-  cached <- if (use_cache) read_recent_cache(cache_file, server, since_time)
-  # Incremental pull: from a day before the newest cached change (overlap)
-  fetch_time <- since_time
-  if (!is.null(cached) && nrow(cached$changes) > 0) {
-    fetch_time <- max(
-      since_time, max(parse_rhakhis_time(cached$changes$lastModified)) - 86400
-    )
-  }
-  fetch_since <- format(fetch_time, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
-  if (!is.null(cached)) {
+    # 1. Changes since the cache was made (one day of overlap)
+    changes <- cached$changes
+    covered_from <- cached$covered_from
+    newest <- if (nrow(changes) > 0) {
+      max(parse_rhakhis_time(changes$lastModified))
+    } else {
+      since_time
+    }
+    fetch_since <- format_rhakhis_time(max(since_time, newest - 86400))
     message(
-      "Using the cache of the Rhakhis change list (", nrow(cached$changes),
-      " changes); requesting only changes since ", fetch_since
+      "Using the cache of the Rhakhis change list (", nrow(changes),
+      " changes, complete back to ", format_rhakhis_time(covered_from),
+      "); requesting changes since ", fetch_since
+    )
+    res <- fetch_recent_changes(server, fetch_since, pages_left)
+    if (res$complete) {
+      pages_left <- pages_left - ceiling((nrow(res$changes) + 1) / page_size)
+      changes <- merge_recent_changes(res$changes, changes)
+    } else {
+      # Cut off before reaching the cached changes: the gap can't be resumed,
+      # so start again from this listing
+      pages_left <- 0
+      changes <- res$changes
+      covered_from <- oldest_change(changes)
+    }
+  }
+
+  # 2. Resume a listing that does not yet reach the window start
+  if (covered_from > since_time && pages_left > 0) {
+    # The cut-off change's place in the list: the number of names changed
+    # after it (lookup.js checks it, and searches if it has moved)
+    start_offset <- sum(parse_rhakhis_time(changes$lastModified) > covered_from)
+    message(
+      "Resuming the listing before ", format_rhakhis_time(covered_from),
+      " (about ", start_offset, " changes down the list)"
+    )
+    res <- fetch_recent_changes(
+      server, since, pages_left,
+      c("--recent-before", format_rhakhis_time(covered_from),
+        "--start-offset", start_offset)
+    )
+    changes <- merge_recent_changes(changes, res$changes)
+    covered_from <- if (res$complete) {
+      since_time
+    } else {
+      min(covered_from, oldest_change(res$changes))
+    }
+  }
+
+  complete <- covered_from <= since_time
+  if (complete) covered_from <- since_time
+  if (nrow(changes) > 0) {
+    changes <- dplyr::filter(
+      changes, parse_rhakhis_time(lastModified) >= since_time
     )
   }
+  if (!is.null(cache_file)) {
+    fs::dir_create(fs::path_dir(cache_file))
+    saveRDS(
+      list(server = server, covered_from = covered_from, changes = changes),
+      cache_file
+    )
+  }
+  if (!complete) {
+    stop_cut_off(
+      max_pages, since, saved = !is.null(cache_file),
+      reached = format_rhakhis_time(covered_from)
+    )
+  }
+  filter_recent_to_ppg(changes, ppg_export)
+}
+
+# Run one --recent-since listing. `complete` is FALSE if it was cut off by
+# max_pages before reaching `since`.
+fetch_recent_changes <- function(server, since, max_pages, extra = NULL) {
   res <- run_rhakhis_lookup(c(
-    "--server", server, "--recent-since", fetch_since,
-    "--max-pages", max_pages, user_args
+    "--server", server, "--recent-since", since,
+    "--max-pages", max_pages, extra
   ))
-  if (res$status == 3) {
-    stop(
-      "The list of recent Rhakhis changes was cut off by max_pages = ",
-      max_pages, " before reaching ", fetch_since, ". Raise it only with the ",
-      "user's OK (see the rhakhis skill).",
-      call. = FALSE
-    )
-  }
-  recent <- purrr::map_dfr(res$json, function(x) {
+  list(changes = recent_to_tibble(res$json), complete = res$status != 3)
+}
+
+recent_to_tibble <- function(json) {
+  out <- purrr::map_dfr(json, function(x) {
     # JSON null (no accepted name or parent) comes through as NULL
     tibble::tibble(
       wfo = x$wfo, genus = x$genus %||% NA_character_,
@@ -398,33 +470,50 @@ list_recent_rhakhis_changes <- function(
       parentWfo = x$parentWfo %||% NA_character_
     )
   })
-  if (!is.null(cached)) {
-    recent <- dplyr::bind_rows(recent, cached$changes)
-  }
-  if (nrow(recent) > 0) {
-    # Newest edit of each name; nothing older than the window
-    recent <- recent |>
-      dplyr::filter(parse_rhakhis_time(lastModified) >= since_time) |>
-      dplyr::arrange(dplyr::desc(parse_rhakhis_time(lastModified))) |>
-      dplyr::distinct(wfo, .keep_all = TRUE)
-  }
-  if (use_cache) {
-    fs::dir_create(fs::path_dir(cache_file))
-    saveRDS(
-      list(server = server, since = since_time, changes = recent), cache_file
-    )
-  }
-  if (nrow(recent) == 0) {
-    return(tibble::tibble(
+  if (nrow(out) == 0) {
+    out <- tibble::tibble(
       wfo = character(), genus = character(), lastModified = character(),
       acceptedWfo = character(), parentWfo = character()
-    ))
+    )
   }
+  out
+}
+
+# Combine change lists: the newest edit of each name, newest first
+merge_recent_changes <- function(...) {
+  dplyr::bind_rows(...) |>
+    dplyr::arrange(dplyr::desc(parse_rhakhis_time(lastModified))) |>
+    dplyr::distinct(wfo, .keep_all = TRUE)
+}
+
+oldest_change <- function(changes) {
+  min(parse_rhakhis_time(changes$lastModified))
+}
+
+# Keep the changes that touch PPG: the name, its genus, its accepted name or
+# its parent is in the export
+filter_recent_to_ppg <- function(changes, ppg_export) {
   ids <- ppg_export$taxonID
   genera <- unique(stringr::word(ppg_export$scientificName, 1))
   dplyr::filter(
-    recent,
-    wfo %in% ids | genus %in% genera | acceptedWfo %in% ids | parentWfo %in% ids
+    changes,
+    wfo %in% ids | genus %in% genera | acceptedWfo %in% ids |
+      parentWfo %in% ids
+  )
+}
+
+stop_cut_off <- function(max_pages, since, saved, reached = NULL) {
+  stop(
+    "The list of recent Rhakhis changes was cut off by max_pages = ",
+    max_pages, " before reaching ", since, ".",
+    if (saved) {
+      paste0(
+        " The listing so far (complete back to ", reached, ") is saved in ",
+        "the cache, and the next run resumes it."
+      )
+    },
+    " Raise max_pages only with the user's OK (see the rhakhis skill).",
+    call. = FALSE
   )
 }
 
@@ -433,9 +522,13 @@ parse_rhakhis_time <- function(x) {
   as.POSIXct(x, format = "%Y-%m-%dT%H:%M:%OSZ", tz = "UTC")
 }
 
+format_rhakhis_time <- function(x) {
+  format(x, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
+}
+
 # Read the change-list cache. NULL (so the whole window is requested) if it
-# is missing or unreadable, from another server, or starts after `since_time`.
-read_recent_cache <- function(cache_file, server, since_time) {
+# is missing or unreadable, or from another server.
+read_recent_cache <- function(cache_file, server) {
   if (!file.exists(cache_file)) {
     message("No cache of the Rhakhis change list; requesting the whole window")
     return(NULL)
@@ -443,15 +536,15 @@ read_recent_cache <- function(cache_file, server, since_time) {
   cached <- tryCatch(readRDS(cache_file), error = function(e) NULL)
   ok <- is.list(cached) &&
     identical(cached$server, server) &&
-    inherits(cached$since, "POSIXct") &&
-    cached$since <= since_time &&
+    inherits(cached$covered_from, "POSIXct") &&
+    length(cached$covered_from) == 1 &&
     is.data.frame(cached$changes) &&
     all(c("wfo", "genus", "lastModified", "acceptedWfo", "parentWfo") %in%
       names(cached$changes))
   if (!ok) {
     message(
-      "The cache of the Rhakhis change list is unusable or does not cover the ",
-      "window; requesting the whole window"
+      "The cache of the Rhakhis change list is unusable; requesting the ",
+      "whole window"
     )
     return(NULL)
   }

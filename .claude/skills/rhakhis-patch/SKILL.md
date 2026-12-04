@@ -67,19 +67,26 @@ Details worth knowing:
   date (`margin_days` = 0; `lookback_days` can widen it). The export holds
   every edit up to when it was made, which is no earlier than that date.
   Large batch edits anywhere in WFO (e.g. 1000+ on 2026-11-26 within a
-  minute) fill the request cap quickly, which is why the window is no wider. The list covers all of WFO, about 150
+  minute, 10,000+ on 2026-12-03) fill the request cap quickly, which is
+  why the window is no wider. The list covers all of WFO, about 150
   changes a day at 50 per request (measured 2026-11-29), so each day of
   window costs about 3 requests. Hitting `max_pages` stops the run with an
-  error, by design. The cap is 40 (raised from 20 with the user's OK on
-  2026-12-02, after 1000+ changes in 5 days of lag hit the old cap); don't
-  raise it without the user's OK.
+  error, by design. The cap is 200 (raised from 20 to 40, then to 200,
+  with the user's OK, in early December 2026); don't raise it without the
+  user's OK.
 - **Cache of the change list:** `list_recent_rhakhis_changes(cache_file =)`
   keeps the unfiltered list in `.cache/rhakhis/recent_changes.rds`
-  (gitignored; CI restores and saves it with actions/cache). A run then
-  requests only changes since a day before the newest cached one (about 3-5
-  requests) and merges them in. It never changes the result: a missing,
-  unreadable, other-server or too-short cache means the whole window is
-  requested, and `max_pages` still applies.
+  (gitignored; CI restores and saves it with actions/cache), with
+  `covered_from`, the time back to which it is complete. A run requests
+  only changes since a day before the newest cached one (about 3-5
+  requests) and merges them in. If a run is cut off by `max_pages` (e.g. a
+  bulk edit of thousands of names elsewhere in WFO), it saves what it got
+  before failing, and the next run resumes the listing below that point
+  (lookup.js `--recent-before` / `--start-offset`) within what is left of
+  `max_pages`, so a backlog is cleared over a few runs instead of needing a
+  higher cap. The build stays red until the list reaches the window start.
+  The cache never changes the result: a missing, unreadable or other-server
+  cache means the whole window is requested.
 - **Scope:** an edited name is in scope if its ID, genus, accepted name or
   parent is in the export. A *new* name is added only if its parent or
   accepted name is in PPG; others go to `review.csv` and are left out.
