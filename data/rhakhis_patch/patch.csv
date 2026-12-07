@@ -1,4 +1,151 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-0000163112,Blechnum banisterianum,(Michx.) Poir.,species,NA,valid,Encycl. [J. Lamarck & al.] Suppl. 1. 644 (1811),synonym,wfo-0001110381,2022-04-16,2026-12-07
+modify,wfo-0001122449,Lorinseria harlandii,(Hook.) J.Sm.,species,NA,NA,Hist. Fil. 311 (1875),synonym,wfo-0001117200,2022-04-16,2026-12-07
+modify,wfo-0001235513,Chieniopteris martinezii,(Maxon ex Weath.) Pic.Serm.,species,NA,NA,Webbia 31: 254 (1977),synonym,wfo-0001121804,2022-04-16,2026-12-07
+modify,wfo-0001111862,Onoclea sensibilis f. sensibilis,NA,form,NA,valid,NA,synonym,wfo-0001426046,2022-04-16,2026-12-07
+modify,wfo-0001375058,Onoclea sensibilis var. genuina,Wherry,variety,NA,invalid,Amer. Fern J. 27: 58. 1937,synonym,wfo-0001426046,2022-04-16,2026-12-07
+modify,wfo-0001350262,Struthiopteris pennsylvanica,Willd.,species,NA,NA,NA,synonym,wfo-0001128840,2022-04-16,2026-12-07
+modify,wfo-1200116761,Matteuccia struthiopteris subsp. struthiopteris,NA,subspecies,wfo-0001109164,valid,NA,accepted,NA,2026-02-05,2026-12-07
+modify,wfo-1200146616,Osmunda lancea f. intermedia,(Honda) Tagawa,form,NA,valid,Acta Phytotax. Geobot. 15: 96 (1953),synonym,wfo-1000038124,2026-12-02,2026-12-07
+modify,wfo-1200148608,Osmunda biformis f. divisa,Makino,form,NA,valid,J. Jap. Bot. 4: 4 (1927),synonym,wfo-0000750727,2026-12-03,2026-12-07
+modify,wfo-0001391901,Dryopteris parasitica var. violascens,(Link) C.Chr.,variety,NA,NA,NA,synonym,wfo-0001107250,2022-04-16,2026-12-07
+modify,wfo-0001390907,Dryopteris parasitica var. glabrindusiatum,(Hieron.) Hicken,variety,NA,NA,NA,synonym,wfo-0001107250,2022-04-16,2026-12-07
+modify,wfo-0001110096,Dryopteris parasitica,(L.) Kuntze ex C.Chr.,species,NA,NA,"Ind. 282. 1910, part.; & conf. C. Chr. Ark. for Bot. 9 [11]. 26 f. 4. 1910",synonym,wfo-0000151532,2022-04-16,2026-12-07
+modify,wfo-0001380311,Dryopteris parasitica var. decurtata,(F.M.Bailey) Domin,variety,NA,NA,Biblioth. Bot. 85: 50 1913,synonym,wfo-0001107250,2022-04-16,2026-12-07
+modify,wfo-0001373526,Lygodium volubile var. lucens,(Kaulf.) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 306 (1931),synonym,wfo-0001111972,2022-04-16,2026-12-07
+modify,wfo-0001373523,Lygodium volubile var. acuminatum,(J.W.Sturm) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 306 (1931),synonym,wfo-0001111972,2022-04-16,2026-12-07
+modify,wfo-0000145896,Hymenophyllum gardnerianum,J.W.Sturm,species,NA,NA,Fl. Bras. (Martius) 1(2): 297 (1859),synonym,wfo-0001124473,2022-04-16,2026-12-07
+modify,wfo-1200106641,Hemianemia tomentosa var. oblonga,(J.W.Sturm) C.F. Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 161 (1947)",synonym,wfo-0001111957,2024-09-12,2026-12-07
+modify,wfo-0001371558,Hemianemia tomentosa var. oblonga,(J.W.Sturm) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot., sér. 2, 21: 161 (1947)",synonym,wfo-0001111957,2022-04-16,2026-12-07
+modify,wfo-0001409733,Anemia tomentosa var. oblonga,(J.W.Sturm) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 307 (1931),synonym,wfo-0001111957,2022-04-16,2026-12-07
+modify,wfo-1000072359,Trichomanes eximium,Kunze ex J.W.Sturm,species,NA,NA,"Mart., Fl. Bras. 1(2): 271 (1859)",synonym,wfo-0001280796,2024-09-12,2026-12-07
+modify,wfo-0001112192,Hymenophyllum karstenianum,J.W.Sturm,species,wfo-3500000612,valid,Bot. Zeitung (Berlin) 17: 298 (1859),accepted,NA,2022-04-16,2026-12-07
+modify,wfo-0000145849,Hymenophyllum chrysothrix,J.W.Sturm,species,NA,NA,Fl. hras. 1(2): 298. 1859 ; & Bot. Zeit. 1859. 299,unchecked,NA,2022-04-16,2026-12-07
+modify,wfo-0000145857,Hymenophyllum cubense,J.W.Sturm,species,NA,NA,Bot. Zeitung (Berlin) 17: 298 (1859),synonym,wfo-0001128637,2022-04-16,2026-12-07
+modify,wfo-0000145822,Hymenophyllum bibraianum,J.W.Sturm,species,NA,NA,Flora 36: 361 (1853),synonym,wfo-0001111486,2022-04-16,2026-12-07
+drop,wfo-0000147449,Notholaena albidula,Sturm,species,NA,NA,Enum. pl. vasc. cr. chil. 16 (1858),synonym,wfo-0001114235,2022-04-16,2025-03-19
+modify,wfo-0000147445,Notholaena albida,Prantl,species,NA,invalid,Bot. Jahrb. Syst. 3(5): 405 (1882),synonym,wfo-0001114291,2022-04-16,2026-12-07
+modify,wfo-0000146279,Neuromanes affine,Trevis.,species,NA,invalid,Atti Reale Ist. Veneto Sci. Lett. Arti 2(2): 163 (1851),synonym,wfo-0001112313,2022-04-16,2026-12-07
+modify,wfo-0001116512,Trichomanes acuto-obtusum,Hayata,species,NA,NA,"Icon. Pl. Formosan. 4: 135, f.72 (1914)",synonym,wfo-0001117769,2022-04-16,2026-12-06
+modify,wfo-0000146577,Trichomanes obtusum,(Copel.) C.V.Morton,species,NA,NA,Contr. U.S. Natl. Herb. 38: 188. 1968. (1968),synonym,wfo-0001117514,2022-04-16,2026-12-06
+modify,wfo-1000071608,Polypodium decurrens,(Blume) Kunze,species,NA,NA,Bot. Zeitung (Berlin) 421 (1846),synonym,wfo-0001122478,2024-09-12,2026-12-06
+modify,wfo-1000071757,Polypodium longifolium,(Blume) Mett.,species,NA,NA,"Abh. Senckenberg. Naturf. Ges. 2: 87, n. 153, t. 1, f. 6 (1857)",synonym,wfo-0001122478,2024-09-12,2026-12-06
+modify,wfo-0000148193,Drynaria revoluta,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 421 (1841),synonym,wfo-0001122478,2022-04-16,2026-12-06
+modify,wfo-1200067814,Gleichenia excelsa,J.Sm. ex Hook.,species,NA,valid,"Sp. Fil. [W. J. Hooker] 1: 5, t. 4 1844",synonym,wfo-0001124225,2023-11-02,2026-12-06
+modify,wfo-0001127161,Gleichenia excelsa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 420 (1841),synonym,wfo-0001124225,2022-04-16,2026-12-06
+modify,wfo-0000144827,Gleichenia mucronata,Reinw. ex J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 420 (1841),synonym,wfo-0001107285,2022-04-16,2026-12-06
+modify,wfo-0001116689,Alsophila lepifera,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0001126784,2022-04-16,2026-12-06
+modify,wfo-0001255330,Alsophila caudata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0000139749,2022-04-16,2026-12-06
+modify,wfo-1000073597,Cyathea petiolata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0000140340,2024-09-13,2026-12-06
+modify,wfo-0001117571,Trichomanes aculeatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001116556,2022-04-16,2026-12-06
+modify,wfo-1000072362,Trichomanes gemmatum,J.Sm. ex Baker,species,NA,valid,"Hook., Syn. Fil. 87 (1867)",synonym,wfo-0000145615,2024-09-12,2026-12-06
+modify,wfo-0000146492,Trichomanes gemmatum,J.Sm.,species,NA,invalid,Syn. Fil. : 87 (1867),synonym,wfo-0000145615,2022-04-16,2026-12-06
+modify,wfo-0000146451,Trichomanes curvatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001124572,2022-04-16,2026-12-06
+modify,wfo-1200102454,Cephalomanes atrovirens f. atrovirens,NA,form,wfo-0001035049,valid,"Abh. Königl. Böhm. Ges. Wiss., ser. 5, 3: 18, t. 5 (1843)",accepted,NA,2024-08-13,2026-12-06
+modify,wfo-1200009677,Trichomanes javanicum var. boryanum,(Kunze) Fosberg,variety,NA,NA,Amer. Fern J. 40(1): 136 (1950),synonym,wfo-0001118541,2022-08-11,2026-12-06
+modify,wfo-1200104930,Trichomanes javanicum var. wilkesii,(Bosch) C.Chr.,variety,NA,valid,Index Filic. 169 (1905),synonym,wfo-0001118541,2024-08-13,2026-12-06
+modify,wfo-1200104927,Trichomanes javanicum var. australicum,(Bosch) C.Chr.,variety,NA,valid,Index Filic. 169 (1905),synonym,wfo-0001118541,2024-08-13,2026-12-06
+modify,wfo-0000157964,Cephalomanes alatum,C.Presl,species,NA,valid,1848,synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-0001359211,Cephalomanes atrovirens subsp. boryanum,(Kunze) K.Iwats.,subspecies,NA,valid,J. Jap. Bot. 66(3): 142 (1991),synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-0000145636,Cephalomanes alatum,C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 334 (1848),synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-0000146107,Lacostea boryana,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 50 (1875),synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-0000146409,Trichomanes australicum,(Bosch) Copel.,species,NA,NA,Bull. Bernice P. Bishop Mus. 59: 27 (1929),synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-0001226260,Trichomanes boryanum,Kunze,species,NA,valid,"Farnkräuter 1: 237, t.97 (1847)",synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-0001231966,Cephalomanes australicum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(2): 139 (1861),synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-0001231969,Cephalomanes wilkesii,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(2): 140 (1861),synonym,wfo-0001118541,2022-04-16,2026-12-06
+modify,wfo-1000072343,Trichomanes alatum,Bory,species,NA,illegitimate,"Dup., Voy. Bot. 1: 282, t. 38, f. 2 (1828)",synonym,wfo-0001118541,2024-09-12,2026-12-06
+modify,wfo-0000157959,Trichomanes atrovirens,(C.Presl) Kunze,species,NA,valid,Bot. Zeitung (Berlin) 5: 371 (1847),synonym,wfo-0001035049,2022-04-16,2026-12-06
+modify,wfo-1200104926,Trichomanes javanicum var. atrovirens,(C.Presl) C.Chr.,variety,NA,NA,Index Filic. 635 (1906),synonym,wfo-0001035049,2024-08-13,2026-12-06
+modify,wfo-0000146618,Trichomanes rhomboideum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-1200102454,2022-04-16,2026-12-06
+modify,wfo-0000140433,Davallia alata,Blume,species,NA,valid,Enum. Pl. Javae 2: 230 (1828),synonym,wfo-0000145468,2022-04-16,2026-12-06
+modify,wfo-0000140435,Davallia alata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001124802,2022-04-16,2026-12-06
+modify,wfo-0000141204,Microlepia cristata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-0000141287,2022-04-16,2026-12-06
+modify,wfo-0000140757,Leucostegia affinis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-0001428908,2022-04-16,2026-12-06
+modify,wfo-0001265524,Leucostegia hirsuta,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-1000074485,2022-04-16,2026-12-06
+modify,wfo-0001256996,Odontoloma pulchellum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 415 (1841),synonym,wfo-0001256997,2022-04-16,2026-12-06
+modify,wfo-0001122055,Lindsaea adiantoides,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 415 (1841),synonym,wfo-1200067821,2022-04-16,2026-12-06
+modify,wfo-0001124855,Nephrolepis trichomanoides,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 413 (1841),synonym,wfo-0001107754,2022-04-16,2026-12-06
+modify,wfo-0000144426,Polystichum obtusum,J.Sm.,species,NA,invalid,"J. Bot. (Hooker) 3: 412. 1841, nomen; & Pr. Epim. 53. 1849",synonym,wfo-1200067820,2022-04-16,2026-12-06
+modify,wfo-0001117851,Lastrea propinqua,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412. 1841,synonym,wfo-0001117852,2022-04-16,2026-12-06
+modify,wfo-0000152128,Lastrea exigua,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-1000028553,2022-04-16,2026-12-06
+modify,wfo-0000152406,Lastrea viscosa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412. 1841,synonym,wfo-0001118180,2022-04-16,2026-12-06
+modify,wfo-0000152403,Lastrea verrucosa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001331068,2022-04-16,2026-12-06
+modify,wfo-0000152358,Lastrea similis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001118349,2022-04-16,2026-12-06
+modify,wfo-0000152202,Lastrea lata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001118349,2022-04-16,2026-12-06
+modify,wfo-0000143908,Nephrodium mucronatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0000152917,2022-04-16,2026-12-06
+modify,wfo-1000073592,Nephrodium hirsutum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0000152976,2024-09-13,2026-12-06
+modify,wfo-0000144016,Nephrodium simplicifolium,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 411 (1841),synonym,wfo-0000153062,2022-04-16,2026-12-06
+modify,wfo-1000073591,Nephrodium abruptum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 411 (1841),unchecked,NA,2024-09-13,2026-12-06
+modify,wfo-1000074433,Nephrodium acrostichoides,J.Sm.,species,NA,invalid,J. Bot. 8: 411 (1841),synonym,wfo-0001118430,2024-09-13,2026-12-06
+modify,wfo-0000144588,Sagenia platyphylla,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 410 (1841),synonym,wfo-0001118692,2022-04-16,2026-12-06
+modify,wfo-0000157746,Sagenia martinicense,(Spreng.) Farw.,species,NA,NA,NA,synonym,wfo-0001109387,2022-04-16,2026-12-06
+modify,wfo-0000144577,Sagenia intermedia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 410 (1841),synonym,wfo-0001423316,2022-04-16,2026-12-06
+modify,wfo-0000154273,Callipteris vittiformis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0001117755,2022-04-16,2026-12-06
+modify,wfo-0000162930,Neottopteris stipitata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0000161267,2022-04-16,2026-12-06
+modify,wfo-0000163046,Thamnopteris musifolia,(J.Sm.) C.Presl,species,NA,invalid,Epimel. Bot. 68 (1851),synonym,wfo-0000157942,2022-04-16,2026-12-06
+modify,wfo-0000162923,Neottopteris musifolia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0000157942,2022-04-16,2026-12-06
+modify,wfo-1000072686,Asplenium spathulinum,J.Sm. ex Kunze,species,NA,valid,Bot. Zeitung (Berlin) 6: 524 (1848),synonym,wfo-0000158070,2024-09-13,2026-12-06
+modify,wfo-1000072693,Asplenium oxyphyllum,J.Sm.,species,NA,invalid,J. Bot. 8: 408 (1841),synonym,wfo-0001118523,2024-09-13,2026-12-06
+modify,wfo-1200024425,Asplenium oxyphyllum,J.Sm. ex Kunze,species,NA,valid,Bot. Zeitung (Berlin) 4: 441. 1846,synonym,wfo-0001118523,2022-11-03,2026-12-06
+modify,wfo-0001122611,Asplenium platyphyllum,Baker,species,NA,valid,J. Bot. 28: 264 (1890),synonym,wfo-0001254220,2022-04-16,2026-12-06
+modify,wfo-1000072889,Asplenium platyphyllum,J.Sm.,species,NA,invalid,J. Bot. 8: 408 (1841),synonym,wfo-0000159283,2024-09-13,2026-12-06
+modify,wfo-0000158895,Asplenium scandens,J.Sm. ex Houlston & T.Moore,species,wfo-4000003342,valid,Gard. Mag. Bot. 3. 260. 1851 (1851),accepted,NA,2022-04-16,2026-12-06
+modify,wfo-0000158884,Asplenium scandens,J.Sm.,species,NA,invalid,"J. Bot. (Hooker) 3: 408, (nomen) (1841)",synonym,wfo-0000158895,2022-04-16,2026-12-06
+modify,wfo-0000153482,Asplenium calophyllum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154612,2022-04-16,2026-12-06
+modify,wfo-0000158247,Asplenium persicifolium,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-1200067815,2022-04-16,2026-12-06
+modify,wfo-0000158661,Asplenium salicinum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-1200067815,2022-04-16,2026-12-06
+modify,wfo-0000158362,Asplenium prionurus,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0001122598,2022-04-16,2026-12-06
+modify,wfo-0001128291,Diplazium brevisorum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154758,2022-04-16,2026-12-06
+modify,wfo-0000154477,Diplazium ebenum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154467,2022-04-16,2026-12-06
+modify,wfo-1000072539,Asplenium tomentosum,Mett.,species,NA,NA,"Aspl. 182, n. 209 (1849)",synonym,wfo-0001226896,2024-09-13,2026-12-06
+modify,wfo-1000073030,Asplenium tomentosum,(Blume) Hook.,species,NA,NA,Sp. Fil. 3: 249 (1860),synonym,wfo-0001255199,2024-09-13,2026-12-06
+modify,wfo-0001112297,Asplenium tomentosum,Lam.,species,NA,valid,Encycl. [J. Lamarck & al.] 2(1): 308 (1786),synonym,wfo-0001114236,2022-04-16,2026-12-06
+modify,wfo-0000154465,Diplazium deflexum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 407 (1841),synonym,wfo-0001255199,2022-04-16,2026-12-06
+modify,wfo-0000154375,Diplazium affine,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 407 (1841),synonym,wfo-0000154495,2022-04-16,2026-12-06
+modify,wfo-0000150835,Pteris connexa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001107864,2022-04-16,2026-12-06
+modify,wfo-0000150859,Pteris decussata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 1841,synonym,wfo-0001253214,2022-04-16,2026-12-06
+modify,wfo-0000150775,Pteris asperiuscula,Willd. ex C.Presl.,species,NA,invalid,Tent. Pterid. 145. 1836 (nomen) (1836),unchecked,NA,2022-04-16,2026-12-06
+modify,wfo-1000074972,Pteris asperula,J.Sm. ex Hieron.,species,NA,valid,Hedwigia 55: 362 (1914),synonym,wfo-1000069421,2024-09-13,2026-12-06
+modify,wfo-0000150776,Pteris asperula,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-1000069421,2022-04-16,2026-12-06
+modify,wfo-0000150880,Pteris distans,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 1841,synonym,wfo-1200101246,2022-04-16,2026-12-06
+modify,wfo-0001236530,Pteris luschnathiana,(Klotzsch) Baker,species,NA,NA,Syn. Fil. (Hooker & Baker) 172 (1867),synonym,wfo-0001112638,2022-04-16,2026-12-06
+modify,wfo-1000072125,Pteris propinqua,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001123774,2024-09-12,2026-12-06
+modify,wfo-0000150937,Pteris heterodactyla,Reinw. ex J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001109288,2022-04-16,2026-12-06
+modify,wfo-0000151045,Pteris opaca,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0000151061,2022-04-16,2026-12-06
+modify,wfo-0000148355,Gymnopteris subrepanda,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146794,2022-04-16,2026-12-06
+modify,wfo-0001266994,Gymnopteris trilobata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001266988,2022-04-16,2026-12-06
+modify,wfo-0000162800,Gymnopteris turckheimii,Christ,species,NA,NA,Bull. Herb. Boissier II(6): 290. 1916,synonym,wfo-0001036069,2022-04-16,2026-12-06
+modify,wfo-0000148337,Gymnopteris normalis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000148489,2022-04-16,2026-12-06
+modify,wfo-0001260644,Photinopteris simplex,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001422027,2022-04-16,2026-12-06
+modify,wfo-0001117810,Photinopteris speciosa,Blume ex C.Presl,species,NA,NA,Epimel. Bot. 264 (1851),synonym,wfo-0001422027,2022-04-16,2026-12-06
+modify,wfo-0001260646,Photinopteris horsfieldii,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403. 1841,synonym,wfo-0001422027,2022-04-16,2026-12-06
+modify,wfo-0000142538,Cyrtogonium sinuosum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146795,2022-04-16,2026-12-06
+modify,wfo-0000142531,Cyrtogonium laciniatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001286902,2022-04-16,2026-12-06
+modify,wfo-0000157877,Polybotrya hamiltoniana,C.Presl,species,NA,NA,1836,synonym,wfo-0000146778,2022-04-16,2026-12-06
+modify,wfo-0001114888,Polybotrya articulata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001114889,2022-04-16,2026-12-06
+modify,wfo-1200117784,Polybotrya articulata,J.Sm. ex Fée,species,NA,NA,"Mém. Foug., 2. Hist. Acrostich. 74 (-75, t.37) (1845)",synonym,wfo-0001114889,2026-04-13,2026-12-06
+modify,wfo-0000144185,Polybotrya aspidioides,Griseb.,species,NA,NA,Cat. Pl. Cub. [Grisebach] 276 (1866),synonym,wfo-1000079331,2022-04-16,2026-12-06
+modify,wfo-0000157876,Polybotrya aspleniifolia,C.Presl,species,NA,NA,1836,synonym,wfo-0000146739,2022-04-16,2026-12-06
+modify,wfo-1200144393,Polybotrya appendiculata var. marginata,C.Chr.,variety,NA,NA,NA,synonym,wfo-0001114885,2026-11-11,2026-12-06
+modify,wfo-0001265550,Polybotrya apiifolia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001336957,2022-04-16,2026-12-06
+modify,wfo-0001125293,Egenolfia serrulata,(J.Sm. ex Fée) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. : 358 (1852)",synonym,wfo-0001257605,2022-04-16,2026-12-06
+modify,wfo-0001125292,Polybotrya serrulata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001257605,2022-04-16,2026-12-06
+modify,wfo-0000148141,Drynaria dubia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0001425790,2022-04-16,2026-12-06
+modify,wfo-0000148203,Drynaria subfalcata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-1000033009,2022-04-16,2026-12-06
+modify,wfo-0000148166,Drynaria longissima,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),unchecked,NA,2022-04-16,2026-12-06
+modify,wfo-0000148208,Drynaria undulata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000148663,2022-04-16,2026-12-06
+modify,wfo-0000150137,Polypodium tenuilore,Kunze ex Mett.,species,NA,NA,"Abh. Senckenberg. Naturf. Ges. 2(1): 86, n. 150, t.1, f.28 (1856)",synonym,wfo-0000148679,2022-04-16,2026-12-06
+modify,wfo-0000148205,Drynaria tenuiloris,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000148679,2022-04-16,2026-12-06
+modify,wfo-0000148146,Drynaria glauca,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000150291,2022-04-16,2026-12-06
+modify,wfo-0000150261,Pyrrosia splendens,(C.Presl) Ching,species,wfo-4000032323,valid,Bull. Chin. Bot. Soc. 1: 68 (1935),accepted,NA,2022-04-16,2026-12-06
+modify,wfo-0000148777,Niphobolus splendens,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 396 (1841),synonym,wfo-0000150261,2022-04-16,2026-12-06
+modify,wfo-0001118378,Goniopteris aspera,(C.Presl) C.Presl,species,NA,valid,Tent. Pterid. 183 (1836),synonym,wfo-0001128160,2022-04-16,2026-12-06
+modify,wfo-1000073586,Goniopteris aspera,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 396 (1841),synonym,wfo-0001035053,2024-09-13,2026-12-06
+modify,wfo-0000147675,Notholaena densa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 395 (1841),synonym,wfo-0001123971,2022-04-16,2026-12-06
+drop,wfo-0000150154,Polypodium trichodes,Reinw.,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
+modify,wfo-0000150153,Polypodium trichodes,Reinw. ex J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001107352,2022-04-16,2026-12-06
+modify,wfo-0000149217,Polypodium asperulum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001107361,2022-04-16,2026-12-06
+modify,wfo-0000149925,Polypodium recedens,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001115281,2022-04-16,2026-12-06
 modify,wfo-0001124330,Hemiphlebium hymenoides,(Hedw.) Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 46 1875,synonym,wfo-0001112259,2022-04-16,2026-12-05
 modify,wfo-0001118500,Feea osmundoides,(DC. ex Poir.) Copel.,species,NA,NA,"Philipp. J. Sci. 67: 74, t.9. 1938",synonym,wfo-0000146580,2022-04-16,2026-12-05
 modify,wfo-1200107018,Trichomanes proliferum f. minutum,(Blume) Manickam & Irudarajay,form,NA,NA,Pterid. Fl. W. Ghats S. India 151-152 (1992),synonym,wfo-1000026526,2024-09-12,2026-12-05

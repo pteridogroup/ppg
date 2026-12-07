@@ -1045,9 +1045,9 @@ wfo-0000140429,Davallia aculeata,Spreng.,species,NA,NA,"Anleit. 3: 150, t.5, f.3
 wfo-0000140430,Davallia aculeata,Sw.,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000140431,Davallia aemula,Mett.,species,NA,NA,Linnaea 36(2): 144 (1869),synonym,wfo-0000140626,2022-04-16,2025-03-19
 wfo-0000140432,Davallia affinis,Hook.,species,NA,NA,Sp. Fil. [W. J. Hooker] 1: 158 (1846),synonym,wfo-0001428908,2022-04-16,2025-04-08
-wfo-0000140433,Davallia alata,Blume,species,NA,NA,Enum. Pl. Javae 2: 230 (1828),synonym,wfo-0000145468,2022-04-16,2024-12-16
+wfo-0000140433,Davallia alata,Blume,species,NA,valid,Enum. Pl. Javae 2: 230 (1828),synonym,wfo-0000145468,2022-04-16,2026-12-06
 wfo-0000140434,Davallia alata,Heward,species,NA,NA,Mag. Nat. Hist. II. 2. 465. 1838 (1838),synonym,wfo-0001109373,2022-04-16,2024-12-16
-wfo-0000140435,Davallia alata,J.Sm.,species,NA,illegitimate,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001124802,2022-04-16,2024-12-16
+wfo-0000140435,Davallia alata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001124802,2022-04-16,2026-12-06
 wfo-0000140436,Davallia alexandri,Hillebr.,species,NA,NA,Short Syn. Hawaiian Ferns 4 (1873),synonym,wfo-0000154654,2022-04-16,2025-03-19
 wfo-0000140437,Davallia alpina,Blume,species,NA,NA,Enum. Pl. Javae 2: 231 (1828),synonym,wfo-0001124812,2022-04-16,2024-12-16
 wfo-0000140438,Davallia amboynensis,Hook.,species,NA,NA,"Sp. Fil. [W. J. Hooker] 1: 178, t.56C (1846)",synonym,wfo-0000141479,2022-04-16,2025-03-19
@@ -1365,7 +1365,7 @@ wfo-0000140753,Humata trukensis,H.Itô,species,NA,NA,"Iconogr. Pl. Asiae Orient.
 wfo-0000140754,Humata undulata,(Alderw.) M.Kato & Tsutsumi,species,NA,NA,Acta Phytotax. Geobot. 59(1): 13 (2008),synonym,wfo-0000140659,2022-04-16,2025-03-19
 wfo-0000140755,Humata viscidula,Alderw.,species,NA,NA,Malayan Ferns 294 (1909),synonym,wfo-0000140665,2022-04-16,2025-04-08
 wfo-0000140756,Humata werneri,Copel.,species,NA,NA,"Univ. Calif. Publ. Bot. 12: 400., t. 53 b (1931)",synonym,wfo-0001124812,2022-04-16,2024-12-16
-wfo-0000140757,Leucostegia affinis,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-0001428908,2022-04-16,2025-04-08
+wfo-0000140757,Leucostegia affinis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-0001428908,2022-04-16,2026-12-06
 wfo-0000140758,Leucostegia alternifrons,(Dennst.) M.R.Almeida & S.M.Almeida,species,NA,NA,J. Bombay Nat. Hist. Soc. 90(3): 423 (1994),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000140759,Leucostegia borneensis,(Hook.) J.Sm.,species,NA,NA,Ferns Brit. Foreign 77 (1866),synonym,wfo-0000140461,2022-04-16,2026-10-24
 wfo-0000140760,Leucostegia cicutarioides,(Baker) C.Chr.,species,NA,NA,"Index Filic., Suppl. Tert. 120 (1934)",synonym,wfo-0001422292,2022-04-16,2025-04-11
@@ -1800,7 +1800,7 @@ wfo-0000141199,Microlepia caudigera,T.Moore,species,wfo-4000024129,valid,Index F
 wfo-0000141200,Microlepia chaerophylla,(Wall. ex Hook.) Ettingsh.,species,NA,NA,"Farnkr. Jetztw. 208, t.142, f.2 (1865)",synonym,wfo-0001122649,2022-04-16,2025-05-22
 wfo-0000141201,Microlepia ciliata,Copel.,species,NA,NA,Polypod. Phil. Isl. 55 (1905),synonym,wfo-1000074485,2022-04-16,2025-04-08
 wfo-0000141203,Microlepia coniifolia,(Hook.) Fée,species,NA,NA,"Mém. Foug., 11. Hist. Foug. Antil. 93 (1866)",synonym,wfo-0001112343,2022-04-16,2025-03-19
-wfo-0000141204,Microlepia cristata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-0000141287,2022-04-16,2024-12-16
+wfo-0000141204,Microlepia cristata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-0000141287,2022-04-16,2026-12-06
 wfo-0000141205,Microlepia cystopteroides,Pr.; Ettingsh.,species,NA,NA,Farnkr. Jetztw. : 209 (1865),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000141206,Microlepia decurrens,(Hook.) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 326 (1852)",synonym,wfo-0001124802,2022-04-16,2026-10-24
 wfo-0000141207,Microlepia denhami,T.Moore,species,NA,NA,Index Fil. : 292 (1861),synonym,wfo-0001256629,2022-04-16,2024-06-04
@@ -3110,14 +3110,14 @@ wfo-0000142527,Cyrtogonium costatum,(C.Presl) J.Sm.,species,NA,NA,J. Bot. (Hooke
 wfo-0000142528,Cyrtogonium crispatulum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 154 (1841),synonym,wfo-0000146746,2022-04-16,2024-12-16
 wfo-0000142529,Cyrtogonium diversifolium,(Blume) J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146794,2022-04-16,2024-12-16
 wfo-0000142530,Cyrtogonium flagelliferum,(Wall. ex Hook. & Grev.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 154 (1841),synonym,wfo-0001117296,2022-04-16,2024-12-16
-wfo-0000142531,Cyrtogonium laciniatum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001286902,2022-04-16,2024-12-16
+wfo-0000142531,Cyrtogonium laciniatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001286902,2022-04-16,2026-12-06
 wfo-0000142532,Cyrtogonium palustre,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 86, t.12 (1854)",synonym,wfo-0000146766,2022-04-16,2025-03-19
 wfo-0000142533,Cyrtogonium pinnatum,J.Sm.,species,NA,NA,Hist. Fil. 142 (1875),synonym,wfo-0001257157,2022-04-16,2025-03-19
 wfo-0000142534,Cyrtogonium punctulatum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 154 (1841),synonym,wfo-0001108561,2022-04-16,2024-12-16
 wfo-0000142535,Cyrtogonium repandum,(Blume) J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146787,2022-04-16,2024-12-16
 wfo-0000142536,Cyrtogonium rivulare,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 85, t.11, f.3 (1854)",synonym,wfo-0000146788,2022-04-16,2025-03-19
 wfo-0000142537,Cyrtogonium scandens,(Raddi) J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 154 (1841),synonym,wfo-0000157907,2022-04-16,2024-12-16
-wfo-0000142538,Cyrtogonium sinuosum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146795,2022-04-16,2024-12-16
+wfo-0000142538,Cyrtogonium sinuosum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146795,2022-04-16,2026-12-06
 wfo-0000142539,Cyrtogonium subcrenatum,(Hook. & Grev.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 154 (1841),synonym,wfo-0001243494,2022-04-16,2024-12-16
 wfo-0000142540,Cyrtogonium virens,(Wall. ex Hook. & Grev.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 154 (1841),synonym,wfo-0001115227,2022-04-16,2024-12-16
 wfo-0000142541,Cyrtomium beddomei,S.R.Ghosh,species,NA,NA,J. Econ. Taxon. Bot. 5(2): 495 (1984),synonym,wfo-0001035920,2022-04-16,2024-12-16
@@ -4473,7 +4473,7 @@ wfo-0000143904,Nephrodium microcarpum,C.Presl,species,NA,NA,Tent. Pterid. 81 (18
 wfo-0000143905,Nephrodium microchlamys,Baker,species,NA,NA,"J. Linn. Soc., Bot. 15: 107 (1876)",synonym,wfo-0000153038,2022-04-16,2024-12-16
 wfo-0000143906,Nephrodium milnei,Hook.,species,NA,NA,1861,synonym,wfo-0000144660,2022-04-16,2024-12-16
 wfo-0000143907,Nephrodium molliusculum,Bedd.,species,NA,NA,Suppl. Ferns Brit. Ind. 68 (1892),synonym,wfo-0001331070,2022-04-16,2025-03-19
-wfo-0000143908,Nephrodium mucronatum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0000152917,2022-04-16,2024-12-16
+wfo-0000143908,Nephrodium mucronatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0000152917,2022-04-16,2026-12-06
 wfo-0000143909,Nephrodium multifidum,Rich.,species,NA,NA,Sert. Astrol. XXXIX (1834),synonym,wfo-0001109174,2022-04-16,2025-03-19
 wfo-0000143910,Nephrodium multijugum,Baker,species,NA,NA,Syn. Fil. : 291 (1867),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000143911,Nephrodium multisetosum,Baker,species,NA,NA,Ann. Bot. (Oxford) 5(3): 324 (1891),synonym,wfo-0001267135,2022-04-16,2025-03-19
@@ -4579,7 +4579,7 @@ wfo-0000144012,Nephrodium sherringiae,Jenman,species,NA,NA,J. Bot. 25: 99 (1887)
 wfo-0000144013,Cryptogramma cordifolia,(Lag.) Prantl,species,NA,NA,Bot. Jahrb. Syst. 3(5): 414 (1882),synonym,wfo-0001113037,2022-04-16,2024-12-16
 wfo-0000144014,Nephrodium siifolium,(Willd.) Baker,species,NA,NA,Syn. Fil. (Hooker & Baker) 299 (1867),synonym,wfo-1000070088,2022-04-16,2025-03-19
 wfo-0000144015,Nephrodium sikkimense,(Bedd.) C.B.Clarke,species,NA,NA,"Trans. Linn. Soc. London, Bot. 1(8): 525 (1880)",synonym,wfo-0001117951,2022-04-16,2025-03-19
-wfo-0000144016,Nephrodium simplicifolium,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 411 (1841),synonym,wfo-0000153062,2022-04-16,2024-12-16
+wfo-0000144016,Nephrodium simplicifolium,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 411 (1841),synonym,wfo-0000153062,2022-04-16,2026-12-06
 wfo-0000144017,Nephrodium sintenisii,(Kuhn) Baker,species,NA,NA,Ann. Bot. (Oxford) 5(3): 327 (1891),synonym,wfo-1000044579,2022-04-16,2025-03-19
 wfo-0000144018,Nephrodium sitiorum,Jenman,species,NA,NA,"Bull. Bot. Dept., Jamaica, n.s., 3: 46 (1896)",unchecked,NA,2022-04-16,2025-12-15
 wfo-0000144019,Nephrodium slossonae,Hahne,species,NA,NA,Allg. Bot. Z. Syst. 10: 103 (1904),synonym,wfo-0001115005,2022-04-16,2024-12-16
@@ -4747,7 +4747,7 @@ wfo-0000144181,Podopeltis plantaginea,(Jacq.) Fée,species,NA,NA,Mem. Soc. Mus. 
 wfo-0000144182,Podopeltis sinuata,J.Sm.,species,NA,NA,Hist. Fil. 199 (1875),synonym,wfo-0001284569,2022-04-16,2025-03-19
 wfo-0000144183,Dictyogramme latifolia,(Blume) Trevis.,species,NA,NA,"Atti Reale Ist. Veneto Sci. Lett. Arti ser. 5, 3: 592 (1877)",synonym,wfo-0001122703,2022-04-16,2025-03-19
 wfo-0000144184,Dictyogramme latipes,(Kunze) Trevis.,species,NA,NA,"Atti Reale Ist. Veneto Sci. Lett. Arti ser. 5, 3: 592 (1877)",synonym,wfo-0001266555,2022-04-16,2025-03-19
-wfo-0000144185,Polybotrya aspidioides,Griseb.,species,NA,NA,Cat. Pl. Cub. [Grisebach] 276 (1866),unchecked,NA,2022-04-16,2025-02-05
+wfo-0000144185,Polybotrya aspidioides,Griseb.,species,NA,NA,Cat. Pl. Cub. [Grisebach] 276 (1866),synonym,wfo-1000079331,2022-04-16,2026-12-06
 wfo-0000144186,Dictyogramme manniana,(Hook.) Trevis.,species,NA,NA,"Atti Reale Ist. Veneto Sci. Lett. Arti ser. 5, 3: 592 (1877)",synonym,wfo-0001347071,2022-04-16,2025-03-19
 wfo-0000144187,Polybotrya caenopteris,(Kunze) Christ,species,NA,NA,NA,synonym,wfo-0001114788,2022-04-16,2026-11-17
 wfo-0000144188,Dictyogramme obtusa,(Bory ex Willd.) Trevis.,species,NA,NA,"Atti Reale Ist. Veneto Sci. Lett. Arti ser. 5, 3: 592 (1877)",synonym,wfo-0001347070,2022-04-16,2025-03-19
@@ -4988,7 +4988,7 @@ wfo-0000144422,Polystichum neozelandicum,Fée,species,wfo-4000030832,valid,"Mém
 wfo-0000144423,Polystichum nitens,(Fée) Fée,species,NA,NA,"Mém. Foug., 8. Ic. Esp. Nouv. 127 (1857)",synonym,wfo-0001118612,2022-04-16,2025-12-01
 wfo-0000144424,Polystichum nudum,Copel.,species,NA,NA,Philipp. J. Sci. 1(Suppl. 2): 145 (1906),synonym,wfo-0000144411,2022-04-16,2024-12-16
 wfo-0000144425,Polystichum nymphale,(G.Forst.) Gaudich.,species,NA,NA,Voy. Uranie [Freycinet] 330 (1828),synonym,wfo-0001107250,2022-04-16,2026-11-02
-wfo-0000144426,Polystichum obtusum,J.Sm.,species,NA,valid,"J. Bot. (Hooker) 3: 412. 1841, nomen; & Pr. Epim. 53. 1849",synonym,wfo-1200067820,2022-04-16,2025-12-15
+wfo-0000144426,Polystichum obtusum,J.Sm.,species,NA,invalid,"J. Bot. (Hooker) 3: 412. 1841, nomen; & Pr. Epim. 53. 1849",synonym,wfo-1200067820,2022-04-16,2026-12-06
 wfo-0000144427,Polystichum obtusum,Dulac,species,NA,NA,Fl. Hautes-Pyrénées : 33 (1867),synonym,wfo-0001425773,2022-04-16,2024-12-16
 wfo-0000144428,Polystichum ocellatum,Schott,species,NA,NA,Gen. Fil. [Schott] ad t.9 (1834),synonym,wfo-0001116283,2022-04-16,2025-03-19
 wfo-0000144429,Polystichum oculatum,(Hook.) J.B.Armstr.,species,wfo-4000030832,valid,Trans. & Proc. New Zealand Inst. 13: 364 (1881),accepted,NA,2022-04-16,2025-03-19
@@ -5136,7 +5136,7 @@ wfo-0000144573,Sagenia grandifolia,(Presl) Hosok.,species,NA,NA,Trans. Nat. Hist
 wfo-0000144574,Sagenia heterocarpa,Bedd.,species,NA,NA,Ferns Brit. India 1: t.47 (1865),synonym,wfo-0000144657,2022-04-16,2025-03-19
 wfo-0000144575,Sagenia hippocrepis,(Jacq.) C.Presl,species,NA,NA,"Tent. Pterid. 87, t. 2, f. 24, 25 (1836)",synonym,wfo-0001109383,2022-04-16,2026-12-03
 wfo-0000144576,Sagenia hippocrepis,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 181 (1854)",synonym,wfo-0001127941,2022-04-16,2024-12-16
-wfo-0000144577,Sagenia intermedia,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 410 (1841),synonym,wfo-0001423316,2022-04-16,2024-12-16
+wfo-0000144577,Sagenia intermedia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 410 (1841),synonym,wfo-0001423316,2022-04-16,2026-12-06
 wfo-0000144578,Sagenia irregularis,B.S.Williams,species,NA,NA,New Gen. Pl. Cat. 28. 1883,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000144579,Sagenia labrusca,(Hook.) Christ,species,NA,NA,Ann. Jard. Bot. Buitenzorg 20(1): 108 (1905),synonym,wfo-0001266976,2022-04-16,2025-05-22
 wfo-0000144580,Sagenia macrodonta,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 313, t.24A, f.1 (1852)",synonym,wfo-0001118692,2022-04-16,2025-03-19
@@ -5147,7 +5147,7 @@ wfo-0000144584,Sagenia menisciicarpa,T.Moore,species,NA,NA,Index Fil. (T.Moore) 
 wfo-0000144585,Sagenia menyanthidis,(C.Presl) T.Moore,species,NA,NA,Index Fil. (T.Moore) 5: 96 (1858),synonym,wfo-0001266921,2022-04-16,2025-05-22
 wfo-0000144586,Sagenia palmata,(Mett.) Christ,species,NA,NA,Ann. Jard. Bot. Buitenzorg 20(1): 108 (1905),synonym,wfo-0001119358,2022-04-16,2025-05-22
 wfo-0000144587,Sagenia pica,T.Moore,species,NA,NA,Index Fil. (T.Moore) 5: 90 (1858),synonym,wfo-0001042082,2022-04-16,2025-03-19
-wfo-0000144588,Sagenia platyphylla,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 410 (1841),synonym,wfo-0001118692,2022-04-16,2024-12-16
+wfo-0000144588,Sagenia platyphylla,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 410 (1841),synonym,wfo-0001118692,2022-04-16,2026-12-06
 wfo-0000144589,Sagenia polymorpha,(Wall. ex Hook.) Christ,species,NA,NA,Ann. Jard. Bot. Buitenzorg 20(1): 108 (1905),synonym,wfo-0001123568,2022-04-16,2025-03-19
 wfo-0000144590,Sagenia pteropoda,(Baker) Christ,species,NA,NA,Ann. Jard. Bot. Buitenzorg 20(1): 108 (1905),synonym,wfo-0001115927,2022-04-16,2025-05-22
 wfo-0000144591,Doryopteris rosenstockii,Brade,species,NA,NA,"Bol. Mus. Nac. Rio de Janeiro 7(3): 143, pl. 8 (1931)",synonym,wfo-0001318947,2022-04-16,2025-03-19
@@ -5384,7 +5384,7 @@ wfo-0000144823,Gymnogramma acuminata,Baker,species,NA,NA,J. Bot. 26: 326 (1888),
 wfo-0000144824,Gleichenia moniliformis,T.Moore,species,NA,NA,Index Fil. (T.Moore) 20: 379 (1862),synonym,wfo-0001261338,2022-04-16,2025-03-19
 wfo-0000144825,Gleichenia montaguei,Compton,species,NA,NA,"J. Linn. Soc., Bot. 45: 453 (1922)",synonym,wfo-0000497530,2022-04-16,2025-03-19
 wfo-0000144826,Gleichenia monticola,Ridl.,species,NA,NA,"Trans. Linn. Soc. London, Bot. 9(1): 252 (1916)",synonym,wfo-0001254557,2022-04-16,2025-03-19
-wfo-0000144827,Gleichenia mucronata,Reinw.; J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 420 (1841),synonym,wfo-0001107285,2022-04-16,2024-12-16
+wfo-0000144827,Gleichenia mucronata,Reinw. ex J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 420 (1841),synonym,wfo-0001107285,2022-04-16,2026-12-06
 wfo-0000144828,Gymnogramma acuminatum,Kaulf.,species,NA,NA,Enum. Filic. 70 (1824),synonym,wfo-0001114237,2022-04-16,2025-03-19
 wfo-0000144829,Gleichenia oceanica,Kuhn,species,NA,NA,Verh. K.K. Zool.-Bot. Ges. Wien 19: 583 (1869),synonym,wfo-0000497519,2022-04-16,2025-03-19
 wfo-0000144830,Gleichenia oligocarpa,(Phil.) C.Chr.,species,NA,NA,Index Filic. 323 (1905),synonym,wfo-0001124286,2022-04-16,2025-05-22
@@ -6184,7 +6184,7 @@ wfo-0000145632,Callistopteris muluensis,K.Iwats.,species,NA,NA,"Acta Phytotax. G
 wfo-0000145633,Callistopteris polyantha,(Hook.Night.) Copel.,species,NA,NA,Philipp. J. Sci. 67: 65 (1938),synonym,wfo-1000075002,2022-04-16,2026-07-14
 wfo-0000145634,Callistopteris superba,(Backh. ex T.Moore) Ebihara & K.Iwats.,species,NA,NA,Blumea 51(2): 249 (2006),synonym,wfo-1000070091,2022-04-16,2024-12-16
 wfo-0000145635,Cephalomanes acrosorum,(Copel.) Copel.,species,NA,NA,Philipp. J. Sci. 67: 68 (1938),synonym,wfo-0001320667,2022-04-16,2024-12-16
-wfo-0000145636,Cephalomanes alatum,C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 334 (1848),synonym,wfo-0001359211,2022-04-16,2025-03-19
+wfo-0000145636,Cephalomanes alatum,C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 334 (1848),synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0000145637,Cephalomanes asplenioides,C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 334 (1848),synonym,wfo-0001226991,2022-04-16,2025-03-19
 wfo-0000145638,Gymnogramma lherminieri,Bory,species,NA,NA,"Linnaea 23(2): 255, 310 (1850)",synonym,wfo-0001109227,2022-04-16,2025-03-19
 wfo-0000145639,Cephalomanes bauerianum,(Endl.) P.S.Green,species,NA,NA,Kew Bull. 48(3): 618 (1993),synonym,wfo-0000145631,2022-04-16,2024-12-16
@@ -6368,7 +6368,7 @@ wfo-0000145818,Hymenophyllum bamlerianum,Rosenst.,species,NA,NA,Repert. Spec. No
 wfo-0000145819,Gymnogramma namaquensis,Pappe & Rawson,species,NA,NA,Syn. Fil. Afr. Austr. 42 (1858),synonym,wfo-0001043832,2022-04-16,2025-03-19
 wfo-0000145820,Hymenophyllum batuense,Rosenst.,species,wfo-3500001571,valid,"Bull. Jard. Bot. Buitenzorg Ser. 2, II: 22 (1911)",accepted,NA,2022-04-16,2026-10-23
 wfo-0000145821,Hymenophyllum bertoroi,Hook.,species,NA,valid,"Sp. Fil. [W. J. Hooker] 1: 93, t.33C (1844)",synonym,wfo-1200007586,2022-04-16,2025-03-19
-wfo-0000145822,Hymenophyllum bibraianum,Sturm,species,NA,NA,Flora 36: 361 (1853),synonym,wfo-0001111486,2022-04-16,2024-12-16
+wfo-0000145822,Hymenophyllum bibraianum,J.W.Sturm,species,NA,NA,Flora 36: 361 (1853),synonym,wfo-0001111486,2022-04-16,2026-12-07
 wfo-0000145823,Hymenophyllum bicolanum,Copel.,species,NA,valid,"Philipp. J. Sci. 64: 31, t.10 (1937)",synonym,wfo-0000146060,2022-04-16,2025-03-19
 wfo-0000145824,Hymenophyllum bifarium,Mett.; Sadeb.,species,NA,NA,Nat. Pflanzenfam. [Engler & Prantl] 1(4): 108 (1899),synonym,wfo-0001119705,2022-04-16,2025-03-19
 wfo-0000145825,Hymenophyllum bismarckianum,Christ,species,NA,NA,Nachtr. Fl. Schutzgeb. Südsee [Schumann & Lauterbach] 34 (1905),synonym,wfo-0000146035,2022-04-16,2025-03-19
@@ -6395,7 +6395,7 @@ wfo-0000145845,Hymenophyllum caudatum,Bosch,species,wfo-3500001683,valid,Ned. Kr
 wfo-0000145846,Hymenophyllum cernuum,A.Gepp,species,NA,valid,Fl. Arfak Mts. [Gibbs] 68 (1917),synonym,wfo-0000146043,2022-04-16,2025-03-19
 wfo-0000145847,Hymenophyllum cheesemanii,Baker,species,NA,NA,Hooker's Icon. Pl. 12: t. 1132. 1873; HB. 464 (1873),synonym,wfo-0000145808,2022-04-16,2024-12-16
 wfo-0000145848,Hymenophyllum chiloense,Hook.,species,NA,NA,"Sp. Fil. [W. J. Hooker] 1: 90, t.32A (1844)",synonym,wfo-0001111466,2022-04-16,2025-03-19
-wfo-0000145849,Hymenophyllum chrysothrix,Sturm,species,NA,NA,Fl. hras. 1(2): 298. 1859 ; & Bot. Zeit. 1859. 299,unchecked,NA,2022-04-16,2024-06-04
+wfo-0000145849,Hymenophyllum chrysothrix,J.W.Sturm,species,NA,NA,Fl. hras. 1(2): 298. 1859 ; & Bot. Zeit. 1859. 299,unchecked,NA,2022-04-16,2026-12-07
 wfo-0000145850,Hymenophyllum cincinnatum,A.Gepp,species,NA,valid,Fl. Arfak Mts. [Gibbs] 68 (1917),synonym,wfo-0000146043,2022-04-16,2025-03-19
 wfo-0000145851,Hymenophyllum convolutum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 4. 400. 1859 (1859),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000145852,Hymenophyllum copelandianum,Alderw.,species,NA,NA,Bull. Jard. Bot. Natl. Belg. II(VII): 19 (1912),synonym,wfo-0000146035,2022-04-16,2025-03-19
@@ -6403,7 +6403,7 @@ wfo-0000145853,Gymnogramma oppositans,Fée,species,NA,NA,Crypt. Vasc. Bresil 1: 
 wfo-0000145854,Hymenophyllum cristulatum,Rosenst.,species,NA,NA,Repert. Spec. Nov. Regni Veg. 5: 14 (1908),synonym,wfo-0000146053,2022-04-16,2024-12-16
 wfo-0000145855,Hymenophyllum cruegeri,C.A.Müll.,species,NA,NA,NA,synonym,wfo-0001112114,2022-04-16,2024-12-16
 wfo-0000145856,Hymenophyllum crugeri,Mull.,species,NA,NA,Bot. Zeitung (Berlin) 12: 722 (1854),unchecked,NA,2022-04-16,2024-06-04
-wfo-0000145857,Hymenophyllum cubense,Sturm,species,NA,NA,Bot. Zeitung (Berlin) 17: 298 (1859),synonym,wfo-0001128637,2022-04-16,2025-03-19
+wfo-0000145857,Hymenophyllum cubense,J.W.Sturm,species,NA,NA,Bot. Zeitung (Berlin) 17: 298 (1859),synonym,wfo-0001128637,2022-04-16,2026-12-07
 wfo-0000145858,Hymenophyllum daedaleum,Blume,species,NA,NA,Enum. Pl. Javae 2: 222 (1828),synonym,wfo-0001124401,2022-04-16,2024-12-16
 wfo-0000145859,Hymenophyllum delicatissimum,Fée,species,NA,NA,"Crypt. Vasc. Bresil 2: 83, t.105, f.1 (1872)",synonym,wfo-0001112114,2022-04-16,2025-03-19
 wfo-0000145860,Hymenophyllum delicatulum,Sehnem,species,wfo-3500000612,valid,"Sellowia 7: 304, t.1, f.6 (1956)",accepted,NA,2022-04-16,2026-10-23
@@ -6441,7 +6441,7 @@ wfo-0000145891,Hymenophyllum frankliniae,Colenso,species,wfo-3500000612,valid,Ta
 wfo-0000145892,Hymenophyllum franklinianum,Colenso,species,NA,NA,Tasmanian J. Nat. Sci. 2: 183 (1844),synonym,wfo-0000145891,2022-04-16,2025-03-19
 wfo-0000145893,Hymenophyllum fraseri,Mett. ex Fourn.,species,NA,NA,Mexic. Pl. 1: 63 (1872),synonym,wfo-0001108937,2022-04-16,2024-12-16
 wfo-0000145894,Hymenophyllum fuertesii,Brause,species,NA,NA,Symb. Antill. (Urban). 7(4): 484 (1913),synonym,wfo-0001128637,2022-04-16,2025-03-19
-wfo-0000145896,Hymenophyllum gardnerianum,Sturm.,species,NA,NA,Fl. Bras. (Martius) 1(2): 297 (1859),synonym,wfo-0001124473,2022-04-16,2025-03-19
+wfo-0000145896,Hymenophyllum gardnerianum,J.W.Sturm,species,NA,NA,Fl. Bras. (Martius) 1(2): 297 (1859),synonym,wfo-0001124473,2022-04-16,2026-12-07
 wfo-0000145897,Hymenophyllum geluense,Rosenst.,species,wfo-3500001571,valid,Repert. Spec. Nov. Regni Veg. 5: 372 (1908),accepted,NA,2022-04-16,2026-10-23
 wfo-0000145899,Hymenophyllum glebarium,Christ,species,NA,NA,Index Filic. 362 (1906),synonym,wfo-0001111467,2022-04-16,2025-03-19
 wfo-0000145900,Hymenophyllum gorgoneum,Copel.,species,wfo-3500001571,valid,"Philipp. J. Sci. 64: 60, t.26 (1937)",accepted,NA,2022-04-16,2026-10-23
@@ -6647,7 +6647,7 @@ wfo-0000146103,Hymenophyllum vittatum,Copel.,species,NA,valid,"Philipp. J. Sci. 
 wfo-0000146104,Hymenophyllum whitei,Goy,species,wfo-3500003606,valid,"Queensland Naturalist 11: 127, t.1 (1941)",accepted,NA,2022-04-16,2026-10-23
 wfo-0000146105,Hymenophyllum zollingerianum,Kunze,species,NA,NA,Bot. Zeitung (Berlin) 6: 305 (1848),synonym,wfo-0001226605,2022-04-16,2025-03-19
 wfo-0000146106,Hymenostachys trollii,(Bergdolt) Pic.Serm.,species,NA,NA,Webbia 32(1): 77 (1977),synonym,wfo-0001112309,2022-04-16,2024-12-16
-wfo-0000146107,Lacostea boryana,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 50 (1875),synonym,wfo-0001359211,2022-04-16,2025-03-19
+wfo-0000146107,Lacostea boryana,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 50 (1875),synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0000146108,Lacostea guianensis,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 50 (1875),synonym,wfo-0001112303,2022-04-16,2025-03-19
 wfo-0000146109,Lacostea javanica,(Blume) Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 50 (1875),synonym,wfo-0001124572,2022-04-16,2025-05-22
 wfo-0000146110,Lacostea rhomboidea,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 50 (1875),synonym,wfo-0001124572,2022-04-16,2025-03-19
@@ -6819,7 +6819,7 @@ wfo-0000146275,Myriodon odontophyllus,(Copel.) Copel.,species,NA,NA,Philipp. J. 
 wfo-0000146276,Nesopteris intermedia,(Bosch) Copel.,species,NA,NA,Philipp. J. Sci. 67: 66 (1938),synonym,wfo-0000145685,2022-04-16,2024-12-16
 wfo-0000146277,Nesopteris superba,(Backh. ex Moore) Copel.,species,NA,NA,Philipp. J. Sci. 67: 66 (1938),synonym,wfo-1000070091,2022-04-16,2024-12-16
 wfo-0000146278,Neuromanes abruptum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 4(4): 350 (1859),synonym,wfo-0001112313,2022-04-16,2025-03-19
-wfo-0000146279,Neuromanes affine,Trevis.,species,NA,NA,Atti Reale Ist. Veneto Sci. Lett. Arti 2(2): 163 (1851),synonym,wfo-0001112313,2022-04-16,2025-03-19
+wfo-0000146279,Neuromanes affine,Trevis.,species,NA,invalid,Atti Reale Ist. Veneto Sci. Lett. Arti 2(2): 163 (1851),synonym,wfo-0001112313,2022-04-16,2026-12-07
 wfo-0000146280,Neuromanes hedwigii,Bosch,species,NA,NA,Ned. Kruidk. Arch. 4(4): 348 (1859),synonym,wfo-0001109611,2022-04-16,2025-03-19
 wfo-0000146281,Neuromanes immersum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 4(4): 349 (1859),synonym,wfo-0001109611,2022-04-16,2025-03-19
 wfo-0000146282,Neuromanes kaulfussii,Bosch,species,NA,NA,Ned. Kruidk. Arch. 4(4): 348 (1859),synonym,wfo-0001109611,2022-04-16,2025-03-19
@@ -6946,7 +6946,7 @@ wfo-0000146405,Trichomanes asnykii,Racib.,species,NA,valid,Natuurk. Tijdschr. Ne
 wfo-0000146406,Trichomanes assimile,Mett.; Kuhn,species,NA,NA,Linnaea 35(5): 386 (1868),synonym,wfo-1000026526,2022-04-16,2025-03-19
 wfo-0000146407,Trichomanes astylum,Klf.,species,NA,NA,Fl. mixt. n. 340,synonym,wfo-0001124341,2022-04-16,2025-03-19
 wfo-0000146408,Gymnogramma trichomanoides,J.Sm.,species,NA,NA,Hist. Fil. 159. 1875 (1875),unchecked,NA,2022-04-16,2024-06-04
-wfo-0000146409,Trichomanes australicum,(Bosch) Copel.,species,NA,NA,Bull. Bernice P. Bishop Mus. 59: 27 (1929),synonym,wfo-0001359211,2022-04-16,2025-05-22
+wfo-0000146409,Trichomanes australicum,(Bosch) Copel.,species,NA,NA,Bull. Bernice P. Bishop Mus. 59: 27 (1929),synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0000146410,Trichomanes barklyanum,Baker,species,NA,valid,"J. Linn. Soc., Bot. 9: 338, t.8, f.F (1866)",synonym,wfo-0000145730,2022-04-16,2025-03-19
 wfo-0000146412,Trichomanes barnardianum,F.M.Bailey,species,NA,valid,Syn. Queensl. Fl. Suppl. 3: 89 c. fig. (1890),synonym,wfo-0000145667,2022-04-16,2024-12-16
 wfo-0000146413,Adiantopsis incisa,T.Moore,species,NA,NA,Index Fil. (T.Moore) 11: 243 (1861),synonym,wfo-1000079649,2022-04-16,2025-10-13
@@ -6986,7 +6986,7 @@ wfo-0000146447,Trichomanes cultratum,Baker,species,NA,valid,J. Bot. 17: 293 (187
 wfo-0000146448,Gymnogramma vittiformis,Mett.,species,NA,NA,Fil. Hort. Bot. Lips. 40 (1856),synonym,wfo-0001117755,2022-04-16,2025-03-19
 wfo-0000146449,Trichomanes cuneatum,Christ,species,NA,NA,Bull. Herb. Boissier II(7): 649 c. fig. (1907),synonym,wfo-0000145890,2022-04-16,2025-03-19
 wfo-0000146450,Gymnogramma wallichii,Hook.,species,NA,NA,"Sp. Fil. [W. J. Hooker] 5: 155, t.302 (1864)",synonym,wfo-0000150579,2022-04-16,2025-03-19
-wfo-0000146451,Trichomanes curvatum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001124572,2022-04-16,2024-12-16
+wfo-0000146451,Trichomanes curvatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001124572,2022-04-16,2026-12-06
 wfo-0000146452,Trichomanes delicatulum,Kurz,species,NA,NA,Rep. Veg. Andaman Isl. [ed. 2] 57 (1870),synonym,wfo-0001347769,2022-04-16,2026-06-09
 wfo-0000146453,Trichomanes densinervium,Copel.,species,NA,valid,"Philipp. J. Sci., C 6: 71 (1911)",synonym,wfo-0000145646,2022-04-16,2024-12-16
 wfo-0000146454,Gymnogramma wetenhalliana,T.Moore,species,NA,NA,Gard. Chron. 1860. 934 (1860),unchecked,NA,2022-04-16,2024-06-04
@@ -7027,7 +7027,7 @@ wfo-0000146488,Trichomanes fraseri,Jenman,species,NA,NA,"Gard. Chron. ser. 3, 20
 wfo-0000146489,Trichomanes friedrichsthalii,Trevis.,species,NA,NA,Atti Reale Ist. Veneto Sci. Lett. Arti II. 2. 163. 1851 (nomen) (1851),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000146490,Trichomanes fulgens,C.Chr.,species,NA,valid,"Notes Pteridol. 12: 9, f.1 (1920)",synonym,wfo-0000145743,2022-04-16,2025-03-19
 wfo-0000146491,Trichomanes fuscoglaucescens,Hook.,species,NA,NA,1841,synonym,wfo-0000145799,2022-04-16,2024-12-16
-wfo-0000146492,Trichomanes gemmatum,J.Sm.,species,NA,valid,Syn. Fil. : 87 (1867),synonym,wfo-0000145615,2022-04-16,2024-12-16
+wfo-0000146492,Trichomanes gemmatum,J.Sm.,species,NA,invalid,Syn. Fil. : 87 (1867),synonym,wfo-0000145615,2022-04-16,2026-12-06
 wfo-0000146493,Trichomanes gemmatum,(J.Sm. ex Baker) Hook.,species,NA,NA,"Baker, Syn. 87 (1867)",synonym,wfo-0000145615,2022-04-16,2024-12-16
 wfo-0000146494,Trichomanes gibberosum,G.Forst.,species,NA,NA,Fl. Ins. Austr. 85 (1786),synonym,wfo-0000155370,2022-04-16,2025-03-19
 wfo-0000146495,Trichomanes giesenhagenii,C.Chr.,species,NA,NA,Index Filic. : 641 (1906),unchecked,NA,2022-04-16,2024-06-04
@@ -7111,7 +7111,7 @@ wfo-0000146573,Trichomanes niveum,Burm.f.,species,NA,NA,Fl. Ind. (N. L. Burman) 
 wfo-0000146574,Trichomanes novoguineense,Brause,species,NA,valid,Bot. Jahrb. Syst. 49(1): 7 (1912),synonym,wfo-1000026526,2022-04-16,2024-12-16
 wfo-0000146575,Trichomanes nymanii,Christ,species,NA,NA,Nachtr. Fl. Schutzgeb. Südsee [Schumann & Lauterbach] 36 (1905),synonym,wfo-0001125318,2022-04-16,2025-03-19
 wfo-0000146576,Trichomanes nymanii,Christ ex Cop.,species,NA,NA,"Philipp. J. Sci. 51: 187, t.19, f.4. 1933",unchecked,NA,2022-04-16,2024-11-05
-wfo-0000146577,Trichomanes obtusum,(Copel.) C.V.Morton,species,NA,NA,Contr. U.S. Natl. Herb. 38: 188. 1968. (1968),synonym,wfo-0001108943,2022-04-16,2024-06-04
+wfo-0000146577,Trichomanes obtusum,(Copel.) C.V.Morton,species,NA,NA,Contr. U.S. Natl. Herb. 38: 188. 1968. (1968),synonym,wfo-0001117514,2022-04-16,2026-12-06
 wfo-0000146579,Trichomanes ornatulum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5 [2]. 146. 1861 (1861),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000146580,Trichomanes osmundoides,DC. ex Poir.,species,wfo-4100006932,valid,"J.B.A.M.de Lamarck, Encycl. 8: 65",accepted,NA,2022-04-16,2026-10-23
 wfo-0000146581,Trichomanes pabstianum,Müll.Berol.,species,NA,NA,Bot. Zeitung (Berlin) 12: 738 (1854),synonym,wfo-0001112259,2022-04-16,2024-12-16
@@ -7150,7 +7150,7 @@ wfo-0000146614,Trichomanes recedens,Rosenst.,species,NA,NA,Meded. Rijks-Herb. 11
 wfo-0000146615,Trichomanes retusum,(Copel.) C.V.Morton,species,NA,NA,Contr. U.S. Natl. Herb. 38: 186 (1968),synonym,wfo-0000145986,2022-04-16,2025-03-19
 wfo-0000146616,Hemionitis callifolia,(Blume) C.Presl,species,NA,valid,Tent. Pterid. 221 (1836),synonym,wfo-0001128390,2022-04-16,2026-09-03
 wfo-0000146617,Trichomanes rhomboidale,Christ,species,NA,NA,Bull. Herb. Boissier II. 6. 989. 1906. (err.) (1906),unchecked,NA,2022-04-16,2024-06-04
-wfo-0000146618,Trichomanes rhomboideum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-1200102454,2022-04-16,2024-12-16
+wfo-0000146618,Trichomanes rhomboideum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-1200102454,2022-04-16,2026-12-06
 wfo-0000146619,Trichomanes ridleyi,Copel.,species,NA,NA,"Philipp. J. Sci. 51: 162, t.11, f.2-3 (1933)",synonym,wfo-0000145987,2022-04-16,2025-03-19
 wfo-0000146620,Trichomanes roemerianum,Rosenst.,species,NA,NA,Nova Guinea 8: 717 (1912),synonym,wfo-0000145680,2022-04-16,2024-12-16
 wfo-0000146621,Trichomanes rosenstockii,Alderw.,species,NA,NA,"Bull. Jard. Bot. Buitenzorg Ser. 2, VII: 27 (1912)",synonym,wfo-0000157963,2022-04-16,2025-12-02
@@ -7973,11 +7973,10 @@ wfo-0000147441,Marsilea tetraphylla,Thunb.,species,NA,NA,Fl. Jap. (Thunberg) 340
 wfo-0000147442,Marsilea trichocarpa,Bremek.,species,NA,NA,Ann. Transvaal Mus. 15: 234 (1933),synonym,wfo-0001110759,2022-04-16,2025-03-19
 wfo-0000147443,Marsilea trichopus,Sadeb.,species,NA,NA,Nat. Pflanzenfam. [Engler & Prantl] 1(4): 420 (1900),synonym,wfo-0001110759,2022-04-16,2025-03-19
 wfo-0000147444,Marsilea trifolia,Blanco,species,NA,NA,Fl. Filip. 835. 1837 (1837),unchecked,NA,2022-04-16,2024-06-04
-wfo-0000147445,Notholaena albida,Prantl,species,NA,NA,Bot. Jahrb. Syst. 3(5): 405 (1882),synonym,wfo-0001114291,2022-04-16,2025-03-19
+wfo-0000147445,Notholaena albida,Prantl,species,NA,invalid,Bot. Jahrb. Syst. 3(5): 405 (1882),synonym,wfo-0001114291,2022-04-16,2026-12-07
 wfo-0000147446,Pilularia natans,Mérat,species,NA,NA,"Nouv. Fl. Env. Paris, ed. 2. 283 (1821)",synonym,wfo-0001118473,2022-04-16,2025-03-19
 wfo-0000147447,Pilularia novae-hollandiae,A.Braun,species,wfo-4000029745,valid,Monatsber. Königl. Preuss. Akad. Wiss. Berlin 1863: 435 (1864),accepted,NA,2022-04-16,2024-12-16
 wfo-0000147448,Pilularia valdiviana,Phil.,species,NA,NA,Handb. Fern-Allies 148 (1887),synonym,wfo-0001109032,2022-04-16,2025-03-19
-wfo-0000147449,Notholaena albidula,Sturm,species,NA,NA,Enum. pl. vasc. cr. chil. 16 (1858),synonym,wfo-0001114235,2022-04-16,2025-03-19
 wfo-0000147450,Zaluzianskia gymnocarpa,(A.Braun) Kuntze,species,NA,NA,Revis. Gen. Pl. 2: 823 (1891),synonym,wfo-0001110767,2022-04-16,2024-12-16
 wfo-0000147451,Zaluzianskia macropus,(Hook.) Kuntze,species,NA,NA,Revis. Gen. Pl. 2: 823 (1891),synonym,wfo-0001257173,2022-04-16,2026-11-24
 wfo-0000147452,Zaluzianskia marsilioides,Neck.,species,NA,NA,Hist. & Commentat. Acad. Elect. Sci. Theod.-Palat. 3. 303 (1775),synonym,wfo-0001109027,2022-04-16,2024-06-04
@@ -8190,7 +8189,7 @@ wfo-0000147671,Botrychium × watertonense,W.H.Wagner,species,wfo-4000005090,vali
 wfo-0000147672,Botrychium lunaria,Holmberg,species,NA,NA,Skandinaviens Flora 33. 1922. 1922,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000147673,Botryopteris crenata,(C.Presl) C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 324 (1848),synonym,wfo-0001107319,2022-04-16,2025-05-22
 wfo-0000147674,Botrypus chamaeconium,(Bitter & Hieron.) Holub,species,NA,NA,Preslia 45: 277 (1973),synonym,wfo-0000147688,2022-04-16,2025-03-19
-wfo-0000147675,Notholaena densa,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 395 (1841),synonym,wfo-0001123971,2022-04-16,2024-12-16
+wfo-0000147675,Notholaena densa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 395 (1841),synonym,wfo-0001123971,2022-04-16,2026-12-06
 wfo-0000147676,Botrypus virginicus,Michx.,species,NA,NA,Fl. Bor.-Amer. 2: 274 (1803),synonym,wfo-0001118479,2022-04-16,2026-10-19
 wfo-0000147677,Botrypus yunnanensis,(Ching) Z.R.He,species,NA,NA,Fl. Yunnanica 20: 720 (2006),synonym,wfo-0000147691,2022-04-16,2024-12-16
 wfo-0000147678,Botrypus yunnanensis,(Ching) Y.X.Lin,species,NA,NA,Higher Pl. China 2: 75 (2008),synonym,wfo-0000147691,2022-04-16,2024-12-16
@@ -8655,12 +8654,12 @@ wfo-0000148137,Drynaria cornucopia,(Copel.) Alderw.,species,wfo-4000012640,valid
 wfo-0000148138,Drynaria curvivenia,(Wall.) T.Moore,species,NA,NA,Index Fil. : 345 (1862),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000148139,Drynaria cuspidiflora,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000148413,2022-04-16,2024-12-16
 wfo-0000148140,Drynaria descensa,Copel.,species,wfo-4000012640,valid,"Philipp. J. Sci., C 3: 36 (1908)",accepted,NA,2022-04-16,2024-12-16
-wfo-0000148141,Drynaria dubia,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0001425790,2022-04-16,2024-12-16
+wfo-0000148141,Drynaria dubia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0001425790,2022-04-16,2026-12-06
 wfo-0000148142,Drynaria × dumicola,Bostock,species,wfo-4000012640,valid,Fl. Australia 48: 715 (1998),accepted,NA,2022-04-16,2024-12-16
 wfo-0000148143,Drynaria elastica,Fée,species,NA,NA,"Mém. Foug., 11. Hist. Foug. Antil. 72 (-73) (1866)",synonym,wfo-1000032109,2022-04-16,2024-12-16
 wfo-0000148144,Drynaria excavata,(Bory ex Willd.) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 270 (1852)",synonym,wfo-0001115967,2022-04-16,2025-05-22
 wfo-0000148145,Drynaria exsul,Fée,species,NA,NA,Crypt. Vasc. Bresil 2: 67 (1872),synonym,wfo-0000149417,2022-04-16,2025-03-19
-wfo-0000148146,Drynaria glauca,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000150291,2022-04-16,2024-12-16
+wfo-0000148146,Drynaria glauca,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000150291,2022-04-16,2026-12-06
 wfo-0000148147,Drynaria glauca,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 54 (1854)",synonym,wfo-0000150291,2022-04-16,2024-12-16
 wfo-0000148148,Drynaria glaucina,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 270 (1852)",synonym,wfo-0001115404,2022-04-16,2025-03-19
 wfo-0000148149,Drynaria glaucistipes,J.Sm.,species,NA,NA,Hist. Fil. 108 (1875),synonym,wfo-0001115917,2022-04-16,2025-03-19
@@ -8680,7 +8679,7 @@ wfo-0000148162,Drynaria lomarioides,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 
 wfo-0000148163,Drynaria longifolia,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 45 (1854)",synonym,wfo-0001270331,2022-04-16,2024-12-16
 wfo-0000148164,Drynaria longifrons,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-1000032990,2022-04-16,2024-12-16
 wfo-0000148165,Drynaria longipes,J.Sm.,species,NA,NA,Bot. Mag. 72(Companion): 14 (1846),synonym,wfo-0001107365,2022-04-16,2024-12-16
-wfo-0000148166,Drynaria longissima,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),unchecked,NA,2022-04-16,2024-06-04
+wfo-0000148166,Drynaria longissima,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),unchecked,NA,2022-04-16,2026-12-06
 wfo-0000148167,Drynaria loriformis,J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 61 (1841),synonym,wfo-0001117824,2022-04-16,2024-12-16
 wfo-0000148168,Drynaria macrosora,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 270 (1852)",synonym,wfo-0001125749,2022-04-16,2025-03-19
 wfo-0000148169,Drynaria melanococca,hort.; Houlst. & T.Moore,species,NA,NA,Gard. Mag. Bot. 3. 91. 1851. (1851),unchecked,NA,2022-04-16,2024-06-04
@@ -8707,7 +8706,7 @@ wfo-0000148189,Drynaria proustiana,Gaudich.,species,NA,NA,"Voy. Bonite, Bot. 3(A
 wfo-0000148190,Drynaria pulverulenta,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 43 (1854)",synonym,wfo-0001108698,2022-04-16,2024-12-16
 wfo-0000148191,Drynaria pustulata,(G.Forst.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 61 (1841),synonym,wfo-1000034943,2022-04-16,2026-02-01
 wfo-0000148192,Drynaria raddiana,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 270 (1852)",synonym,wfo-0001119519,2022-04-16,2025-03-19
-wfo-0000148193,Drynaria revoluta,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 421 (1841),synonym,wfo-0001122478,2022-04-16,2024-12-16
+wfo-0000148193,Drynaria revoluta,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 421 (1841),synonym,wfo-0001122478,2022-04-16,2026-12-06
 wfo-0000148194,Drynaria rupestris,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0001269940,2022-04-16,2024-12-16
 wfo-0000148195,Drynaria saccardii,Cuf.,species,NA,NA,"Senckenberg. Biol. 50: 256, t.12 (1969)",synonym,wfo-0001119457,2022-04-16,2025-03-19
 wfo-0000148196,Drynaria scandens,(G.Forst.) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 271 (1852)",synonym,wfo-1000031929,2022-04-16,2026-02-01
@@ -8717,12 +8716,12 @@ wfo-0000148199,Drynaria spectrum,(Kaulf.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 4
 wfo-0000148200,Drynaria splendens,(J.Sm.) Bedd.,species,wfo-4000012640,valid,Ferns Brit. India 3: t.316 (1869),accepted,NA,2022-04-16,2025-05-22
 wfo-0000148201,Notholaena subcordata,(Cav.) Desv.,species,NA,NA,J. Bot. Agric. 1: 92 (1813),synonym,wfo-1200028492,2022-04-16,2024-12-16
 wfo-0000148202,Drynaria stenophylla,(Blume) J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000150331,2022-04-16,2025-05-22
-wfo-0000148203,Drynaria subfalcata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-1000033009,2022-04-16,2024-12-16
+wfo-0000148203,Drynaria subfalcata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-1000033009,2022-04-16,2026-12-06
 wfo-0000148204,Drynaria sylvatica,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 343 (1854)",synonym,wfo-0001115930,2022-04-16,2024-12-16
-wfo-0000148205,Drynaria tenuiloris,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000148679,2022-04-16,2024-12-16
+wfo-0000148205,Drynaria tenuiloris,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000148679,2022-04-16,2026-12-06
 wfo-0000148206,Drynaria thouiniana,(Gaudich.) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 270 (1852)",synonym,wfo-0000148684,2022-04-16,2025-05-22
 wfo-0000148207,Drynaria tridactylis,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 271 (1852)",synonym,wfo-0001425790,2022-04-16,2025-03-19
-wfo-0000148208,Drynaria undulata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000148663,2022-04-16,2024-12-16
+wfo-0000148208,Drynaria undulata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0000148663,2022-04-16,2026-12-06
 wfo-0000148209,Drynaria vulgaris,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 397 (1841),synonym,wfo-0001107365,2022-04-16,2024-12-16
 wfo-0000148210,Drynaria wallichii,(R.Br.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 61 (1841),synonym,wfo-0001226049,2022-04-16,2025-05-22
 wfo-0000148211,Drynaria zeylanica,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 272 (1852)",synonym,wfo-0001117825,2022-04-16,2025-03-19
@@ -8851,7 +8850,7 @@ wfo-0000148333,Gymnopteris lomarioides,Christ,species,NA,NA,Bull. Herb. Boissier
 wfo-0000148334,Gymnopteris metallica,Bedd.,species,NA,NA,Suppl. Ferns S. Ind. 26 (t.390) (1876),synonym,wfo-0001115283,2022-04-16,2025-03-19
 wfo-0000148335,Gymnopteris naumannii,Diels,species,NA,NA,Fl. Schutzgeb. Südsee [Schumann & Lauterbach] 117 (1901),synonym,wfo-0001286902,2022-04-16,2025-03-19
 wfo-0000148336,Gymnopteris neglecta,Diels,species,NA,NA,Nat. Pflanzenfam. [Engler & Prantl] 1(4): 200 (1899),synonym,wfo-0001346731,2022-04-16,2025-03-19
-wfo-0000148337,Gymnopteris normalis,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000148489,2022-04-16,2025-03-19
+wfo-0000148337,Gymnopteris normalis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000148489,2022-04-16,2026-12-06
 wfo-0000148338,Gymnopteris nummulariifolia,C.Presl,species,NA,NA,Tent. Pterid. 244 (1836),synonym,wfo-0001238026,2022-04-16,2025-03-19
 wfo-0000148339,Gymnopteris obtusifolia,C.Presl,species,NA,NA,Tent. Pterid. 244 (1836),synonym,wfo-0001115283,2022-04-16,2025-03-19
 wfo-0000148340,Gymnopteris oligarchica,(Baker) J.Sm.,species,NA,NA,Hist. Fil. 138 (1875),synonym,wfo-0001040096,2022-04-16,2025-05-22
@@ -8869,7 +8868,7 @@ wfo-0000148351,Gymnopteris serratifolia,(Mert. ex Kaulf.) Diels,species,NA,NA,Na
 wfo-0000148352,Gymnopteris spicata,(L.f.) C.Presl,species,NA,NA,"Tent. Pterid. 244, t.11, f.7 (1836)",synonym,wfo-0001042408,2022-04-16,2025-05-22
 wfo-0000148353,Gymnopteris subcrenata,Bedd.,species,NA,NA,Handb. Ferns Brit. India 437 (1883),synonym,wfo-0001243494,2022-04-16,2025-03-19
 wfo-0000148354,Gymnopteris subquinquefida,C.Presl,species,NA,NA,Epimel. Bot. 151 (1851),synonym,wfo-0001266988,2022-04-16,2025-03-19
-wfo-0000148355,Gymnopteris subrepanda,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146794,2022-04-16,2025-03-19
+wfo-0000148355,Gymnopteris subrepanda,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0000146794,2022-04-16,2026-12-06
 wfo-0000148356,Gymnopteris subsimplex,F,species,NA,NA,"Mém. Foug., 2. Hist. Acrostich. 83, t.40 (1845)",synonym,wfo-0000146794,2022-04-16,2025-03-19
 wfo-0000148357,Gymnopteris terminans,Bedd.,species,NA,NA,Suppl. Ferns S. Ind. 27 (1876),synonym,wfo-0001243494,2022-04-16,2025-03-19
 wfo-0000148358,Gymnopteris vespertilio,Hook.,species,NA,NA,London J. Bot. 5: 193 t.7-8 (1846),synonym,wfo-0001117301,2022-04-16,2025-03-19
@@ -9289,7 +9288,7 @@ wfo-0000148773,Niphobolus sesquipedalis,(Wall. ex Mett.) Keyserl.,species,NA,NA,
 wfo-0000148774,Niphobolus sinensis,Loudon,species,NA,NA,"Hort. Brit. [Loudon], ed. 3. 651 (1839)",synonym,wfo-0000748137,2022-04-16,2025-03-19
 wfo-0000148775,Niphobolus sphaerostichus,(Mett.) Copel.,species,NA,NA,Polypod. Phil. Isl. 114 (1905),synonym,wfo-0001276141,2022-04-16,2025-05-22
 wfo-0000148776,Niphobolus spicatus,Domin,species,NA,NA,Biblioth. Bot. 85: 189 (1913),synonym,wfo-0001118012,2022-04-16,2025-03-19
-wfo-0000148777,Niphobolus splendens,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 396 (1841),synonym,wfo-0000150261,2022-04-16,2024-12-16
+wfo-0000148777,Niphobolus splendens,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 396 (1841),synonym,wfo-0000150261,2022-04-16,2026-12-06
 wfo-0000148778,Niphobolus stigmosus,(Sw.) T.Moore,species,NA,NA,Index Fil. (T.Moore) 12-13: 276 (1861),synonym,wfo-0001115647,2022-04-16,2025-05-22
 wfo-0000148779,Niphobolus transmorrisonensis,Hayata,species,NA,NA,Icon. Pl. Formosan. 4: 257 (1914),synonym,wfo-0001117284,2022-04-16,2025-03-19
 wfo-0000148780,Niphobolus tricuspe,J.Sm.,species,NA,NA,Hist. Fil. 98. 1875 (1875),unchecked,NA,2022-04-16,2024-06-04
@@ -9728,7 +9727,7 @@ wfo-0000149213,Polypodium ascensionense,Hieron.,species,NA,NA,Hedwigia 44: 93 (1
 wfo-0000149214,Polypodium asiaticum,(Copel.) C.Chr.,species,NA,NA,"Index Filic., Suppl. Tert. 144 (1934)",synonym,wfo-0001252740,2022-04-16,2025-03-19
 wfo-0000149215,Polypodium asininum,(Spruce) Salomon,species,NA,NA,"Nomencl. Gefässkrypt. 289, nomen (1883)",unchecked,NA,2022-04-16,2024-06-04
 wfo-0000149216,Polypodium aspersum,Baker,species,NA,NA,Bull. Misc. Inform. Kew 1898(141): 231 (1898),synonym,wfo-0001227650,2022-04-16,2025-03-19
-wfo-0000149217,Polypodium asperulum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001107361,2022-04-16,2025-03-19
+wfo-0000149217,Polypodium asperulum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001107361,2022-04-16,2026-12-06
 wfo-0000149218,Polypodium aspidiolepis,(Baker) L.D.Gómez,species,NA,NA,"Brenesia 12-13: 61, without basionym d (1977)",unchecked,NA,2022-04-16,2024-06-04
 wfo-0000149219,Polypodium asterothrix,Hook.,species,NA,NA,Sp. Fil. [W. J. Hooker] 5: 6 (1863),synonym,wfo-1000067330,2022-04-16,2025-03-19
 wfo-0000149220,Polypodium astrosorum,Christ,species,NA,NA,"J. Bot. (Morot) sér. 2, 2: 22 (1909)",synonym,wfo-0001111754,2022-04-16,2025-03-19
@@ -10433,7 +10432,7 @@ wfo-0000149921,Polypodium radicans,Burm.f.,species,NA,NA,"Fl. Ind. (N. L. Burman
 wfo-0000149922,Polypodium radicans,Poir.,species,NA,NA,Encycl. 5: 530 (1804),unchecked,NA,2022-04-16,2024-11-08
 wfo-0000149923,Polypodium raishaense,Rosenst.,species,NA,NA,Hedwigia 56: 346 (1915),synonym,wfo-1000032359,2022-04-16,2025-03-19
 wfo-0000149924,Polypodium ramonense,C.Chr.,species,NA,NA,NA,synonym,wfo-0000145483,2022-04-16,2024-12-16
-wfo-0000149925,Polypodium recedens,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001115281,2022-04-16,2024-12-16
+wfo-0000149925,Polypodium recedens,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001115281,2022-04-16,2026-12-06
 wfo-0000149926,Polypodium redimiens,Brause,species,NA,NA,Bot. Jahrb. Syst. 56(2): 193 (1920),synonym,wfo-0000148413,2022-04-16,2024-12-16
 wfo-0000149927,Polypodium regulare,Mett.,species,NA,NA,Ann. Mus. Bot. Lugduno-Batavi 2: 225 (1866),synonym,wfo-0001269517,2022-04-16,2024-12-16
 wfo-0000149928,Polypodium reineckei,(Christ) C.Chr.,species,NA,NA,NA,synonym,wfo-0000144930,2022-04-16,2024-12-16
@@ -10640,7 +10639,7 @@ wfo-0000150133,Polypodium teniculum,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Fil
 wfo-0000150134,Polypodium tenue,Hoffm.,species,NA,NA,Deutschl. Fl. Bot. Taschenb. 2: 9 (1796),synonym,wfo-0001110705,2022-04-16,2026-11-24
 wfo-0000150135,Polypodium tenuicauda,Hook.,species,NA,NA,Sp. Fil. 5: 90 (1864),synonym,wfo-0001423105,2022-04-16,2024-06-04
 wfo-0000150136,Adiantum hemsleyanum,May,species,NA,NA,Chr. III. 23. 332 f. 124. 1898,unchecked,NA,2022-04-16,2024-06-04
-wfo-0000150137,Polypodium tenuilore,(J.Sm.) Kze.; Mett.,species,NA,NA,"Abh. Senckenberg. Naturf. Ges. 2(1): 86, n. 150, t.1, f.28 (1856)",synonym,wfo-0000148679,2022-04-16,2025-03-19
+wfo-0000150137,Polypodium tenuilore,Kunze ex Mett.,species,NA,NA,"Abh. Senckenberg. Naturf. Ges. 2(1): 86, n. 150, t.1, f.28 (1856)",synonym,wfo-0000148679,2022-04-16,2026-12-06
 wfo-0000150138,Polypodium terminale,Spr.; Link,species,NA,NA,Hort. Berol. [Link] 2: 93 (1833),synonym,wfo-0001107365,2022-04-16,2025-03-19
 wfo-0000150139,Polypodium thomassetii,C.H.Wright,species,NA,NA,Bull. Misc. Inform. Kew 1906(7): 252 (1906),synonym,wfo-0001107747,2022-04-16,2025-03-19
 wfo-0000150140,Polypodium thouinianum,Gaudich.,species,NA,NA,"Voy. Uranie [Freycinet] 348, t.5, f.1 (1828)",synonym,wfo-0000148684,2022-04-16,2025-03-19
@@ -10656,8 +10655,7 @@ wfo-0000150149,Polypodium trapezoides,Burm.,species,NA,illegitimate,"Fl. Ind. 23
 wfo-0000150150,Polypodium trapezoides,Sw.,species,NA,illegitimate,Fl. Ind. Occid. 3. 1647 (1806),synonym,wfo-0001128455,2022-04-16,2024-06-04
 wfo-0000150151,Polypodium treubii,Christ,species,NA,NA,Ann. Jard. Bot. Buitenzorg 20(1): 121 (1905),synonym,wfo-0000150305,2022-04-16,2025-03-19
 wfo-0000150152,Polypodium trichocarpum,Alderw.,species,NA,NA,Nova Guinea 14: 41 (1924),synonym,wfo-0000145408,2022-04-16,2024-12-16
-wfo-0000150153,Polypodium trichodes,Reinw.; J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001107352,2022-04-16,2025-03-19
-wfo-0000150154,Polypodium trichodes,Reinw.,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
+wfo-0000150153,Polypodium trichodes,Reinw. ex J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0001107352,2022-04-16,2026-12-06
 wfo-0000150155,Polypodium trichomanes,St.,species,NA,NA,Hil. Voy. Distr. Diam. 2: 378 (1833),unchecked,NA,2022-04-16,2026-07-24
 wfo-0000150157,Polypodium tridactylon,Wall.,species,NA,NA,Numer. List [Wallich] n. 315 (1829),synonym,wfo-0001425790,2022-04-16,2025-03-19
 wfo-0000150158,Polypodium tridactylon,Mett.,species,NA,NA,Abh. Senckenberg. Naturf. Ges. 2(1): 104 (1857),synonym,wfo-0001227477,2022-04-16,2026-07-16
@@ -10757,7 +10755,7 @@ wfo-0000150257,Psilogramme hookeri,(J.Sm.) Pittier,species,NA,NA,NA,synonym,wfo-
 wfo-0000150258,Pyrrosia rhomboidalis,(Bonap.) Ching,species,NA,NA,Bull. Chin. Bot. Soc. 1: 72 (1935),synonym,wfo-0001117821,2022-04-16,2025-03-19
 wfo-0000150259,Psilogramme hookeri,(J.Sm. ex Bak.) Pitt.,species,NA,NA,Lasser et al. Cat. Fl. Venez. 1: 36. 1945,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000150260,Pyrrosia serpens,(G.Forst.) Ching,species,wfo-4000032323,valid,Bull. Chin. Bot. Soc. 1: 49 (1935),accepted,NA,2022-04-16,2025-03-19
-wfo-0000150261,Pyrrosia splendens,(Presl) Ching,species,wfo-4000032323,valid,Bull. Chin. Bot. Soc. 1: 68 (1935),accepted,NA,2022-04-16,2025-03-19
+wfo-0000150261,Pyrrosia splendens,(C.Presl) Ching,species,wfo-4000032323,valid,Bull. Chin. Bot. Soc. 1: 68 (1935),accepted,NA,2022-04-16,2026-12-06
 wfo-0000150262,Pyrrosia winkleri,(Rosenst.) Tagawa,species,NA,NA,Acta Phytotax. Geobot. 25(4-6): 180 (1973),synonym,wfo-0001115569,2022-04-16,2025-03-19
 wfo-0000150263,Schellolepis cuspidata,J.Sm.,species,NA,NA,Ferns Brit. Foreign 82 (1866),synonym,wfo-0001115946,2022-04-16,2025-03-19
 wfo-0000150264,Schellolepis percussa,(Cav.) Pic.Serm.,species,NA,NA,Webbia 28: 470 (1973),synonym,wfo-0001115945,2022-04-16,2025-03-19
@@ -11266,8 +11264,8 @@ wfo-0000150771,Pteris appendiculifera,Alderw.,species,wfo-4000031909,valid,"Bull
 wfo-0000150772,Taenitis microphylla,Mett.,species,NA,NA,Filic. Afr. 58 (1868),synonym,wfo-1000051590,2022-04-16,2025-03-19
 wfo-0000150773,Pteris arguta,Ait.,species,NA,NA,Hort. Kew. [W. Aiton] 3: 458 (1789),synonym,wfo-0001107836,2022-04-16,2025-03-19
 wfo-0000150774,Pteris arguta,Ham.; Wall.,species,NA,NA,Numer. List : n.° 2179 (1830),synonym,wfo-0001035512,2022-04-16,2024-06-04
-wfo-0000150775,Pteris asperiuscula,Willd.; Pr.,species,NA,NA,Tent. Pterid. 145. 1836 (nomen) (1836),unchecked,NA,2022-04-16,2024-06-04
-wfo-0000150776,Pteris asperula,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-1000069421,2022-04-16,2024-12-16
+wfo-0000150775,Pteris asperiuscula,Willd. ex C.Presl.,species,NA,invalid,Tent. Pterid. 145. 1836 (nomen) (1836),unchecked,NA,2022-04-16,2026-12-06
+wfo-0000150776,Pteris asperula,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-1000069421,2022-04-16,2026-12-06
 wfo-0000150777,Taenitis obtusa,Hook.,species,wfo-1000070087,valid,Icon. Pl. 10: t. 994 (1854),accepted,NA,2022-04-16,2025-03-19
 wfo-0000150778,Pteris attenuata,Sw.,species,NA,NA,J. Bot. (Schrader) 1800(2): 66 (1801),synonym,wfo-0001107864,2022-04-16,2024-12-16
 wfo-0000150779,Pteris attenuata,C.Presl,species,NA,illegitimate,Reliq. Haenk. 1: 55 (1825),synonym,wfo-0001107847,2022-04-16,2024-12-16
@@ -11326,7 +11324,7 @@ wfo-0000150831,Pteris ciliata,C.Presl,species,NA,NA,Tent. Pterid. 145. 1836 (nom
 wfo-0000150832,Pteris codinae,Cadevall & Pau; Bonaparte,species,NA,NA,Notes Pteridol. 2: 31 (1915),synonym,wfo-1000079638,2022-04-16,2025-10-14
 wfo-0000150833,Taenitis rigida,(Hook.) Copel.,species,NA,NA,Sarawak Mus. J. 2: 329 (1917),synonym,wfo-1000070086,2022-04-16,2025-05-22
 wfo-0000150834,Pteris congensis,Christ,species,NA,NA,"Ann. Mus. Congo Belge, Bot., sér. 5, 3(1): 29 (1909)",synonym,wfo-0001111553,2022-04-16,2025-12-15
-wfo-0000150835,Pteris connexa,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001107864,2022-04-16,2024-12-16
+wfo-0000150835,Pteris connexa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001107864,2022-04-16,2026-12-06
 wfo-0000150836,Pteris contracta,Link,species,NA,NA,Fil. Spec. 53 (1841),synonym,wfo-0001425733,2022-04-16,2025-03-19
 wfo-0000150837,Pteris contracta,(Kunze) Mett.,species,NA,NA,"Abh. Senckenb. Naturforsch. Ges. 3, 1: 5 (1859)",synonym,wfo-1000079502,2022-04-16,2025-10-17
 wfo-0000150838,Pteris coriifolia,Kunze,species,NA,NA,Linnaea 18(1): 120 (1844),synonym,wfo-0001125327,2022-04-16,2025-03-19
@@ -11350,7 +11348,7 @@ wfo-0000150855,Pteris decipiens,Hook.,species,NA,NA,Sp. Fil. [W. J. Hooker] 2: 2
 wfo-0000150856,Pteris decora,Hook.,species,NA,NA,Sp. Fil. [W. J. Hooker] 2: 210 (1858),synonym,wfo-0001109594,2022-04-16,2025-03-19
 wfo-0000150857,Taenitis stenophylla,Christ,species,NA,NA,Ann. Jard. Bot. Buitenzorg 20(1): 129 (1905),synonym,wfo-0001117744,2022-04-16,2025-03-19
 wfo-0000150858,Pteris decurrentipinnulata,Bonap.,species,NA,NA,Notes Pteridol. 7: 65 (1918),synonym,wfo-0001116603,2022-04-16,2025-03-19
-wfo-0000150859,Pteris decussata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 405 1841,synonym,wfo-0001253214,2022-04-16,2024-12-16
+wfo-0000150859,Pteris decussata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 1841,synonym,wfo-0001253214,2022-04-16,2026-12-06
 wfo-0000150860,Pteris degoesi,hort.; La Tribune,species,NA,NA,Hort. 1910: 9. ; & 1911: 35 c. fig.,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000150861,Pteris deistelii,Hieron.,species,NA,NA,Bot. Jahrb. Syst. 53(3-5): 400 (1915),synonym,wfo-0001119914,2022-04-16,2024-12-16
 wfo-0000150862,Pteris deltoidea,Copel.,species,wfo-4000031909,valid,"Philipp. J. Sci., C 6: 85 (1911)",accepted,NA,2022-04-16,2024-12-16
@@ -11371,7 +11369,7 @@ wfo-0000150876,Pteris dimidiata,Roxb. ex Griffith,species,NA,NA,Calcutta J. Nat.
 wfo-0000150877,Pteris diplazioides,Moritz,species,NA,NA,"Bot. Zeitung (Berlin) 12: 855, nomen (1854)",unchecked,NA,2022-04-16,2024-06-04
 wfo-0000150878,Pteris discolor,Kze.; Steud.,species,NA,NA,Nomencl. Bot. [Steudel] 2: 356 (1824),synonym,wfo-0001107320,2022-04-16,2025-03-19
 wfo-0000150879,Pteris dissimilis,Christ,species,NA,NA,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 79: 37 (1908)",synonym,wfo-0001113430,2022-04-16,2025-03-19
-wfo-0000150880,Pteris distans,J.Sm.,species,NA,valid,J. Bot. (Hooker) 3: 405 1841,synonym,wfo-1200101246,2022-04-16,2024-12-16
+wfo-0000150880,Pteris distans,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 1841,synonym,wfo-1200101246,2022-04-16,2026-12-06
 wfo-0000150881,Pteris divaricatissima,Baker,species,NA,NA,"Syn. Fil. (Hooker & Baker), ed. 2. 163 (1874)",synonym,wfo-0000141336,2022-04-16,2025-03-19
 wfo-0000150882,Taenitis trilobata,Holttum,species,wfo-1000070087,valid,Blumea 16: 93 (1968),accepted,NA,2022-04-16,2026-11-20
 wfo-0000150883,Pteris dolabriformis,Poir.,species,NA,NA,Encycl. [J. Lamarck & al.] 5: 722 (1804),synonym,wfo-0001109480,2022-04-16,2025-03-19
@@ -11428,7 +11426,7 @@ wfo-0000150933,Pteris hastifolia,Schrad.,species,NA,NA,Gött. Gel. Anz. 917 (181
 wfo-0000150934,Pteris hederacea,C.Presl,species,NA,NA,Delic. Prag. 1: 181 (1822),synonym,wfo-0001277300,2022-04-16,2024-12-16
 wfo-0000150935,Pteris heptaphyllos,Poir.,species,NA,NA,Encycl. [J. Lamarck & al.] 5: 714 (1804),synonym,wfo-0001425733,2022-04-16,2025-03-19
 wfo-0000150936,Pteris heredia,Colmeiro,species,NA,NA,Enum. Cr. Esp. y Port. 1: 16 (1867),synonym,wfo-0001125327,2022-04-16,2024-12-16
-wfo-0000150937,Pteris heterodactyla,Reinw.; J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001109288,2022-04-16,2024-12-16
+wfo-0000150937,Pteris heterodactyla,Reinw. ex J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001109288,2022-04-16,2026-12-06
 wfo-0000150938,Pteris heterogena,Alderw.,species,NA,NA,"Bull. Jard. Bot. Buitenzorg ser. 2, VII: 26, t.2 (1912)",synonym,wfo-0000150978,2022-04-16,2025-03-19
 wfo-0000150939,Pteris heterophlebia,Kunze,species,NA,valid,Bot. Zeitung (Berlin) 6: 196 (1848),synonym,wfo-0001115644,2022-04-16,2025-03-19
 wfo-0000150940,Pteris hillebrandii,Copel.,species,wfo-4000031909,valid,"Philipp. J. Sci., C 11: 172 (1916)",accepted,NA,2022-04-16,2024-12-16
@@ -11536,7 +11534,7 @@ wfo-0000151041,Pteris occidentalis,(Baker) Kuhn,species,NA,NA,Filic. Afr. 207 (1
 wfo-0000151042,Pteris occidentalis,Er.Köhler,species,NA,NA,Flora 113: 322 (1920),synonym,wfo-0001107809,2022-04-16,2025-12-01
 wfo-0000151043,Pteris oligophylla,Viv.,species,NA,NA,Ann. Bot. (Genoa) 1(2): 189 (1804),synonym,wfo-0001425733,2022-04-16,2024-12-16
 wfo-0000151044,Adiantum hollandiae,Alderw.,species,wfo-4000000695,valid,"Bull. Jard. Bot. Buitenzorg Ser. 2, VII. 1 (1912)",accepted,NA,2022-04-16,2026-06-26
-wfo-0000151045,Pteris opaca,J.Sm.,species,NA,valid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0000151061,2022-04-16,2025-03-19
+wfo-0000151045,Pteris opaca,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0000151061,2022-04-16,2026-12-06
 wfo-0000151046,Pteris ophioderma,Fée,species,NA,NA,NA,synonym,wfo-0001109297,2022-04-16,2025-12-15
 wfo-0000151047,Pteris ophioglossoides,Vell.,species,NA,NA,Fl. Flumin. Icon. 11: t.84 (1831),synonym,wfo-0001113746,2022-04-16,2025-03-19
 wfo-0000151048,Pteris orbiculata,Houtt.,species,NA,NA,Nat. Hist. (Houttuyn) 14: 108 (1783),synonym,wfo-0001035699,2022-04-16,2025-10-14
@@ -12612,7 +12610,7 @@ wfo-0000152124,Lastrea esquirolii,(Christ) Copel.,species,NA,NA,Gen. Fil. [Copel
 wfo-0000152125,Lastrea euaensis,(Copel.) Copel.,species,NA,NA,Gen. Fil. [Copeland] 138 (1947),synonym,wfo-0000151512,2022-04-16,2026-11-16
 wfo-0000152126,Lastrea eugracilis,Copel.,species,NA,NA,Gen. Fil. [Copeland] 138 (1947),synonym,wfo-1000020417,2022-04-16,2025-03-19
 wfo-0000152127,Lastrea exculta,(Mett.) T.Moore,species,NA,valid,Index Fil. (T.Moore) 5: 91 (1858),synonym,wfo-0001343274,2022-04-16,2026-11-17
-wfo-0000152128,Lastrea exigua,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-1000028553,2022-04-16,2025-03-19
+wfo-0000152128,Lastrea exigua,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-1000028553,2022-04-16,2026-12-06
 wfo-0000152129,Lastrea expansa,C.Presl,species,NA,NA,Tent. Pterid. 76 (1836),synonym,wfo-0001107301,2022-04-16,2025-03-19
 wfo-0000152130,Lastrea expansa,T.Moore,species,NA,NA,Index Fil. (T.Moore) 5: 91. 1858,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000152131,Lastrea falcatipinnula,(Copel.) Copel.,species,NA,NA,Gen. Fil. [Copeland] 138 (1947),synonym,wfo-0000152744,2022-04-16,2025-03-19
@@ -12686,7 +12684,7 @@ wfo-0000152198,Lastrea kunzeana,Copel.,species,NA,NA,Gen. Fil. [Copeland] 139 (1
 wfo-0000152199,Lastrea lancastriense,Houlston,species,NA,NA,Gard. Mag. Bot. 3: 318. 1851 ; & J. Sm. 1856.,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000152200,Lastrea lancastriensis,J.Sm.,species,NA,NA,Cat. Kew Ferns 6. 1856,synonym,wfo-0001107299,2022-04-16,2024-06-04
 wfo-0000152201,Lastrea lanuginosa,T.Moore,species,NA,invalid,Index Fil. (T.Moore) 5: 87 (1858),synonym,wfo-0001127945,2022-04-16,2026-11-18
-wfo-0000152202,Lastrea lata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001118349,2022-04-16,2025-03-19
+wfo-0000152202,Lastrea lata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001118349,2022-04-16,2026-12-06
 wfo-0000152203,Lastrea lauterbachii,(Brause) Copel.,species,NA,NA,Gen. Fil. [Copeland] 139 (1947),synonym,wfo-0001118226,2022-04-16,2025-03-19
 wfo-0000152204,Lastrea lepida,T.Moore,species,NA,NA,"Gard. Chron. n.s., 26: 681 (1886)",synonym,wfo-1000028327,2022-04-16,2025-03-19
 wfo-0000152205,Lastrea lepidota,T.Moore,species,NA,NA,Handb. Brit. Ferns ed. 3 136 (1857),synonym,wfo-1200102803,2022-04-16,2026-11-18
@@ -12839,7 +12837,7 @@ wfo-0000152354,Lastrea semihastata,(Kunze) T.Moore,species,NA,NA,Index Fil. (T.M
 wfo-0000152355,Lastrea setifera,C.Presl,species,NA,NA,"Tent. Pterid. 75. 1836, nomen",unchecked,NA,2022-04-16,2025-12-15
 wfo-0000152356,Lastrea shepherdii,(Kunze) T.Moore,species,NA,NA,Index Fil. (T.Moore) 5: 90 (1858),synonym,wfo-0001127958,2022-04-16,2025-05-22
 wfo-0000152357,Lastrea sieberiana,C.Presl,species,NA,NA,Tent. Pterid. 75 (1836),synonym,wfo-0000142443,2022-04-16,2025-03-19
-wfo-0000152358,Lastrea similis,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001118349,2022-04-16,2025-03-19
+wfo-0000152358,Lastrea similis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001118349,2022-04-16,2026-12-06
 wfo-0000152359,Asplenium athertonense,S.B.Andrews,species,wfo-4000003342,valid,"Ferns of Queensland 383, 50 (1990)",accepted,NA,2022-04-16,2025-03-19
 wfo-0000152360,Lastrea simulata,Copel.,species,NA,NA,NA,synonym,wfo-1000003628,2022-04-16,2025-12-15
 wfo-0000152361,Lastrea simulata,Davenp.,species,NA,invalid,"Bot. Gaz. 19: 497. 1894, syn.",synonym,wfo-1000003628,2022-04-16,2026-11-16
@@ -12884,10 +12882,10 @@ wfo-0000152399,Lastrea varievestita,(C.Chr.) Copel.,species,NA,NA,Gen. Fil. [Cop
 wfo-0000152400,Lastrea velata,(Kunze ex Mett.) T.Moore,species,NA,NA,Index Fil. (T.Moore) 5: 107 (1858),synonym,wfo-0000142509,2022-04-16,2025-05-22
 wfo-0000152401,Lastrea velutina,(A.Rich.) Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 198 (1854)",synonym,wfo-0000143612,2022-04-16,2025-05-22
 wfo-0000152402,Lastrea venusta,J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 193 (1841),synonym,wfo-0001128066,2022-04-16,2025-03-19
-wfo-0000152403,Lastrea verrucosa,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001331068,2022-04-16,2025-03-19
+wfo-0000152403,Lastrea verrucosa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0001331068,2022-04-16,2026-12-06
 wfo-0000152404,Lastrea vestita,J.Sm.,species,NA,NA,Bot. Mag. 72(Companion): 33 (1846),synonym,wfo-0001281083,2022-04-16,2025-03-19
 wfo-0000152405,Lastrea vilis,(Kunze) T.Moore,species,NA,NA,Index Fil. (T.Moore) 5: 107 (1858),synonym,wfo-0001117858,2022-04-16,2026-11-17
-wfo-0000152406,Lastrea viscosa,(Baker) J.Sm. ex Bedd.,species,NA,NA,J. Bot. (Hooker) 3: 412. 1841,synonym,wfo-0001118180,2022-04-16,2025-05-22
+wfo-0000152406,Lastrea viscosa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412. 1841,synonym,wfo-0001118180,2022-04-16,2026-12-06
 wfo-0000152407,Lastrea vogelii,(Hook.) T.Moore,species,NA,NA,Index Fil. (T.Moore) 5: 108 (1858),synonym,wfo-0001119924,2022-04-16,2025-05-22
 wfo-0000152408,Lastrea vulcanica,(Baker) Copel.,species,NA,NA,Gen. Fil. [Copeland] 140 (1947),synonym,wfo-0001127145,2022-04-16,2025-03-19
 wfo-0000152409,Lastrea walkerae,(Hook.) Bedd.,species,NA,NA,Ferns br. Ind. Correct. II (1870),synonym,wfo-0000144529,2022-04-16,2025-05-22
@@ -13953,7 +13951,7 @@ wfo-0000153478,Thelypteris oppositifolia,(Hook.) C.F.Reed,species,NA,valid,Phyto
 wfo-0000153479,Thelypteris organensis,(Rosenst.) Ching,species,NA,NA,Bull. Fan Mem. Inst. Biol. Bot. 10: 253 (1941),synonym,wfo-0001120448,2022-04-16,2025-03-19
 wfo-0000153480,Thelypteris ornatipes,(Holttum & Jeff W.Grimes) Fraser-Jenk.,species,NA,valid,New Sp. Syndr. Indian Pteridol. 276 (1997),synonym,wfo-0000152897,2022-04-16,2025-03-19
 wfo-0000153481,Thelypteris orthocaulis,(K.Iwats.) C.F.Reed,species,NA,NA,Phytologia 17: 299 (1968),synonym,wfo-0000152944,2022-04-16,2025-03-19
-wfo-0000153482,Asplenium calophyllum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154612,2022-04-16,2024-12-16
+wfo-0000153482,Asplenium calophyllum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154612,2022-04-16,2026-12-06
 wfo-0000153483,Thelypteris oxyoura,(Copel.) C.F.Reed,species,NA,valid,Phytologia 17: 299 (1968),synonym,wfo-1000028743,2022-04-16,2025-03-19
 wfo-0000153484,Thelypteris pacifica,C.F.Reed,species,NA,valid,Phytologia 17: 300 (1968),synonym,wfo-0001226581,2022-04-16,2025-03-19
 wfo-0000153485,Thelypteris palauensis,(Hosok.) C.F.Reed,species,NA,valid,Phytologia 17: 300 (1968),synonym,wfo-0001118432,2022-04-16,2025-03-19
@@ -14740,7 +14738,7 @@ wfo-0000154269,Callipteris serampurensis,Fée,species,NA,NA,"Mém. Foug., 5. Gen
 wfo-0000154270,Callipteris serrulata,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 219 (1852)",synonym,wfo-0001109577,2022-04-16,2025-03-19
 wfo-0000154271,Callipteris swartzii,C.Presl,species,NA,NA,Epimel. Bot. 260 (1851),synonym,wfo-0001248013,2022-04-16,2025-03-19
 wfo-0000154272,Callipteris ternata,T.Moore,species,NA,NA,Index Fil. (T.Moore) 10: 218 (1861),synonym,wfo-0001112912,2022-04-16,2025-03-19
-wfo-0000154273,Callipteris vittiformis,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0001117755,2022-04-16,2024-12-16
+wfo-0000154273,Callipteris vittiformis,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0001117755,2022-04-16,2026-12-06
 wfo-0000154274,Callipteris wallichii,J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 179 (1841),synonym,wfo-0001109577,2022-04-16,2024-12-16
 wfo-0000154275,Callipteris zollingeri,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 219 (1852)",synonym,wfo-0001223859,2022-04-16,2025-03-19
 wfo-0000154276,× Cornoathyrium cornopteroides,(Sa.Kurata) Nakaike,species,wfo-4000009334,valid,New Fl. Jap. Pterid. 840 (1992): (1992),accepted,NA,2022-04-16,2024-12-16
@@ -14842,7 +14840,7 @@ wfo-0000154371,Asplenium dacicum,Borbás,species,NA,NA,"Term. Kozlem. 46: 71, fi
 wfo-0000154372,Diplazium aculeatum,Alderw.,species,wfo-4000011939,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 20 (1918)",accepted,NA,2022-04-16,2025-03-19
 wfo-0000154373,Diplazium aemulum,Underw. & Maxon,species,NA,valid,Bull. Torrey Bot. Club 29: 583 (1902),synonym,wfo-0001109591,2022-04-16,2026-02-20
 wfo-0000154374,Diplazium aequibasale,(Baker) C.Chr.,species,wfo-4000011939,valid,Index Filic. 227 (1905),accepted,NA,2022-04-16,2025-03-19
-wfo-0000154375,Diplazium affine,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 407 (1841),synonym,wfo-0000154495,2022-04-16,2025-03-19
+wfo-0000154375,Diplazium affine,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 407 (1841),synonym,wfo-0000154495,2022-04-16,2026-12-06
 wfo-0000154376,Diplazium albidosquamatum,Alderw.,species,wfo-4000011939,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 23: 9 (1916)",accepted,NA,2022-04-16,2025-03-19
 wfo-0000154377,Diplazium alsophilum,Maxon,species,NA,NA,Amer. Fern J. 14: 75 (1924),synonym,wfo-0001128279,2022-04-16,2024-12-16
 wfo-0000154378,Diplazium alternifolium,Blume,species,NA,NA,Enum. Pl. Javae 2: 190 (1828),synonym,wfo-0001266206,2022-04-16,2024-12-16
@@ -14932,7 +14930,7 @@ wfo-0000154461,Diplazium decipiens,Kuntze ex T.Moore,species,NA,NA,Index Fil. 12
 wfo-0000154462,Diplazium decrescens,C.Chr.,species,NA,NA,"Kungl. Svenska Vetenskapsakad. Handl. 16(2): 47, t.13, f.9-13 (1936)",synonym,wfo-0001128280,2022-04-16,2025-03-19
 wfo-0000154463,Diplazium decurrens,Bedd.,species,wfo-4000011939,valid,Ferns S. India t.229 (1863),accepted,NA,2022-04-16,2025-03-19
 wfo-0000154464,Asplenium decurrens,Willd.,species,NA,NA,"Sp. Pl., ed. 4 [Willdenow] 5: 316 (1810)",synonym,wfo-0001359219,2022-04-16,2025-03-19
-wfo-0000154465,Diplazium deflexum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 407 (1841),synonym,wfo-0001255199,2022-04-16,2024-12-16
+wfo-0000154465,Diplazium deflexum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 407 (1841),synonym,wfo-0001255199,2022-04-16,2026-12-06
 wfo-0000154466,Diplazium delicatulum,Fée,species,NA,NA,Crypt. Vasc. Bresil 2: 49 (1872),synonym,wfo-0001112902,2022-04-16,2025-03-19
 wfo-0000154467,Diplazium deltoideum,(C.Presl) C.Presl,species,wfo-4000011939,valid,Tent. Pterid. 114 (1836),accepted,NA,2022-04-16,2025-05-22
 wfo-0000154468,Asplenium decurrens,Wall.,species,NA,NA,Numer. List : n.° 190 (1829),synonym,wfo-1000075023,2022-04-16,2024-12-16
@@ -14944,7 +14942,7 @@ wfo-0000154473,Diplazium dolichosorum,Copel.,species,NA,NA,Philipp. J. Sci. 1(Su
 wfo-0000154474,Diplazium domingense,Brause,species,NA,NA,Symb. Antill. (Urban). 7(1): 156 (1911),synonym,wfo-0001109575,2022-04-16,2025-03-19
 wfo-0000154475,Diplazium doodinervium,Yabe ex Mats. & Hayata,species,NA,NA,J. Coll. Sci. Imp. Univ. Tokyo 22. 597. 1906. (nomen) (1906),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000154476,Diplazium dubium,Link,species,NA,NA,Hort. Berol. [Link] 2: 70 (1833),synonym,wfo-0001109576,2022-04-16,2025-03-19
-wfo-0000154477,Diplazium ebenum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154467,2022-04-16,2024-12-16
+wfo-0000154477,Diplazium ebenum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154467,2022-04-16,2026-12-06
 wfo-0000154478,Diplazium elatum,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 214 (1852)",synonym,wfo-0001111648,2022-04-16,2025-03-19
 wfo-0000154479,Diplazium elegans,(C.Presl) Hook.,species,NA,NA,Icon. Pl. 10: t.939-940 (1854),synonym,wfo-0000154493,2022-04-16,2025-03-19
 wfo-0000154480,Diplazium elegans,Linden,species,NA,NA,Cat. Pl. Exot. (Linden) 1859,unchecked,NA,2022-04-16,2024-06-04
@@ -15795,7 +15793,7 @@ wfo-0000157742,Odontosoria quadripinnata,Lehtonen,species,wfo-4000026608,valid,"
 wfo-0000157743,Asplenium meyenianum,C.Presl,species,NA,NA,Tent. Pterid. 106 (1836),synonym,wfo-0000163203,2022-04-16,2025-03-19
 wfo-0000157744,Asplenium meyenianum,(C.Presl) Mett.,species,NA,NA,Abh. Senckenberg. Naturf. Ges. 3(1): 233 (1859),synonym,wfo-0000154389,2022-04-16,2025-05-22
 wfo-0000157745,Phymatodes crenulata,Pr.,species,NA,NA,Tent. Pterid. 195. 1836,unchecked,NA,2022-04-16,2026-07-17
-wfo-0000157746,Sagenia martinicense,(Spreng.) Farw.,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
+wfo-0000157746,Sagenia martinicense,(Spreng.) Farw.,species,NA,NA,NA,synonym,wfo-0001109387,2022-04-16,2026-12-06
 wfo-0000157748,Dryopteris martinicense,(Spreng.) Kuntze,species,NA,NA,NA,synonym,wfo-0001109387,2022-04-16,2026-12-02
 wfo-0000157749,Aspidium muscosum,(Vahl) Sw.,species,NA,NA,Adnot. 68 (1829),synonym,wfo-0001286478,2022-04-16,2025-03-19
 wfo-0000157750,Dryopteris moreletii,christens,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
@@ -15922,8 +15920,8 @@ wfo-0000157872,Asplenium monstrosum,Kunze,species,NA,NA,"Linnaea 23(2): 235, 305
 wfo-0000157873,Nephrodium latifolium,Pr.,species,NA,NA,1849,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000157874,Nephrodium maritimum,Cordem.,species,NA,NA,Bull. Soc. Sci. Île Réunion 1891(seors. 58) (1891),synonym,wfo-0001269884,2022-04-16,2026-11-14
 wfo-0000157875,Nephrodium wightii,Clarke,species,NA,NA,1880,unchecked,NA,2022-04-16,2024-06-04
-wfo-0000157876,Polybotrya aspleniifolia,Pr.,species,NA,NA,1836,unchecked,NA,2022-04-16,2024-06-04
-wfo-0000157877,Polybotrya hamiltoniana,Pr.,species,NA,NA,1836,unchecked,NA,2022-04-16,2024-06-04
+wfo-0000157876,Polybotrya aspleniifolia,C.Presl,species,NA,NA,1836,synonym,wfo-0000146739,2022-04-16,2026-12-06
+wfo-0000157877,Polybotrya hamiltoniana,C.Presl,species,NA,NA,1836,synonym,wfo-0000146778,2022-04-16,2026-12-06
 wfo-0000157878,Asplenium montbrisonis,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 198,t.6A, f.3 (1852)",synonym,wfo-0001118537,2022-04-16,2025-12-15
 wfo-0000157879,Tectaria kunzei,C.Chr.,species,NA,NA,"Index Filic., Suppl. Tert. 181. 1934",unchecked,NA,2022-04-16,2024-06-04
 wfo-0000157880,Tectaria leprieurii,(Mett.) C.Chr.,species,NA,NA,"Index Filic., Suppl. Tert. : 181 (1934)",unchecked,NA,2022-04-16,2024-06-04
@@ -16003,10 +16001,10 @@ wfo-0000157953,Trichomanes aphlebioides,Christ,species,NA,valid,Index Filic. 635
 wfo-0000157954,Trichomanes baileyanum,Watts,species,NA,NA,"Proc. Linn. Soc. New South Wales 39: 758, t.86, f.1 (1915)",synonym,wfo-0000145752,2022-04-16,2025-03-19
 wfo-0000157956,Trichomanes paradoxum,Domin,species,NA,NA,"Biblioth. Bot. 85: 10, t.2, f.4 (1913)",synonym,wfo-0000145739,2022-04-16,2025-03-19
 wfo-0000157957,Reediella australiensis,(Domin) Pic.Serm.,species,NA,NA,Webbia 24(2): 719 (1970),synonym,wfo-0001125318,2022-04-16,2025-03-19
-wfo-0000157959,Trichomanes atrovirens,Kunze,species,NA,valid,Bot. Zeitung (Berlin) 5: 371 (1847),synonym,wfo-1200102454,2022-04-16,2025-12-15
+wfo-0000157959,Trichomanes atrovirens,(C.Presl) Kunze,species,NA,valid,Bot. Zeitung (Berlin) 5: 371 (1847),synonym,wfo-0001035049,2022-04-16,2026-12-06
 wfo-0000157961,Trichomanes orbiculare,Christ,species,NA,NA,"Bot. Jahrb. Syst. 19(2-3, Beibl. 47): 26. 1894 ; & Farnkr. 25. 1897 (pl. ster.); in Schwacke, Pl. Nov. Mineiras 2. 16. 1900 (fert.); Bull. Boiss. II. 2. 326. 1902. NPfl. 104",unchecked,NA,2022-04-16,2024-06-04
 wfo-0000157963,Trichomanes singaporianum,(Bosch) Alderw.,species,wfo-1000029308,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 20: 25 (1925)",accepted,NA,2022-04-16,2026-10-23
-wfo-0000157964,Cephalomanes alatum,Pr.,species,NA,valid,1848,synonym,wfo-0001359211,2022-04-16,2026-07-14
+wfo-0000157964,Cephalomanes alatum,C.Presl,species,NA,valid,1848,synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0000157966,Didymoglossum capillatum,C.Presl,species,wfo-4100006931,valid,1843,accepted,NA,2022-04-16,2026-10-23
 wfo-0000157967,Didymoglossum undulatum,C.Presl,species,wfo-4000011648,valid,1843,accepted,NA,2022-04-16,2026-07-15
 wfo-0000157970,Trichomanes killipii,Weath.,species,NA,valid,"Contr. Gray Herb. 95: 36, pl.8, f.4 (1931)",synonym,wfo-0001113262,2022-04-16,2026-07-15
@@ -16133,7 +16131,7 @@ wfo-0000158243,Asplenium perakense,Matthew & Christ,species,wfo-4000003342,valid
 wfo-0000158244,Asplenium perardii,Litard.,species,NA,valid,Bull. Soc. bot. Deux-Sevres 1909-10: 109 (1909),synonym,wfo-0000157107,2022-04-16,2025-03-19
 wfo-0000158245,Asplenium perlongum,Alderw.,species,wfo-4000003342,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 8 (1918)",accepted,NA,2022-04-16,2025-03-19
 wfo-0000158246,Asplenium perplexum,Salgado,species,wfo-4000003342,valid,Edinburgh J. Bot. 61(2-3): 188 (2005),accepted,NA,2022-04-16,2024-12-16
-wfo-0000158247,Asplenium persicifolium,J.Sm.,species,NA,valid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-1200067815,2022-04-16,2024-12-16
+wfo-0000158247,Asplenium persicifolium,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-1200067815,2022-04-16,2026-12-06
 wfo-0000158248,Asplenium persicifolium,Bedd.,species,NA,NA,Ferns S. India t. 127. 1863 (1863),synonym,wfo-0000161940,2022-04-16,2024-12-16
 wfo-0000158250,Asplenium peteri,Becherer,species,wfo-4000003342,valid,Ber. Schweiz. Bot. Ges. 38: 180 (1929),accepted,NA,2022-04-16,2025-03-19
 wfo-0000158251,Asplenium petiolare,Ces.,species,NA,NA,Rend. Acad. Napoli 16: 26. 1877,unchecked,NA,2022-04-16,2024-06-04
@@ -16166,7 +16164,7 @@ wfo-0000158350,Asplenium prescottianum,Ces.,species,NA,illegitimate,Atti Reale A
 wfo-0000158353,Asplenium prescottianum,Wall. ex Hook.,species,NA,NA,Sp. Fil. 3: 251. 1860,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000158357,Asplenium preslii,Ettingsh.,species,NA,NA,Farnkr. Jetztw. : 148 (1865),unchecked,NA,2022-04-16,2024-06-04
 wfo-0000158360,Asplenium presolanense,"(Mokry, Rasbach & Reichst.) J.C.Vogel & Rumsey",species,wfo-4000003342,valid,Bot. Helv. 108(2): 283 (1998),accepted,NA,2022-04-16,2025-03-19
-wfo-0000158362,Asplenium prionurus,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 408 (1841),unchecked,NA,2022-04-16,2024-06-04
+wfo-0000158362,Asplenium prionurus,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0001122598,2022-04-16,2026-12-06
 wfo-0000158364,Asplenium prolificans,Alderw.,species,NA,NA,"Bull. Jard. Bot. Buitenzorg Ser. 2, XI: 4 (1913)",synonym,wfo-0000160818,2022-04-16,2026-06-26
 wfo-0000158365,Asplenium prolixum,Schrad.,species,NA,NA,Gött. Gel. Anz. 870 (1824),synonym,wfo-0001108083,2022-04-16,2025-03-19
 wfo-0000158369,Asplenium × protoadulterinum,Lovis & Reichst.,species,wfo-4000003342,valid,"Naturwissenschaften 55: 118, f.3,7,9 (1968)",accepted,NA,2022-04-16,2025-03-19
@@ -16239,7 +16237,7 @@ wfo-0000158626,Asplenium ruta,Wall.,species,NA,NA,Numer. List : n.° 233 (1829),
 wfo-0000158630,Asplenium rutshuruense,Taton ex Pic.Serm.,species,wfo-4000003342,valid,Webbia 32(1): 81 (1977),accepted,NA,2022-04-16,2024-12-16
 wfo-0000158634,Asplenium ruwenzoriense,Baker,species,wfo-4000003342,valid,Bull. Misc. Inform. Kew 1901(175-177): 137 (1901),accepted,NA,2022-04-16,2025-03-19
 wfo-0000158639,Asplenium saigonense,Matthew & Christ,species,NA,NA,"J. Linn. Soc., Bot. 39: 215 (1909)",synonym,wfo-0001118246,2022-04-16,2025-03-19
-wfo-0000158661,Asplenium salicinum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-1200067815,2022-04-16,2024-12-16
+wfo-0000158661,Asplenium salicinum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-1200067815,2022-04-16,2026-12-06
 wfo-0000158671,Adiantum philippianum,Espinosa,species,NA,NA,"Bol. Mus. Nac. Hist. Nat., Santiago de Chile 15: 91, pl. 2, figs. c, d, pl. 5 a-e (1936)",synonym,wfo-0001379954,2022-04-16,2025-03-19
 wfo-0000158695,Asplenium samanae,Brause,species,NA,NA,Repert. Spec. Nov. Regni Veg. 18: 247 (1922),synonym,wfo-0001109356,2022-04-16,2024-12-16
 wfo-0000158701,Asplenium sambucifolium,Ettingsh.,species,NA,NA,"Farnkr. Jetztw. 145, t.95, f.7,9 (1865)",synonym,wfo-0001281120,2022-04-16,2025-03-19
@@ -16251,8 +16249,8 @@ wfo-0000158792,Asplenium sarasinorum,Copel.,species,NA,NA,Polypod. Phil. Isl. 87
 wfo-0000158829,Asplenium sarmentosum,Willd.,species,NA,NA,"Sp. Pl., ed. 4 [Willdenow] 5: 316 (1810)",synonym,wfo-0001359219,2022-04-16,2025-03-19
 wfo-0000158835,Asplenium × sarniense,Sleep,species,wfo-4000003342,valid,Brit. Fern Gaz. 10: 210 (1971),accepted,NA,2022-04-16,2025-03-19
 wfo-0000158856,Asplenium saxatile,Salisb.,species,NA,NA,Prodr. Stirp. Chap. Allerton 403 (1796),synonym,wfo-0001109364,2022-04-16,2025-03-19
-wfo-0000158884,Asplenium scandens,J.Sm.,species,NA,valid,"J. Bot. (Hooker) 3: 408, (nomen) (1841)",synonym,wfo-0000158895,2022-04-16,2024-12-16
-wfo-0000158895,Asplenium scandens,Houlston & T.Moore,species,wfo-4000003342,valid,Gard. Mag. Bot. 3. 260. 1851 (1851),accepted,NA,2022-04-16,2024-12-16
+wfo-0000158884,Asplenium scandens,J.Sm.,species,NA,invalid,"J. Bot. (Hooker) 3: 408, (nomen) (1841)",synonym,wfo-0000158895,2022-04-16,2026-12-06
+wfo-0000158895,Asplenium scandens,J.Sm. ex Houlston & T.Moore,species,wfo-4000003342,valid,Gard. Mag. Bot. 3. 260. 1851 (1851),accepted,NA,2022-04-16,2026-12-06
 wfo-0000158934,Asplenium schelpei,A.F.Braithw.,species,wfo-4000003342,valid,J. S. African Bot. 38: 2 (1972),accepted,NA,2022-04-16,2026-10-19
 wfo-0000158952,Asplenium schimperianum,Hochst.; Fee,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 191 (1852)",synonym,wfo-0001108071,2022-04-16,2025-03-19
 wfo-0000158956,Asplenium schizocarpum,(Copel.) Copel.,species,wfo-4000003342,valid,Gen. Fil. [Copeland] 165 (1947),accepted,NA,2022-04-16,2025-03-19
@@ -16639,7 +16637,7 @@ wfo-0000162796,Polypodium stenopteron,Baker,species,NA,NA,J. Bot. 26: 229 (1888)
 wfo-0000162797,Darea membranacea,Poir.,species,NA,NA,Encycl. [J. Lamarck & al.] Suppl. 2. 451 (1812),synonym,wfo-0001109335,2022-04-16,2025-03-19
 wfo-0000162798,Polypodium viride,Gilb.,species,NA,NA,Bull. Torrey Bot. Club 26. 316. 1899 1899,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000162799,Drymoglossum underwoodianum,C.Chr.,species,NA,NA,"Index Filic., Suppl. (1906-1912) 1906-1912: 28 (1913)",synonym,wfo-0001116450,2022-04-16,2025-03-19
-wfo-0000162800,Gymnopteris turckheimii,Christ,species,NA,NA,Bull. Herb. Boissier II(6): 290. 1916,unchecked,NA,2022-04-16,2024-06-04
+wfo-0000162800,Gymnopteris turckheimii,Christ,species,NA,NA,Bull. Herb. Boissier II(6): 290. 1916,synonym,wfo-0001036069,2022-04-16,2026-12-06
 wfo-0000162801,Darea microphylla,Sm.,species,NA,NA,"Cycl. [A. Rees], (London ed.) 11: no. 9 (1908)",synonym,wfo-0001109494,2022-04-16,2025-03-19
 wfo-0000162802,Leptochilus turckheimii,(Christ) C.Chr.,species,NA,NA,"Index Filic., Suppl. (1906-1912) 48. 1913",unchecked,NA,2022-04-16,2024-06-04
 wfo-0000162803,Polypodium polymorphum,Alderw.,species,NA,NA,Malayan Ferns 615. 1909,unchecked,NA,2022-04-16,2024-06-04
@@ -16758,14 +16756,14 @@ wfo-0000162919,Neottopteris curtisorus,(Christ) Hosok.,species,NA,NA,Trans. Nat.
 wfo-0000162920,Neottopteris cymbifolia,(Christ) Tagawa,species,NA,NA,J. Jap. Bot. 22: 161 (1949),synonym,wfo-0000154360,2022-04-16,2025-03-19
 wfo-0000162921,Neottopteris elliptica,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0001108020,2022-04-16,2025-03-19
 wfo-0000162922,Neottopteris grevillei,J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 176 (1841),synonym,wfo-0001126705,2022-04-16,2024-12-16
-wfo-0000162923,Neottopteris musifolia,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0000157942,2022-04-16,2024-12-16
+wfo-0000162923,Neottopteris musifolia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0000157942,2022-04-16,2026-12-06
 wfo-0000162924,Neottopteris orientalis,(C.Presl) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0001118135,2022-04-16,2025-05-22
 wfo-0000162925,Neottopteris ovata,J.Sm.; Fee,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0001108020,2022-04-16,2025-03-19
 wfo-0000162926,Neottopteris pachyphylla,(Kunze) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0000161267,2022-04-16,2025-05-22
 wfo-0000162927,Neottopteris simplex,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0000151792,2022-04-16,2025-03-19
 wfo-0000162928,Neottopteris squamulata,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0000161267,2022-04-16,2025-03-19
 wfo-0000162929,Neottopteris stenocarpa,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0001108020,2022-04-16,2025-03-19
-wfo-0000162930,Neottopteris stipitata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0000161267,2022-04-16,2024-12-16
+wfo-0000162930,Neottopteris stipitata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0000161267,2022-04-16,2026-12-06
 wfo-0000162931,Neottopteris taeniosa,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 203 (1852)",synonym,wfo-0000151792,2022-04-16,2025-03-19
 wfo-0000162932,Neottopteris vulgaris,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0001108020,2022-04-16,2024-12-16
 wfo-0000162933,Phyllitis grashoffii,Rosenst.,species,NA,NA,Repert. Spec. Nov. Regni Veg. 13: 216 (1914),synonym,wfo-0000152868,2022-04-16,2024-12-16
@@ -16881,7 +16879,7 @@ wfo-0000163042,Tarachia wilfordii,(Mett. ex Kuhn) H.Ito,species,NA,NA,Bot. Mag. 
 wfo-0000163043,Thamnopteris antiquum,Makino,species,NA,NA,J. Jap. Bot. 8: 7 (1932),synonym,wfo-0001109992,2022-04-16,2025-03-19
 wfo-0000163044,Thamnopteris australasica,(Hook.) T.Moore,species,NA,NA,Index Fil. (T.Moore) 6: 115 (1859),synonym,wfo-0001109990,2022-04-16,2025-05-22
 wfo-0000163045,Thamnopteris mauritiana,C.Presl,species,NA,NA,Epimel. Bot. 68 (1851),synonym,wfo-1000025619,2022-04-16,2025-03-19
-wfo-0000163046,Thamnopteris musifolia,(Mett.) C.Presl,species,NA,NA,Epimel. Bot. 68 (1851),synonym,wfo-0000157942,2022-04-16,2025-05-22
+wfo-0000163046,Thamnopteris musifolia,(J.Sm.) C.Presl,species,NA,invalid,Epimel. Bot. 68 (1851),synonym,wfo-0000157942,2022-04-16,2026-12-06
 wfo-0000163047,Thamnopteris nidus,(L.) C.Presl,species,NA,NA,Epimel. Bot. 68 (1851),synonym,wfo-0001108020,2022-04-16,2025-03-19
 wfo-0000163048,Thamnopteris orientalis,C.Presl,species,NA,NA,Epimel. Bot. 69 (1851),synonym,wfo-0001118135,2022-04-16,2025-03-19
 wfo-0000163049,Thamnopteris pachyphylla,(Kunze) C.Presl,species,NA,NA,Epimel. Bot. 69 (1851),synonym,wfo-0000161267,2022-04-16,2025-05-22
@@ -16947,7 +16945,7 @@ wfo-0000163108,Blechnum areolare,(Harr.) Copel.,species,NA,NA,Polyp. Phil. 90. 1
 wfo-0000163109,Blechnum atherstonei,Pappe & Rawson,species,NA,NA,Syn. Fil. Afr. Austr. : 16 (1858),synonym,wfo-0001426035,2022-04-16,2024-12-16
 wfo-0000163110,Blechnum auritum,Goldm.,species,NA,NA,Nov. Actorum Acad. Caes. Leop.-Carol. Nat. Cur. 19 Suppl. I. 459 (1843),synonym,wfo-0001233310,2022-04-16,2025-03-19
 wfo-0000163111,Blechnum bamlerianum,Rosenst.,species,NA,NA,Repert. Spec. Nov. Regni Veg. 10: 325 (1912),synonym,wfo-0001346828,2022-04-16,2024-12-16
-wfo-0000163112,Blechnum banisterianum,Poir.,species,NA,valid,Encycl. [J. Lamarck & al.] Suppl. 1. 644 (1811),synonym,wfo-0001110381,2022-04-16,2025-11-03
+wfo-0000163112,Blechnum banisterianum,(Michx.) Poir.,species,NA,valid,Encycl. [J. Lamarck & al.] Suppl. 1. 644 (1811),synonym,wfo-0001110381,2022-04-16,2026-12-07
 wfo-0000163113,Blechnum banksii,(Hook.f.) Mett.; Diels,species,NA,valid,Nat. Pflanzenfam. [Engler & Prantl] 1(4): 249 (1899),synonym,wfo-0001346646,2022-04-16,2025-03-19
 wfo-0000163115,Blechnum blumei,T.Moore,species,NA,NA,Index Fil. (T.Moore) 8-9: 193 (1860),synonym,wfo-0001108447,2022-04-16,2025-03-19
 wfo-0000163116,Blechnum borneense,C.Chr.,species,NA,NA,Dansk Bot. Ark. 9(3): 56 (1937),synonym,wfo-0001346660,2022-04-16,2025-03-19
@@ -21718,7 +21716,7 @@ wfo-0001110092,Dryopteris lucida,(Baker) C.Chr.,species,NA,NA,Index Filic. 276 (
 wfo-0001110093,Huperzia phlegmaria,(L.) Rothm.,species,NA,valid,Feddes Repert. Spec. Nov. Regni Veg. 54: 62 (1944),synonym,wfo-0001125446,2022-04-16,2024-12-16
 wfo-0001110094,Huperzia phlegmaria var. tardieuae,(Herter) Tardieu,variety,NA,valid,Adansonia 10: 18 1970,synonym,wfo-0001345448,2022-04-16,2026-11-11
 wfo-0001110095,Dryopteris gongylodes var. glabra,(Mett.) C.Chr.,variety,NA,NA,"Kongel. Danske Vidensk. Selsk. Skr., Naturvidensk. Math. Afh., ser. 7, 10(2): 193 (1913)",synonym,wfo-0001110853,2022-04-16,2025-12-15
-wfo-0001110096,Dryopteris parasitica,(L.) Kuntze ex C.Chr.,species,NA,NA,"Ind. 282. 1910, part.; & conf. C. Chr. Ark. for Bot. 9 [11]. 26 f. 4. 1910",unchecked,NA,2022-04-16,2025-12-15
+wfo-0001110096,Dryopteris parasitica,(L.) Kuntze ex C.Chr.,species,NA,NA,"Ind. 282. 1910, part.; & conf. C. Chr. Ark. for Bot. 9 [11]. 26 f. 4. 1910",synonym,wfo-0000151532,2022-04-16,2026-12-07
 wfo-0001110097,Dryopteris unita,(L.) Kuntze,species,NA,NA,Revis. Gen. Pl. 2: 811 (1891),synonym,wfo-1000029132,2022-04-16,2026-11-16
 wfo-0001110098,Dryopteris prismatica,(Desv.) C.Chr.,species,NA,NA,Dansk Bot. Ark. 7: 202 (1932),synonym,wfo-0000152842,2022-04-16,2025-03-19
 wfo-0001110099,Aspidium caudiculatum,Sieber ex Kunze,species,NA,NA,Linnaea 24(3): 280 (1851),synonym,wfo-0000152842,2022-04-16,2025-03-19
@@ -23472,7 +23470,7 @@ wfo-0001111858,Lycopodium complanatum f. complanatum,NA,form,NA,NA,NA,synonym,wf
 wfo-0001111859,Botrychium multifidum f. multifidum,NA,form,NA,NA,NA,unchecked,NA,2022-04-16,2026-07-16
 wfo-0001111860,Osmunda claytoniana f. claytoniana,NA,form,NA,NA,NA,unchecked,NA,2022-04-16,2026-07-16
 wfo-0001111861,Woodsia ilvensis var. ilvensis,NA,variety,NA,NA,NA,synonym,wfo-0001109460,2022-04-16,2022-04-20
-wfo-0001111862,Onoclea sensibilis f. sensibilis,NA,form,NA,NA,NA,synonym,wfo-0001109206,2022-04-16,2022-04-20
+wfo-0001111862,Onoclea sensibilis f. sensibilis,NA,form,NA,valid,NA,synonym,wfo-0001426046,2022-04-16,2026-12-07
 wfo-0001111863,Dennstaedtia punctilobula f. punctilobula,NA,form,NA,NA,NA,unchecked,NA,2022-04-16,2026-07-16
 wfo-0001111864,Asplenium platyneuron var. platyneuron,NA,variety,NA,NA,NA,synonym,wfo-0001110406,2022-04-16,2024-11-20
 wfo-0001111865,Asplenium platyneuron f. platyneuron,NA,form,NA,NA,NA,synonym,wfo-0001110406,2022-04-16,2022-04-20
@@ -23799,7 +23797,7 @@ wfo-0001112188,Hymenophyllum speciosum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(
 wfo-0001112189,Gymnogramma orbignyana,Mett.,species,NA,NA,Linnaea 36(1): 70 (1869),synonym,wfo-0001042276,2022-04-16,2025-03-19
 wfo-0001112190,Hymenophyllum spectabile,Mett. ex Kuhn,species,NA,NA,Linnaea 35: 392 (1868),synonym,wfo-0001128637,2022-04-16,2024-12-16
 wfo-0001112191,Sphaerocionium spectabile,(Mett. ex Kuhn) Copel.,species,NA,NA,Philipp. J. Sci. 67: 31 (1938),synonym,wfo-0001128637,2022-04-16,2024-12-16
-wfo-0001112192,Hymenophyllum karstenianum,Sturm,species,wfo-3500000612,valid,Bot. Zeitung (Berlin) 17: 298 (1859),accepted,NA,2022-04-16,2026-10-23
+wfo-0001112192,Hymenophyllum karstenianum,J.W.Sturm,species,wfo-3500000612,valid,Bot. Zeitung (Berlin) 17: 298 (1859),accepted,NA,2022-04-16,2026-12-07
 wfo-0001112193,Sphaerocionium karstenianum,(J.W.Sturm) Vareschi,species,NA,NA,Fl. Venez. 1(1): 215 (1969),synonym,wfo-0001112192,2022-04-16,2024-12-16
 wfo-0001112194,Hymenophyllum lindenii,Hook.,species,wfo-3500000612,valid,"Sp. Fil. [W. J. Hooker] 1: 94, t.34C (1846)",accepted,NA,2022-04-16,2026-10-23
 wfo-0001112195,Sphaerocionium lindenii,(Hook.) Vareschi,species,NA,NA,Fl. Venez. 1(1): 217 (1969),synonym,wfo-0001112194,2022-04-16,2024-12-16
@@ -23903,7 +23901,7 @@ wfo-0001112293,Gymnogramma pearcei,T.Moore,species,NA,NA,Gard. Chron. 1864: 340 
 wfo-0001112294,Gymnopteris rufa,Bernh.,species,NA,NA,J. Bot. (Schrader) 1799(1): 297 (1799),synonym,wfo-0001114237,2022-04-16,2024-12-16
 wfo-0001112295,Acrostichum rufum,L.,species,NA,NA,Syst. Nat. ed. 10 2: 1320 (1759),synonym,wfo-0001114237,2022-04-16,2024-12-16
 wfo-0001112296,Gymnopteris tomentosa,(Lam.) Underw.,species,NA,NA,Bull. Torrey Bot. Club 29: 627 (1902),synonym,wfo-0001114236,2022-04-16,2025-03-19
-wfo-0001112297,Asplenium tomentosum,Lam.,species,NA,NA,Encycl. [J. Lamarck & al.] 2(1): 308 (1786),synonym,wfo-0001114236,2022-04-16,2025-03-19
+wfo-0001112297,Asplenium tomentosum,Lam.,species,NA,valid,Encycl. [J. Lamarck & al.] 2(1): 308 (1786),synonym,wfo-0001114236,2022-04-16,2026-12-06
 wfo-0001112298,Trachypteris pinnata,(Hook.f.) C.Chr.,species,wfo-4000038732,valid,"Index Filic. 5: 1905, and 634 (1906)",accepted,NA,2022-04-16,2025-05-22
 wfo-0001112299,Hemionitis pinnata,Hook.f.,species,NA,illegitimate,Trans. Linn. Soc. London 20: 167 (1847),synonym,wfo-0001112298,2022-04-16,2024-12-16
 wfo-0001112300,Acrostichum aureonitens,Hook.,species,NA,NA,Icon. Pl. 10: t. 933 (1854),synonym,wfo-0001112298,2022-04-16,2025-03-19
@@ -26486,7 +26484,7 @@ wfo-0001114884,Polybotrya appendiculata,(Willd.) J.Sm.,species,NA,valid,J. Bot. 
 wfo-0001114885,Bolbitis appendiculata,(Willd.) K.Iwats.,species,wfo-4000004901,valid,Acta Phytotax. Geobot. 18(2): 48 (1959),accepted,NA,2022-04-16,2025-03-19
 wfo-0001114886,Polybotrya arfakensis,A.Gepp,species,NA,NA,Fl. Arfak Mts. [Gibbs] 71 (1917),synonym,wfo-0001255560,2022-04-16,2025-03-19
 wfo-0001114887,Alsophila biformis,Rosenst.,species,NA,valid,Repert. Spec. Nov. Regni Veg. 9: 423 (1911),synonym,wfo-0001255560,2022-04-16,2024-12-16
-wfo-0001114888,Polybotrya articulata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001114889,2022-04-16,2025-03-19
+wfo-0001114888,Polybotrya articulata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001114889,2022-04-16,2026-12-06
 wfo-0001114889,Teratophyllum articulatum,(Fée) Kuhn,species,wfo-4000037784,valid,Ann. Mus. Bot. Lugduno-Batavi 4(10): 297 (1870),accepted,NA,2022-04-16,2025-03-19
 wfo-0001114890,Polybotrya aspidioides,Griseb.,species,NA,NA,Cat. Pl. Cub. [Grisebach] 276 (1866),synonym,wfo-1000079331,2022-04-16,2025-05-08
 wfo-0001114891,Atalopteris aspidioides,(Griseb.) Maxon & C.Chr.,species,NA,valid,Contr. U.S. Natl. Herb. 24: 57 (1922),synonym,wfo-1000079331,2022-04-16,2025-05-08
@@ -28092,7 +28090,7 @@ wfo-0001116508,Cephalomanes acranthum,(H.Ito) Tagawa,species,NA,NA,Acta Phytotax
 wfo-0001116509,Trichomanes acranthum,H.Ito,species,NA,NA,"Iconogr. Pl. Asiae Orient. 2: 110, t.45 (1937)",synonym,wfo-1200102454,2022-04-16,2025-03-19
 wfo-0001116510,Cephalomanes oblongifolium,C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 334 (1848),synonym,wfo-0001226991,2022-04-16,2025-03-19
 wfo-0001116511,Crepidomanes acuto-obtusum,(Hayata) K.Iwats.,species,NA,valid,Acta Phytotax. Geobot. 17: 71 (1958),synonym,wfo-0001117769,2022-04-16,2026-10-28
-wfo-0001116512,Trichomanes acuto-obtusum,Hayata,species,NA,NA,"Icon. Pl. Formosan. 4: 135, f.72 (1914)",synonym,wfo-0001117514,2022-04-16,2025-03-19
+wfo-0001116512,Trichomanes acuto-obtusum,Hayata,species,NA,NA,"Icon. Pl. Formosan. 4: 135, f.72 (1914)",synonym,wfo-0001117769,2022-04-16,2026-12-06
 wfo-0001116513,Crepidomanes insigne,(Bosch) Fu,species,NA,NA,Ill. Handb. Chin. Pl. Pterid. 39 (1957),synonym,wfo-0001117769,2022-04-16,2025-03-19
 wfo-0001116514,Didymoglossum insigne,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(3): 143 (1863),synonym,wfo-0001117769,2022-04-16,2025-03-19
 wfo-0001116515,Crepidomanes insigne var. makinoi,(C.Chr.) Sa.Kurata,variety,NA,NA,Enum. Jap. Pterid. 339 1961,synonym,wfo-0001117490,2022-04-16,2024-12-16
@@ -28268,7 +28266,7 @@ wfo-0001116685,Asplenium wilfordii,Mett.; Kuhn,species,wfo-4000003342,valid,Linn
 wfo-0001116686,Asplenium yakumontanum,Masam.,species,NA,NA,Mem. Fac. Sc. Agric. Taihoku Univ. 11 (Bot. no. 4): 80. 1934,unchecked,NA,2022-04-16,2024-06-04
 wfo-0001116687,Gleichenia japonica,Spreng.,species,NA,NA,"Syst. Veg., ed. 16 [Sprengel] 4(1): 25 (1827)",synonym,wfo-0001107294,2022-04-16,2025-12-15
 wfo-0001116688,Gleichenia laevissima,Christ,species,NA,NA,"Bull. Acad. Int. Géogr. Bot. sér. 3, 11(153-154): 268 (1902)",synonym,wfo-0001124223,2022-04-16,2025-03-19
-wfo-0001116689,Alsophila lepifera,J.Sm.,species,NA,valid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0001126784,2022-04-16,2025-03-19
+wfo-0001116689,Alsophila lepifera,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0001126784,2022-04-16,2026-12-06
 wfo-0001116690,Alsophila mertensiana,Kunze,species,NA,NA,Bot. Zeitung (Berlin) 6: 586 (1848),synonym,wfo-0000140350,2022-04-16,2024-12-16
 wfo-0001116691,Alsophila metteniana,Hance,species,NA,valid,J. Bot. 6: 175 (1868),synonym,wfo-0001126564,2022-04-16,2024-12-16
 wfo-0001116692,Alsophila ogurae,Hayata,species,NA,valid,Bot. Mag. (Tokyo) 39: 149 (1925),synonym,wfo-0000140204,2022-04-16,2024-12-16
@@ -29149,7 +29147,7 @@ wfo-0001117567,Trichomanes neesii,Blume,species,NA,NA,Enum. Pl. Javae 2: 226 (18
 wfo-0001117568,Didymoglossum neesii,(Blume) C.Presl,species,NA,NA,Hymenophyllaceae [Presl] 23 (1843),synonym,wfo-0001116556,2022-04-16,2025-05-22
 wfo-0001117569,Hymenophyllum neesii,Hook.,species,NA,NA,Sp. Fil. [W. J. Hooker] 1: 99 (1844),synonym,wfo-0001116556,2022-04-16,2025-03-19
 wfo-0001117570,Leptocionium neesii,(Blume) Bosch,species,NA,NA,Ned. Kruidk. Arch. 4(4): 383 (1859),synonym,wfo-0001116556,2022-04-16,2025-05-22
-wfo-0001117571,Trichomanes aculeatum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001116556,2022-04-16,2024-12-16
+wfo-0001117571,Trichomanes aculeatum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 417 (1841),synonym,wfo-0001116556,2022-04-16,2026-12-06
 wfo-0001117572,Didymoglossum aculeatum,Bosch,species,NA,NA,Pl. Jungh. [Miquel] 5: 559 (1857),synonym,wfo-0001116556,2022-04-16,2025-03-19
 wfo-0001117573,Leptocionium aculeatum,(Bosch) Bosch,species,NA,NA,Ned. Kruidk. Arch. 4(4): 383 (1859),synonym,wfo-0001116556,2022-04-16,2025-05-22
 wfo-0001117574,Hymenophyllum aculeatum,(J.Sm.) Racib.,species,NA,NA,Pteridoph. Buitenzorg 21 (1898),synonym,wfo-0001116556,2022-04-16,2025-03-19
@@ -29387,7 +29385,7 @@ wfo-0001117806,Diplazium viridissimum,Christ,species,NA,NA,Notul. Syst. (Paris) 
 wfo-0001117807,Allantodia viridissima,(Christ) Ching,species,NA,NA,Acta Phytotax. Sin. 9(1): 56 (1964),synonym,wfo-0001122922,2022-04-16,2025-03-19
 wfo-0001117808,Allantodia aspera,(Blume) Ching,species,NA,NA,Acta Phytotax. Sin. 9(1): 54 (1964),synonym,wfo-0001115254,2022-04-16,2025-03-19
 wfo-0001117809,Thelypteris rectangularis,(Zoll.) B.K.Nayar & Kaur,species,NA,valid,Comp. to Bedd. Handb. Ferns Brit. India 72 (1974),synonym,wfo-0001117836,2022-04-16,2024-12-16
-wfo-0001117810,Photinopteris speciosa,Bl.; Pr.,species,NA,NA,Epimel. Bot. 264 (1851),synonym,wfo-0001422027,2022-04-16,2025-03-19
+wfo-0001117810,Photinopteris speciosa,Blume ex C.Presl,species,NA,NA,Epimel. Bot. 264 (1851),synonym,wfo-0001422027,2022-04-16,2026-12-06
 wfo-0001117811,Lomaria speciosa,Blume,species,NA,NA,Enum. Pl. Javae 2: 202 (1828),synonym,wfo-0001422027,2022-04-16,2024-12-16
 wfo-0001117812,Dryostachyum speciosum,Kuhn,species,NA,NA,Ann. Mus. Bot. Lugduno-Batavi 4(10): 296 (1870),synonym,wfo-0001422027,2022-04-16,2025-03-19
 wfo-0001117813,Aglaomorpha speciosa,(Blume) M.C.Roos,species,NA,NA,Blumea 31(1): 153 (1985),synonym,wfo-0001422027,2022-04-16,2025-03-19
@@ -29428,7 +29426,7 @@ wfo-0001117847,Dryopteris tabacifera,Alderw.,species,NA,valid,Bull. Buit. III(2)
 wfo-0001117848,Ctenitis subconnexa,(Christ) Holttum,species,wfo-4000009957,valid,Blumea 31(1): 17 (1985),accepted,NA,2022-04-16,2025-04-11
 wfo-0001117849,Phegopteris subconnexa,Christ,species,NA,NA,Monsunia 1: 83 (1900),synonym,wfo-0001117848,2022-04-16,2024-12-16
 wfo-0001117850,Dryopteris subconnexa,(Christ) C.Chr.,species,NA,NA,Index Filic. 295 (1905),synonym,wfo-0001117848,2022-04-16,2025-03-19
-wfo-0001117851,Lastrea propinqua,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 412. 1841,synonym,wfo-0001117852,2022-04-16,2024-12-16
+wfo-0001117851,Lastrea propinqua,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412. 1841,synonym,wfo-0001117852,2022-04-16,2026-12-06
 wfo-0001117852,Ctenitis propinqua,(J.Sm.) Copel.,species,wfo-4000009957,valid,Fern Fl. Philipp. 2: 289 (1960),accepted,NA,2022-04-16,2025-04-11
 wfo-0001117853,Ctenitis boholensis,Holttum,species,wfo-4000009957,valid,Blumea 31(1): 18 (1985),accepted,NA,2022-04-16,2025-04-11
 wfo-0001117854,Ctenitis dingnanensis,Ching,species,wfo-4000009957,valid,Acta Phytotax. Sin. 19(1): 122 (1981),accepted,NA,2022-04-16,2025-04-11
@@ -29954,7 +29952,7 @@ wfo-0001118374,Pronephrium gardneri,Holttum,species,NA,NA,Kew Bull. 26(1): 81 (1
 wfo-0001118375,Aspidium menisciicarpon,Blume,species,NA,NA,Enum. Pl. Javae 2: 142 (1828),synonym,wfo-0001118376,2022-04-16,2024-12-16
 wfo-0001118376,Pronephrium menisciicarpon,(Blume) Holttum,species,wfo-4000031222,valid,Blumea 20: 111 (1972),accepted,NA,2022-04-16,2024-12-16
 wfo-0001118377,Polypodium nudatum,Roxb.,species,NA,NA,Calcutta J. Nat. Hist. 4: 491 (1844),synonym,wfo-1000025296,2022-04-16,2024-12-16
-wfo-0001118378,Goniopteris aspera,C.Presl,species,NA,NA,Tent. Pterid. 183 (1836),synonym,wfo-0001128160,2022-04-16,2024-12-16
+wfo-0001118378,Goniopteris aspera,(C.Presl) C.Presl,species,NA,valid,Tent. Pterid. 183 (1836),synonym,wfo-0001128160,2022-04-16,2026-12-06
 wfo-0001118379,Pronephrium asperum,(C.Presl) Holttum,species,NA,NA,Blumea 20: 112 (1972),synonym,wfo-0001128160,2022-04-16,2024-12-16
 wfo-0001118380,Dryopteris gymnopteridifrons,Hayata,species,NA,NA,"Icon. Pl. Formosan. 8: 148, f.75-76 (1919)",synonym,wfo-0001127151,2022-04-16,2025-03-19
 wfo-0001118381,Pronephrium gymnopteridifrons,(Hayata) Holttum,species,NA,NA,Blumea 20: 112 (1972),synonym,wfo-0001127151,2022-04-16,2026-11-02
@@ -33599,7 +33597,7 @@ wfo-0001122051,Hypolepis repens var. colorata,Christ,variety,NA,NA,Prim. Fl. Cos
 wfo-0001122052,Hypolepis mexicana,Liebm.,species,NA,NA,Kongel. Danske Vidensk.-Selsk. Skr. V(1): 260 (seors. 108) (1849),synonym,wfo-0001109150,2022-04-16,2025-03-19
 wfo-0001122053,Hypolepis thysanochlaena,Mickel & Beitel,species,wfo-4000018857,valid,"Mem. New York Bot. Gard. 46: 221, figs. (1988)",accepted,NA,2022-04-16,2025-03-19
 wfo-0001122054,Lindsaea lancea var. angulata,Rosenst.,variety,NA,NA,Repert. Spec. Nov. Regni Veg. 22: 6 (1925),synonym,wfo-0001112687,2022-04-16,2024-12-16
-wfo-0001122055,Lindsaea adiantoides,J.Sm.,species,NA,valid,J. Bot. (Hooker) 3: 415 (1841),synonym,wfo-1200067821,2022-04-16,2024-12-16
+wfo-0001122055,Lindsaea adiantoides,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 415 (1841),synonym,wfo-1200067821,2022-04-16,2026-12-06
 wfo-0001122056,Lindsaea seemannii var. seemannii,NA,variety,NA,NA,NA,synonym,wfo-0001115118,2022-04-16,2024-11-20
 wfo-0001122057,Gymnogramma amaurophylla,Christ,species,NA,NA,"Bull. Herb. Boissier ser. 2, 4: 1097 (1904)",synonym,wfo-0001119755,2022-04-16,2025-03-19
 wfo-0001122058,Pteris anfractuosa,Christ,species,NA,NA,"Bull. Herb. Boissier ser. 2, 5: 257 (1905)",synonym,wfo-0001119755,2022-04-16,2025-03-19
@@ -33991,7 +33989,7 @@ wfo-0001122445,Nephrodium faberi,Baker,species,NA,NA,Ann. Bot. (Oxford) 5(3): 31
 wfo-0001122446,Nephrodium mongolicum,(Franch.) Baker,species,NA,NA,Ann. Bot. (Oxford) 5(3): 317 (1891),synonym,wfo-0001127094,2022-04-16,2025-03-19
 wfo-0001122447,Nephrodium tibeticum,(Franch.) Baker,species,NA,NA,Ann. Bot. (Oxford) 5(3): 318 (1891),synonym,wfo-0001116334,2022-04-16,2025-03-19
 wfo-0001122448,Aspidium thibeticum,Franch.,species,NA,NA,Nouv. Arch. Mus. II(10): 118 (1887),synonym,wfo-0001116334,2022-04-16,2025-03-19
-wfo-0001122449,Lorinseria harlandii,J.Sm.,species,NA,NA,Hist. Fil. 311 (1875),synonym,wfo-0001117200,2022-04-16,2025-03-19
+wfo-0001122449,Lorinseria harlandii,(Hook.) J.Sm.,species,NA,NA,Hist. Fil. 311 (1875),synonym,wfo-0001117200,2022-04-16,2026-12-07
 wfo-0001122450,Chieniopteris harlandii,(Hook.) Ching,species,NA,NA,"Acta Phytotax. Sin. 9(1): 39, t.4 (1964)",synonym,wfo-0001117200,2022-04-16,2025-03-19
 wfo-0001122451,Chieniopteris kempii,(Copel.) Ching,species,NA,NA,Acta Phytotax. Sin. 9(1): 39 (1964),synonym,wfo-0001117207,2022-04-16,2025-03-19
 wfo-0001122452,Davallia membranulosa,Wall.,species,NA,valid,Numer. List [Wallich] n. 255 (1828),synonym,wfo-1000074128,2022-04-16,2025-04-08
@@ -34153,7 +34151,7 @@ wfo-0001122607,Davallia phanerophlebia,Baker,species,NA,NA,J. Bot. 28: 262 (1890
 wfo-0001122608,Pteris dissitifolia,Baker,species,wfo-4000031909,valid,J. Bot. 28: 263 (1890),accepted,NA,2022-04-16,2024-12-16
 wfo-0001122609,Asplenium lepidorachis,Baker,species,NA,NA,J. Bot. 28: 264 (1890),synonym,wfo-0001118139,2022-04-16,2024-12-16
 wfo-0001122610,Asplenium megaphyllum,Baker,species,NA,NA,J. Bot. 28: 264 (1890),synonym,wfo-0001122923,2022-04-16,2024-12-16
-wfo-0001122611,Asplenium platyphyllum,Baker,species,NA,illegitimate,J. Bot. 28: 264 (1890),synonym,wfo-0001254220,2022-04-16,2024-12-16
+wfo-0001122611,Asplenium platyphyllum,Baker,species,NA,valid,J. Bot. 28: 264 (1890),synonym,wfo-0001254220,2022-04-16,2026-12-06
 wfo-0001122612,Nephrodium obovatum,Baker,species,NA,NA,J. Bot. 28: 265 (1890),synonym,wfo-0001117963,2022-04-16,2024-12-16
 wfo-0001122613,Nephrodium setulosum,Baker,species,NA,NA,J. Bot. 28: 265 (1890),synonym,wfo-0001240576,2022-04-16,2024-12-16
 wfo-0001122614,Nephrodium quinquefidum,Baker,species,NA,NA,J. Bot. 28: 265 (1890),synonym,wfo-0001123569,2022-04-16,2024-12-16
@@ -36389,7 +36387,7 @@ wfo-0001124851,Nephrodium obliteratum,R.Br.,species,NA,NA,Prodr. Fl. Nov. Hollan
 wfo-0001124852,Arthropteris obliterata,(R.Br.) J.Sm.,species,NA,NA,Cat. Cult. Ferns 62. 1827,synonym,wfo-0001107754,2022-04-16,2024-06-04
 wfo-0001124853,Aspidium obliteratum,(R.Br.) Spreng.,species,NA,NA,"Syst. Veg., ed. 16 [Sprengel] 4(1): 99 (1827)",synonym,wfo-0001124854,2022-04-16,2025-05-22
 wfo-0001124854,Nephrolepis obliterata,(R.Br.) J.Sm.,species,wfo-4000025936,valid,J. Bot. (Hooker) 4: 197 (1841),accepted,NA,2022-04-16,2025-03-19
-wfo-0001124855,Nephrolepis trichomanoides,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 413 (1841),synonym,wfo-0001107754,2022-04-16,2025-03-19
+wfo-0001124855,Nephrolepis trichomanoides,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 413 (1841),synonym,wfo-0001107754,2022-04-16,2026-12-06
 wfo-0001124856,Lepidoneuron trichomanoides,(J.Sm.) Fée,species,NA,NA,Mém. Foug. 5: 301 1852,synonym,wfo-0001107754,2022-04-16,2024-12-16
 wfo-0001124857,Cyathea pinnata,Roxb.,species,NA,NA,Calcutta J. Nat. Hist. 4: 517 (1844),synonym,wfo-0000140352,2022-04-16,2024-12-16
 wfo-0001124858,Polypodium axillare,Aiton,species,NA,NA,Hort. Kew. [W. Aiton] 3: 466 (1789),synonym,wfo-0001112807,2022-04-16,2025-03-19
@@ -36823,8 +36821,8 @@ wfo-0001125288,Bolbitis sinense,(Baker) K.Iwats.,species,NA,NA,Acta Phytotax. Ge
 wfo-0001125289,Lycopodium henryi,Baker,species,NA,valid,Bull. Misc. Inform. Kew1906: 15 (1906),synonym,wfo-0001125457,2022-04-16,2026-08-05
 wfo-0001125290,Asplenium sanderi,Baker,species,NA,NA,Bull. Misc. Inform. Kew 1906(1): 15 1906,synonym,wfo-0001128670,2022-04-16,2023-11-24
 wfo-0001125291,Polybotrya marginata,Blume,species,NA,superfluous,Enum. Pl. Javae 2: 100 (1828),synonym,wfo-0001114885,2022-04-16,2026-04-11
-wfo-0001125292,Polybotrya serrulata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001257605,2022-04-16,2024-12-16
-wfo-0001125293,Egenolfia serrulata,(J.Sm.) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. : 358 (1852)",unchecked,NA,2022-04-16,2024-06-04
+wfo-0001125292,Polybotrya serrulata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001257605,2022-04-16,2026-12-06
+wfo-0001125293,Egenolfia serrulata,(J.Sm. ex Fée) Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. : 358 (1852)",synonym,wfo-0001257605,2022-04-16,2026-12-06
 wfo-0001125294,Bolbitis serrulata,(J.Sm. ex Fée) K.Iwats.,species,NA,NA,Acta Phytotax. Geobot. 18(2): 49 (1959),synonym,wfo-0001257605,2022-04-16,2025-03-19
 wfo-0001125295,Polybotrya duplicatoserrata,Hayata,species,NA,NA,"Icon. Pl. Formosan. 5: 305, f.123 (1915)",synonym,wfo-0001257605,2022-04-16,2025-03-19
 wfo-0001125296,Lastreopsis recedens,(J.Sm. ex T.Moore) Ching,species,NA,NA,Bull. Fan Mem. Inst. Biol. Bot. 8: 161 (1938),synonym,wfo-0001115281,2022-04-16,2025-03-19
@@ -38681,7 +38679,7 @@ wfo-0001127157,Sphaerostephanos taiwanensis,(C.Chr.) Holttum ex Kuo,species,wfo-
 wfo-0001127158,Lycopodium caudatum,Desv.,species,NA,NA,Encycl. [J. Lamarck & al.] Suppl. 3. [2]: 558 (1814),synonym,wfo-1000064189,2022-04-16,2025-03-19
 wfo-0001127159,Athyrium thysanocarpum,Hayata,species,NA,invalid,Icon. Pl. Formosan. 4: 160 (1914),synonym,wfo-0001117798,2022-04-16,2026-11-22
 wfo-0001127160,Lygodium circinatum,(Burm.f.) Sw.,species,NA,valid,Synopsis Filicum 1867,synonym,wfo-1000064270,2022-04-16,2026-02-25
-wfo-0001127161,Gleichenia excelsa,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 420 (1841),synonym,wfo-0001124225,2022-04-16,2024-12-16
+wfo-0001127161,Gleichenia excelsa,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 420 (1841),synonym,wfo-0001124225,2022-04-16,2026-12-06
 wfo-0001127162,Athyrium micans,Tagawa,species,NA,NA,Acta Phytotax. Geobot. 4(3): 143 (1935),synonym,wfo-0001254032,2022-04-16,2025-03-19
 wfo-0001127163,Athyrium erythropodum,Hayata,species,wfo-4000003575,valid,"Icon. Pl. Formosan. 4: 233, t.163 (1914)",accepted,NA,2022-04-16,2025-12-15
 wfo-0001127164,Acrostichum repandum,Blume,species,NA,NA,Enum. Pl. Javae 2: 104 (1828),synonym,wfo-0000146787,2022-04-16,2024-12-16
@@ -39805,7 +39803,7 @@ wfo-0001128287,Athyrium squamulosum,(Fée) Fée,species,NA,NA,"Mém. Foug., 11. 
 wfo-0001128288,Athyrium tussacii,(Fée) Fée,species,NA,NA,"Mém. Foug., 11. Hist. Foug. Antil. 32 (1866)",synonym,wfo-0001128280,2022-04-16,2025-03-19
 wfo-0001128289,Asplenium conchatum var. squamulosum,Jenman,variety,NA,NA,Bull. Bot. Dept. Jamaica 1: 91 (1894),synonym,wfo-0001128280,2022-04-16,2025-03-19
 wfo-0001128290,Asplenium conchatum var. tussacii,Jenman,variety,NA,NA,Bull. Bot. Dept. Jamaica 1: 91 (1894),synonym,wfo-0001128280,2022-04-16,2025-03-19
-wfo-0001128291,Diplazium brevisorum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 408 (1841),unchecked,NA,2022-04-16,2024-06-04
+wfo-0001128291,Diplazium brevisorum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0000154758,2022-04-16,2026-12-06
 wfo-0001128292,Asplenium costale,Sw.,species,NA,NA,J. Bot. (Schrader) 1800(2): 55 (1801),synonym,wfo-0001126340,2022-04-16,2024-12-16
 wfo-0001128293,Athyrium costale,(Sw.) Milde,species,NA,NA,Bot. Zeitung (Berlin) 28: 353 (1870),synonym,wfo-0001126340,2022-04-16,2024-12-16
 wfo-0001128294,Asplenium hartianum,Jenman,species,NA,NA,J. Bot. 24: 268 (1886),synonym,wfo-0001109578,2022-04-16,2024-12-16
@@ -41812,7 +41810,7 @@ wfo-0001226255,Huperzia carinata,(Desv. ex Poir.) Trevis.,species,NA,valid,Atti 
 wfo-0001226256,Huperzia yunnanensis,(Ching) Holub,species,NA,valid,Folia Geobot. Phytotax. 20(1): 78 (1985),synonym,wfo-0001125441,2022-04-16,2024-12-16
 wfo-0001226257,Huperzia fargesii,(Herter) Holub,species,NA,valid,Folia Geobot. Phytotax. 20(1): 72 (1985),synonym,wfo-0001125437,2022-04-16,2024-12-16
 wfo-0001226259,Huperzia sieboldii,(Miq.) Holub,species,NA,valid,Folia Geobot. Phytotax. 20(1): 76 (1985),synonym,wfo-0001125440,2022-04-16,2025-12-15
-wfo-0001226260,Trichomanes boryanum,Kunze,species,NA,valid,"Farnkräuter 1: 237, t.97 (1847)",synonym,wfo-0001359211,2022-04-16,2025-03-19
+wfo-0001226260,Trichomanes boryanum,Kunze,species,NA,valid,"Farnkräuter 1: 237, t.97 (1847)",synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0001226261,Huperzia cancellata,(Spring) Trevis.,species,NA,valid,Atti Soc. Ital. Sci. Nat. 17: 247 (1875),synonym,wfo-0001125444,2022-04-16,2025-03-19
 wfo-0001226263,Huperzia salvinioides,(Herter) Holub,species,NA,valid,Folia Geobot. Phytotax. 20(1): 76 (1985),synonym,wfo-0001125450,2022-04-16,2024-12-16
 wfo-0001226269,Lepidotis phlegmaria,(L.) P.Beauv.,species,NA,NA,Prodr. Aethéogam. 109 (1805),synonym,wfo-0001125446,2022-04-16,2025-03-19
@@ -44083,10 +44081,10 @@ wfo-0001231962,Blechnum germanii,Christ,species,NA,NA,"Bull. Herb. Boissier, ser
 wfo-0001231963,Blechnum gilliesii,(Hook. & Grev.) Mett.,species,NA,NA,Fil. Hort. Bot. Lips. 64 (1856),synonym,wfo-0001346882,2022-04-16,2025-03-19
 wfo-0001231964,Blechnum glandulosum var. meridionale,(C.Presl) Sehnem,variety,NA,NA,Fl. Ilustr. Catarin. 1(fasc. Blec): 19 (1968),synonym,wfo-0001228584,2022-04-16,2025-03-19
 wfo-0001231965,Blechnum imperiale,(Fée & Glaz.) Christ,species,NA,NA,Pl. Nov. Mineir. 2: 27 (1900),synonym,wfo-0001346813,2022-04-16,2024-12-16
-wfo-0001231966,Cephalomanes australicum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(2): 139 (1861),synonym,wfo-0001359211,2022-04-16,2025-03-19
+wfo-0001231966,Cephalomanes australicum,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(2): 139 (1861),synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0001231967,Blechnum lanceolatum var. squamipes,Hieron.,variety,NA,NA,Bot. Jahrb. Syst. 22(3): 381 (1896),synonym,wfo-0001346697,2022-04-16,2024-12-16
 wfo-0001231968,Blechnum mochaenum var. squamipes,(Hieron.) de la Sota,variety,NA,NA,Bol. Soc. Argent. Bot. 14: 196 (1972),synonym,wfo-0001346697,2022-04-16,2024-12-16
-wfo-0001231969,Cephalomanes wilkesii,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(2): 140 (1861),synonym,wfo-0001359211,2022-04-16,2025-03-19
+wfo-0001231969,Cephalomanes wilkesii,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(2): 140 (1861),synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0001231970,Blechnum magellanicum f. kochii,Kunkel,form,NA,NA,NA,synonym,wfo-0001346804,2022-04-16,2024-12-16
 wfo-0001231971,Blechnum magellanicum var. setigerum,(Gaudich.) C.Chr.,variety,NA,NA,Ark. Bot. 10(2): 9 (1910),synonym,wfo-0001346804,2022-04-16,2025-03-19
 wfo-0001231972,Trichomanes schomburgkii,Bosch,species,NA,NA,Ned. Kruidk. Arch. 5(2): 148 (1861),synonym,wfo-0001111932,2022-04-16,2025-03-19
@@ -45093,7 +45091,7 @@ wfo-0001235509,Aspidium invisum,Sw.,species,NA,NA,J. Bot. (Schrader) 1800(2): 34
 wfo-0001235510,Acrophorus paleolatus,Pic.Serm.,species,NA,NA,Webbia 31(1): 252 (1977),synonym,wfo-0001334589,2022-04-16,2024-12-16
 wfo-0001235511,Acropelta carvifolia,(Diels) Pic.Serm.,species,NA,NA,Webbia 31(1): 254 (1977),synonym,wfo-0001235512,2022-04-16,2024-06-04
 wfo-0001235512,Polystichum caruifolium,Diels,species,wfo-4000030832,valid,Bot. Jahrb. Syst. 29(2): 194 (1900),accepted,NA,2022-04-16,2025-01-09
-wfo-0001235513,Chieniopteris martinezii,(Weath.) Pic.Serm.,species,NA,NA,Webbia 31: 254 (1977),synonym,wfo-0001121804,2022-04-16,2024-12-16
+wfo-0001235513,Chieniopteris martinezii,(Maxon ex Weath.) Pic.Serm.,species,NA,NA,Webbia 31: 254 (1977),synonym,wfo-0001121804,2022-04-16,2026-12-07
 wfo-0001235514,Myrmecopteris sinuosa,(Wall. ex Hook.) Pic.Serm.,species,NA,NA,Webbia 31(1): 240 (1977),synonym,wfo-0001115932,2022-04-16,2024-12-16
 wfo-0001235515,Polypodium sinuatum,C.Presl,species,NA,NA,Reliq. Haenk. 1: 21 (1825),synonym,wfo-0000146794,2022-04-16,2024-12-16
 wfo-0001235516,Myrmecopteris lomarioides,(Kunze ex Mett.) Pic.Serm.,species,NA,NA,Webbia 31(1): 240 (1977),synonym,wfo-0001271689,2022-04-16,2024-12-16
@@ -45257,7 +45255,7 @@ wfo-0001236483,Ctenitis guidianensis,H.G.Zhou & W.M.Chu,species,wfo-4000009957,v
 wfo-0001236484,Rumohra tonkinensis,Ching,species,NA,NA,Sinensia 5: 52 (1934),synonym,wfo-0001236490,2022-04-16,2024-12-16
 wfo-0001236490,Arachniodes tonkinensis,(Ching) Ching,species,wfo-4000002821,valid,Acta Bot. Sin. 10: 260 (1962),accepted,NA,2022-04-16,2025-03-19
 wfo-0001236529,Pteris luderwaldtii,Rosenst.,species,NA,NA,Hedwigia 56: 361 (1915),synonym,wfo-0001112639,2022-04-16,2024-06-04
-wfo-0001236530,Pteris luschnathiana,(Kl.) Baker,species,NA,NA,Syn. Fil. (Hooker & Baker) 172 (1867),synonym,wfo-0001112638,2022-04-16,2025-03-19
+wfo-0001236530,Pteris luschnathiana,(Klotzsch) Baker,species,NA,NA,Syn. Fil. (Hooker & Baker) 172 (1867),synonym,wfo-0001112638,2022-04-16,2026-12-06
 wfo-0001236531,Pteris marattiaefolia,Hook.,species,NA,NA,NA,synonym,wfo-0001111405,2022-04-16,2022-04-20
 wfo-0001236539,Pteris melanocaulon,Fée,species,wfo-4000031909,valid,"Mém. Foug., 5. Gen. Filic. 127 (1852)",accepted,NA,2022-04-16,2025-03-19
 wfo-0001236540,Pteris mysorensis,Fée,species,NA,NA,1865,synonym,wfo-0001361613,2022-04-16,2024-12-16
@@ -46838,7 +46836,7 @@ wfo-0001255326,Cyathea semiamplectens,Holttum,species,NA,NA,Kew Bull. 16(1): 62 
 wfo-0001255327,Cyathea alleniae,Holttum,species,NA,NA,Kew Bull. 16(1): 52 (1962),synonym,wfo-0000139509,2022-04-16,2024-12-16
 wfo-0001255328,Hemitelia montana,Alderw.,species,NA,NA,"Bull. Jard. Bot. Buitenzorg sér. 3, 2: 153 (1920)",synonym,wfo-0000139675,2022-04-16,2025-03-19
 wfo-0001255329,Cyathea costulisora,Domin,species,NA,valid,Acta Bot. Bohem. 9: 108 (1930),synonym,wfo-0000139675,2022-04-16,2026-10-24
-wfo-0001255330,Alsophila caudata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0000139749,2022-04-16,2025-03-19
+wfo-0001255330,Alsophila caudata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0000139749,2022-04-16,2026-12-06
 wfo-0001255331,Cyathea caudata,(J.Sm.) Copel.,species,NA,NA,Philipp. J. Sci. 1(Suppl. 2): 144 (1906),synonym,wfo-0000139749,2022-04-16,2024-12-16
 wfo-0001255332,Hemitelia manilensis,C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 351 (1848),synonym,wfo-0000139749,2022-04-16,2025-03-19
 wfo-0001255333,Amphicosmia manilensis,(C.Presl) T.Moore,species,NA,NA,Index Fil. (T.Moore) 61 (1857),synonym,wfo-0000139749,2022-04-16,2026-10-23
@@ -47426,7 +47424,7 @@ wfo-0001256992,Lindsaea microstegia,Copel.,species,wfo-4000021858,valid,"Philipp
 wfo-0001256993,Lindsaea rosenstockii,Brause,species,wfo-4000021858,valid,Bot. Jahrb. Syst. 56(1): 128 (1920),accepted,NA,2022-04-16,2024-12-16
 wfo-0001256994,Odontosoria versteegii,Christ,species,NA,NA,Nova Guinea 8: 157 (1909),synonym,wfo-0001256995,2022-04-16,2024-12-16
 wfo-0001256995,Lindsaea versteegii,(Christ) Alderw.,species,wfo-4000021858,valid,Malayan Ferns Fern Allies 206 (1917),accepted,NA,2022-04-16,2025-03-19
-wfo-0001256996,Odontoloma pulchellum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 415 (1841),synonym,wfo-0001256997,2022-04-16,2024-12-16
+wfo-0001256996,Odontoloma pulchellum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 415 (1841),synonym,wfo-0001256997,2022-04-16,2026-12-06
 wfo-0001256997,Lindsaea pulchella,Mett.,species,wfo-4000021858,valid,Linnaea 36(1): 81 (1869),accepted,NA,2022-04-16,2025-03-19
 wfo-0001256998,Davallia pulchella,Hook.,species,NA,NA,"Sp. Fil. [W. J. Hooker] 1: 175, t.53B (1846)",synonym,wfo-0001256997,2022-04-16,2025-03-19
 wfo-0001256999,Lindsaea cyathicola,Copel.,species,NA,NA,"Philipp. J. Sci. 1(Suppl. 2): 149, t.5 (1906)",synonym,wfo-0001257008,2022-04-16,2025-03-19
@@ -47817,8 +47815,8 @@ wfo-0001260609,Colysis poilanei,C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Par
 wfo-0001260610,Colysis evrardii,Tardieu,species,NA,NA,"Bull. Soc. Bot. France 87: 372, t.2(3-4) (1941)",synonym,wfo-0001423747,2022-04-16,2025-03-19
 wfo-0001260612,Dendroglossa cantoniensis,(Baker) Copel.,species,NA,NA,Gen. Fil. [Copeland] 199 (1947),synonym,wfo-0001231008,2022-04-16,2025-03-19
 wfo-0001260641,Photinopteris acuminata,(Willd.) C.V.Morton,species,NA,NA,Contr. U.S. Natl. Herb. 38: 31 (1967),synonym,wfo-0001422027,2022-04-16,2025-03-19
-wfo-0001260644,Photinopteris simplex,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001422027,2022-04-16,2024-12-16
-wfo-0001260646,Photinopteris horsfieldii,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403. 1841,synonym,wfo-0001422027,2022-04-16,2024-12-16
+wfo-0001260644,Photinopteris simplex,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001422027,2022-04-16,2026-12-06
+wfo-0001260646,Photinopteris horsfieldii,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403. 1841,synonym,wfo-0001422027,2022-04-16,2026-12-06
 wfo-0001260648,Lomariopsis horsfieldii,(J.Sm. ex Hook.) Mett.,species,NA,NA,Fil. Hort. Bot. Lips. 22 (1856),synonym,wfo-0001422027,2022-04-16,2025-05-22
 wfo-0001260650,Photinopteris cumingii,C.Presl,species,NA,NA,Epimel. Bot. 192 (1851),synonym,wfo-0001422027,2022-04-16,2025-03-19
 wfo-0001260651,Photinopteris humboldtii,C.Presl,species,NA,NA,Epimel. Bot. 192 (1851),synonym,wfo-0001422027,2022-04-16,2025-03-19
@@ -48280,7 +48278,7 @@ wfo-0001265519,Tarachia dimidiata,C.Presl,species,NA,NA,Epimel. Bot. 76 (1851),s
 wfo-0001265520,Tarachia zamiifolia,C.Presl,species,NA,NA,Epimel. Bot. 76 (1851),synonym,wfo-0001118699,2022-04-16,2025-03-19
 wfo-0001265522,Tarachia fragrans,C.Presl,species,NA,NA,Epimel. Bot. 80 (1851),synonym,wfo-0001113344,2022-04-16,2025-03-19
 wfo-0001265523,Tarachia lacera,C.Presl,species,NA,NA,Epimel. Bot. 81 (1851),synonym,wfo-0001112777,2022-04-16,2025-03-19
-wfo-0001265524,Leucostegia hirsuta,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-1000074485,2022-04-16,2025-04-08
+wfo-0001265524,Leucostegia hirsuta,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 416 (1841),synonym,wfo-1000074485,2022-04-16,2026-12-06
 wfo-0001265525,Microlepia brasiliensis,C.Presl,species,NA,NA,Tent. Pterid. 125 (1836),synonym,wfo-1000070081,2022-04-16,2025-03-19
 wfo-0001265526,Microlepia nigricans,C.Presl,species,NA,NA,Epimel. Bot. 95 (1851),synonym,wfo-0001039064,2022-04-16,2025-03-19
 wfo-0001265527,Microlepia aspidioides,C.Presl,species,NA,NA,Epimel. Bot. 96 (1851),synonym,wfo-0001107361,2022-04-16,2025-03-19
@@ -48301,7 +48299,7 @@ wfo-0001265546,Mesothema appendiculatum,(Willd.) C.Presl,species,NA,NA,"Epimel. 
 wfo-0001265547,Blechnopsis brasiliensis,C.Presl,species,NA,NA,Epimel. Bot. 115 (1851),synonym,wfo-0001346821,2022-04-16,2025-03-19
 wfo-0001265548,Orthogramma gilliesii,C.Presl,species,NA,NA,Epimel. Bot. 121 (1851),synonym,wfo-0001346882,2022-04-16,2025-03-19
 wfo-0001265549,Lomaridium plumieri,(Desv.) C.Presl,species,wfo-4000022115,valid,"Abh. Königl. Böhm. Ges. Wiss., ser. 5, 6: 515 (1851)",accepted,NA,2022-04-16,2026-02-09
-wfo-0001265550,Polybotrya apiifolia,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001336957,2022-04-16,2025-03-19
+wfo-0001265550,Polybotrya apiifolia,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0001336957,2022-04-16,2026-12-06
 wfo-0001265551,Psomiocarpa incisa,C.Presl,species,NA,NA,Epimel. Bot. 162 (1851),synonym,wfo-0001113748,2022-04-16,2025-03-19
 wfo-0001265557,Poecilopteris crenata,C.Presl,species,NA,NA,Epimel. Bot. 174 (1851),synonym,wfo-0001112828,2022-04-16,2025-03-19
 wfo-0001265564,Poecilopteris scandens,(Raddi) C.Presl,species,NA,NA,Epimel. Bot. 175 (1851),synonym,wfo-0000157907,2022-04-16,2025-03-19
@@ -48585,7 +48583,7 @@ wfo-0001266990,Leptochilus latifolius,(Meyen) C.Chr.,species,NA,NA,Index Filic. 
 wfo-0001266991,Hemigramma latifolia,(Meyen) Copel.,species,NA,NA,"Philipp. J. Sci., C 2: 406 (1907)",synonym,wfo-0001266988,2022-04-16,2024-12-16
 wfo-0001266992,Leptochilus subquinquefidus,Fée,species,NA,NA,"Mém. Foug., 2. Hist. Acrostich. 88, t.49 (1845)",synonym,wfo-0001266988,2022-04-16,2025-03-19
 wfo-0001266993,Dendroglossa subquinquefida,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 80, t.7B, f.1 (1852)",synonym,wfo-0001266988,2022-04-16,2025-03-19
-wfo-0001266994,Gymnopteris trilobata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001266988,2022-04-16,2025-03-19
+wfo-0001266994,Gymnopteris trilobata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 403 (1841),synonym,wfo-0001266988,2022-04-16,2026-12-06
 wfo-0001266995,Hemionitis gymnopteroidea,Copel.,species,NA,NA,Fragm. Fl. Philipp. 183 (1905),synonym,wfo-0001266988,2022-04-16,2025-03-19
 wfo-0001266996,Luerssenia kehdingiana,(Luerss.) Kuhn,species,NA,NA,Bot. Centralbl. 3(11): 77 (1882),synonym,wfo-0001266997,2022-04-16,2024-12-16
 wfo-0001266997,Tectaria kehdingiana,(Kuhn ex Luerssen) M.G.Price,species,wfo-4000037670,valid,Brit. Fern Gaz. 10: 262 (1972),accepted,NA,2022-04-16,2025-03-19
@@ -53902,7 +53900,7 @@ wfo-0001350125,Elaphoglossum gillianum,(Baker) Diels,species,NA,NA,NA,unchecked,
 wfo-0001350157,Alsophila armata,Mart.,species,NA,valid,Icon. Pl. Crypt. 72. 1834,synonym,wfo-0001112504,2022-04-16,2026-10-19
 wfo-0001350173,Urostachys jenmannii,(Underw. & F.E.Lloyd) Nessel,species,NA,NA,NA,synonym,wfo-0001381176,2022-04-16,2026-10-19
 wfo-0001350219,Lycopodium plumosum,C.Presl,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
-wfo-0001350262,Struthiopteris pennsylvanica,Willd.,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
+wfo-0001350262,Struthiopteris pennsylvanica,Willd.,species,NA,NA,NA,synonym,wfo-0001128840,2022-04-16,2026-12-07
 wfo-0001350269,Cyathea microphylla,(Klotzsch) Domin,species,wfo-4000010177,valid,NA,accepted,NA,2022-04-16,2024-12-16
 wfo-0001350288,Cyathea dicromatolepis,(Fée) Domin,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 wfo-0001350299,Goniophlebium pectinatum,T.Moore,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
@@ -54087,7 +54085,7 @@ wfo-0001359207,Cheilanthes pteridioides subsp. guanchica,"(Bolle) O.Bolòs, Vigo
 wfo-0001359208,Dryopteris carthusiana subsp. dilatata,"(Hoffm.) O.Bolòs, Vigo, Masalles & Ninot",subspecies,NA,NA,Fl. Man. Països Catalans 1213. 1990,synonym,wfo-0001108304,2022-04-16,2026-11-16
 wfo-0001359209,Dryopteris carthusiana subsp. assimilis,"(Walker) O.Bolòs, Vigo, Masalles & Ninot",subspecies,NA,NA,Fl. Man. Països Catalans 1213 (1990),synonym,wfo-0001107301,2022-04-16,2025-03-19
 wfo-0001359210,Triplophyllum fraternum subsp. biokoense,(Pic.Serm.) Pic.Serm.,subspecies,wfo-0001233748,valid,Webbia 45(1): 135 (1991): (1991),accepted,NA,2022-04-16,2024-12-16
-wfo-0001359211,Cephalomanes atrovirens subsp. boryanum,(Kunze) K.Iwats.,subspecies,wfo-0001035049,valid,J. Jap. Bot. 66(3): 142 (1991),accepted,NA,2022-04-16,2024-12-16
+wfo-0001359211,Cephalomanes atrovirens subsp. boryanum,(Kunze) K.Iwats.,subspecies,NA,valid,J. Jap. Bot. 66(3): 142 (1991),synonym,wfo-0001118541,2022-04-16,2026-12-06
 wfo-0001359212,Pleurosorus rutifolius subsp. subglandulosus,(Hook. & Grev.) Pic.Serm.,subspecies,NA,NA,Acta Bot. Malac. 16(1) 268 (1991),synonym,wfo-0000154957,2022-04-16,2025-03-19
 wfo-0001359213,Dryopteris blanfordii subsp. gongboensis,(Ching) Fraser-Jenk.,subspecies,NA,NA,Pakistan Syst. 5(1-2): 86. 1991,synonym,wfo-0001117943,2022-04-16,2024-12-16
 wfo-0001359214,Hypodematium crenatum subsp. loyalii,Fraser-Jenk. & Khullar,subspecies,NA,valid,Bot. Helv. 102(2): 146 (1992),synonym,wfo-1200103410,2022-04-16,2025-03-19
@@ -54593,7 +54591,7 @@ wfo-0001371554,Hymenophyllum canaliculatum var. productum,(C.Presl) C.Chr.,varie
 wfo-0001371555,Hemianemia anthriscifolia var. rotundata,(Lindm.) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 161 (1947)",synonym,wfo-0001372689,2022-04-16,2026-10-31
 wfo-0001371556,Hemianemia anthriscifolia var. simplicior,(Christ) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 161 (1947)",synonym,wfo-0001280779,2022-04-16,2026-10-31
 wfo-0001371557,Hemianemia buniifolia var. tenuifolia,(C.Presl) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 158 (1947)",synonym,wfo-0001119219,2022-04-16,2026-10-31
-wfo-0001371558,Hemianemia tomentosa var. oblonga,(Sturm) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot., sér. 2, 21: 161 (1947)",synonym,wfo-0001111957,2022-04-16,2026-10-31
+wfo-0001371558,Hemianemia tomentosa var. oblonga,(J.W.Sturm) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot., sér. 2, 21: 161 (1947)",synonym,wfo-0001111957,2022-04-16,2026-12-07
 wfo-0001371559,Hemianemia tomentosa var. subsimplex,(Christ) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 161 (1947)",synonym,wfo-0001107204,2022-04-16,2025-03-19
 wfo-0001371560,Hemianemia trichorhiza var. paraguariensis,(Hassl.) C.F.Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 157 (1947)",synonym,wfo-0001372693,2022-04-16,2025-03-19
 wfo-0001371561,Hemionitis reticulata var. brasiliensis,Raddi,variety,NA,NA,Pl. Bras. Nov. Gen. 1: 8 (1825),synonym,wfo-0001112668,2022-04-16,2025-03-19
@@ -55013,10 +55011,10 @@ wfo-0001373519,Lygodium cubense var. stenophyllum,Christ,variety,NA,NA,Bot. Jahr
 wfo-0001373520,Lygodium polymorphum var. hirsutum,(Willd.) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 305 (1931),synonym,wfo-0001111971,2022-04-16,2024-12-16
 wfo-0001373521,Lygodium polymorphum var. palmatilobum,Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 305 (1931),synonym,wfo-0001111971,2022-04-16,2024-12-16
 wfo-0001373522,Lygodium venustum var. granatense,Christ,variety,NA,NA,Bot. Jahrb. Syst. 24(1): 145 (1897),synonym,wfo-0001111971,2022-04-16,2024-12-16
-wfo-0001373523,Lygodium volubile var. acuminatum,(Sturm) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 306 (1931),synonym,wfo-0001111972,2022-04-16,2025-05-22
+wfo-0001373523,Lygodium volubile var. acuminatum,(J.W.Sturm) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 306 (1931),synonym,wfo-0001111972,2022-04-16,2026-12-07
 wfo-0001373524,Lygodium volubile var. hirtum,(Kaulf.) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 306 (1931),synonym,wfo-0001111972,2022-04-16,2025-05-22
 wfo-0001373525,Lygodium volubile var. intermedium,(Mett.) Kuhn,variety,NA,NA,Bot. Jahrb. Syst. 24(1): 145 (1897),synonym,wfo-0001111972,2022-04-16,2025-05-22
-wfo-0001373526,Lygodium volubile var. lucens,Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 306 (1931),synonym,wfo-0001111972,2022-04-16,2024-12-16
+wfo-0001373526,Lygodium volubile var. lucens,(Kaulf.) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 306 (1931),synonym,wfo-0001111972,2022-04-16,2026-12-07
 wfo-0001373529,Asplenium praemorsum var. furcatum,(Thunb.) T.B.Moore,variety,NA,NA,Index Filicum 7 (1859),synonym,wfo-0001425745,2022-04-16,2025-03-19
 wfo-0001373533,Asplenium resectum var. amoenum,(Mett.) F.M.Bailey,variety,NA,NA,Bot. Bull. Dept. Agric. Queensland (1913),synonym,wfo-1000027424,2022-04-16,2025-03-19
 wfo-0001373534,Asplenium resectum var. australiense,F.M.Bailey,variety,NA,NA,Proc. Roy. Soc. Queensland (1885),synonym,wfo-0001239910,2022-04-16,2025-03-19
@@ -55285,7 +55283,7 @@ wfo-0001375053,Blechnum attenuatum var. oceanicum,Rosenst.,variety,NA,NA,Repert.
 wfo-0001375054,Cheilanthes farinosa var. flaccida,Bedd.,variety,NA,NA,Handb. Ferns Brit. India 93 (1883),synonym,wfo-0001125264,2022-04-16,2025-03-19
 wfo-0001375056,Dryoathyrium coreanum var. kiyozumianum,Sa.Kurata,variety,NA,NA,J. Jap. Bot. 27: 194 (1952),synonym,wfo-0000154343,2022-04-16,2025-03-19
 wfo-0001375057,Gymnogramma pinnata var. brachysora,Baker,variety,NA,NA,J. Bot. 17: 299 (1879),synonym,wfo-1200104867,2022-04-16,2025-03-19
-wfo-0001375058,Onoclea sensibilis var. genuina,Wherry,variety,NA,NA,Amer. Fern J. 27: 58. 1937,synonym,wfo-0001109206,2022-04-16,2024-06-04
+wfo-0001375058,Onoclea sensibilis var. genuina,Wherry,variety,NA,invalid,Amer. Fern J. 27: 58. 1937,synonym,wfo-0001426046,2022-04-16,2026-12-07
 wfo-0001375059,Onoclea struthiopteris var. pensylvanica,(Willd.) B.Boivin,variety,NA,NA,Bull. Soc. Bot. France 108: 413 (1961),synonym,wfo-0001128840,2022-04-16,2026-02-05
 wfo-0001375060,Lastrea walkerae var. bipinnata,Bedd.,variety,NA,NA,Handb. Ferns Brit. India 234 (1883),synonym,wfo-0000144529,2022-04-16,2025-03-19
 wfo-0001375061,Lastrea walkerae var. macrocarpa,Bedd.,variety,NA,NA,Handb. Ferns Brit. India 233 (1883),synonym,wfo-0000144529,2022-04-16,2025-03-19
@@ -56560,7 +56558,7 @@ wfo-0001380301,Cheilanthes mucronata var. wrightiana,(Hook.) T.Moore,variety,NA,
 wfo-0001380302,Cheilanthes peninsularis var. insularis,Weath.,variety,NA,NA,Amer. Fern J. 21: 25 (1931),synonym,wfo-0001362760,2022-04-16,2025-03-19
 wfo-0001380303,Cheilanthes ternifolia var. lanuginosa,(Fée) T.Moore,variety,NA,NA,Index Fil. (T.Moore) 11: 255 (1861),synonym,wfo-0001114306,2022-04-16,2025-03-19
 wfo-0001380304,Cheilanthes viscosa var. minor,Hook.,variety,NA,NA,Sp. Fil. [W. J. Hooker] 2: 105 (1852),synonym,wfo-0001335517,2022-04-16,2025-03-19
-wfo-0001380311,Dryopteris parasiticum var. decurtata,(Bailey) Domin,variety,NA,NA,Biblioth. Bot. 85: 50 1913,unchecked,NA,2022-04-16,2024-08-02
+wfo-0001380311,Dryopteris parasitica var. decurtata,(F.M.Bailey) Domin,variety,NA,NA,Biblioth. Bot. 85: 50 1913,synonym,wfo-0001107250,2022-04-16,2026-12-07
 wfo-0001380313,Dryopteris parasiticum var. didymosora,(C.S.P.Parish ex Bedd.) Domin,variety,NA,NA,Biblioth. Bot. 85: 50 1913,synonym,wfo-0000151532,2022-04-16,2026-12-02
 wfo-0001380320,Dryopteris poecilophlebia var. grandidentata,Bonap.,variety,NA,NA,Notes Pteridol. 4: 92 (1917),synonym,wfo-0001343290,2022-04-16,2025-03-19
 wfo-0001380326,Dryopteris pteroides var. terminans,(Bailey) Bonap.,variety,NA,NA,Notes Pteridol. 10: 255 (1920),synonym,wfo-0001041817,2022-04-16,2025-03-19
@@ -57372,7 +57370,7 @@ wfo-0001390743,Lycopodium clavatum var. fastigiatum,(R.Br.) Benth.,variety,NA,NA
 wfo-0001390757,Alsophila gardneri var. nigrescens,T.Moore,variety,NA,NA,Index Fil. (T.Moore) 50 (1857),synonym,wfo-0001124921,2022-04-16,2025-03-19
 wfo-0001390781,Hymenophyllum dichotomum var. krauseanum,(Phil.) C.Chr.,variety,NA,NA,NA,synonym,wfo-0001111473,2022-04-16,2024-12-16
 wfo-0001390896,Allantodia virescens var. okinawaensis,(Tagawa) W.M.Chu ex P.S.Wang & X.Y.Wang,variety,NA,NA,Pterid. Fl. Guizhou 80 (-81) (2001),synonym,wfo-0001116785,2022-04-16,2026-06-09
-wfo-0001390907,Dryopteris parasitica var. glabrindusiatum,(Hieron.) Hicken,variety,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
+wfo-0001390907,Dryopteris parasitica var. glabrindusiatum,(Hieron.) Hicken,variety,NA,NA,NA,synonym,wfo-0001107250,2022-04-16,2026-12-07
 wfo-0001390969,Pecluma ptilotos var. robustum,(Fée) Lellinger,variety,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 wfo-0001390973,Nephrodium rigidium var. americanum,Hook.,variety,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 wfo-0001390987,Hymenophyllum tortuosum var. beckeri,(E.H.L.Krause) E.H.L.Krause,variety,NA,NA,NA,synonym,wfo-0001111487,2022-04-16,2024-12-16
@@ -57429,7 +57427,7 @@ wfo-0001391765,Asplenium escragnollei var. haplophyllum,Domin,variety,NA,NA,NA,u
 wfo-0001391775,Asplenium obliquum var. sphenoides,(Kunze) Espinosa,variety,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 wfo-0001391798,Pessopteris crassifolia var. angustum,Farw.,variety,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 wfo-0001391821,Dryopteris acrostichoides var. incisa,(A.Gray) Underw.,variety,NA,NA,NA,synonym,wfo-0001109261,2022-04-16,2026-11-02
-wfo-0001391901,Dryopteris parasitica var. violascens,(Link) C.Chr.,variety,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
+wfo-0001391901,Dryopteris parasitica var. violascens,(Link) C.Chr.,variety,NA,NA,NA,synonym,wfo-0001107250,2022-04-16,2026-12-07
 wfo-0001391939,Asplenium obliquum var. chondrophyllum,(Bertero ex Colla) C.Chr. & Skottsb.,variety,NA,NA,NA,synonym,wfo-0000159505,2022-04-16,2024-12-16
 wfo-0001391941,Polystichum aculeatum var. pycnolepis,Suess.,variety,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 wfo-0001391944,Equisetum limosum f. brachycladon,Döll,form,NA,NA,Rhein. Fl. 30 (1843).,synonym,wfo-0001108916,2022-04-16,2024-12-16
@@ -57923,7 +57921,7 @@ wfo-0001409704,Alsophila rebeccae var. commutata,F.M.Bailey,variety,NA,NA,Syn. Q
 wfo-0001409730,Anemia coriacea var. immeensis,Duek,variety,NA,valid,"Feddes Repert. 86: 523, f.2 (1975)",synonym,wfo-0001121666,2022-04-16,2025-03-19
 wfo-0001409731,Anemia hirsuta var. humboldtiana,Hieron.,variety,NA,valid,Bot. Jahrb. Syst. 34(5): 566 (1905),synonym,wfo-0001107195,2022-04-16,2025-03-19
 wfo-0001409732,Anemia phyllitidis var. longifolia,Hassl.,variety,NA,NA,Trab. Inst. Bot. Farmacol. 45: 85 (1928),synonym,wfo-0001107202,2022-04-16,2025-12-18
-wfo-0001409733,Anemia tomentosa var. oblonga,(Sturm) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 307 (1931),synonym,wfo-0001111957,2022-04-16,2025-05-22
+wfo-0001409733,Anemia tomentosa var. oblonga,(J.W.Sturm) Farw.,variety,NA,NA,Amer. Midl. Naturalist 12: 307 (1931),synonym,wfo-0001111957,2022-04-16,2026-12-07
 wfo-0001409750,Antrophyum lanceolatum var. feei,(W.Schaffn. ex Fée) Krug,variety,NA,NA,Bot. Jahrb. Syst. 24(1): 135 (1897),synonym,wfo-0001109279,2022-04-16,2025-03-19
 wfo-0001409751,Antrophyum subsessile var. elongatum,(Kunze) Mett.,variety,NA,NA,"Ann. Sci. Nat., Bot. sér. 5, 2: 208 (1864)",synonym,wfo-0001112668,2022-04-16,2025-03-19
 wfo-0001409779,Aspidium aculeatum var. alfaroi,Christ,variety,NA,NA,"Bull. Herb. Boissier ser. 2, 4: 963 (1904)",synonym,wfo-0001121780,2022-04-16,2025-03-19
@@ -64139,7 +64137,7 @@ wfo-1000035398,Hymenophyllum multicristatum,A.Rojas,species,wfo-4000018687,valid
 wfo-1000035399,Jamesonia retrofracta,(Grev. & Hook.) A.Rojas,species,wfo-4000019485,valid,Acta Bot. Malac. 42(1): 37 (2017),accepted,NA,2022-08-11,2025-03-19
 wfo-1200009637,Coniogramme fraxinea var. denticulatoserrata,Hieron.,variety,NA,NA,Hedwigia 57: 290. 1916,synonym,wfo-0000143668,2022-08-11,2024-12-16
 wfo-1200009668,Lepisorus clathratus var. namegatae,Sa.Kurata,variety,NA,NA,Hokuriko J. Bot. 5: 17 (1956),synonym,wfo-0001117254,2022-08-11,2025-03-19
-wfo-1200009677,Trichomanes javanicum var. boryanum,(Kunze) Fosberg,variety,NA,NA,Amer. Fern J. 40(1): 136 (1950),synonym,wfo-0001359211,2022-08-11,2025-03-19
+wfo-1200009677,Trichomanes javanicum var. boryanum,(Kunze) Fosberg,variety,NA,NA,Amer. Fern J. 40(1): 136 (1950),synonym,wfo-0001118541,2022-08-11,2026-12-06
 wfo-1200009678,Lygodium circinnatum var. semihastatum,(Cav.) Fosberg,variety,NA,NA,Amer. Fern J. 40(1): 142 (1950),synonym,wfo-0001120002,2022-08-11,2025-03-19
 wfo-1200009679,Schizaea dichotoma var. sellingii,Fosberg,variety,wfo-0001107476,valid,Amer. Fern J. 40(1): 144 (1950),accepted,NA,2022-08-11,2025-03-19
 wfo-4100001100,Gymnogynum,P.Beauv.,genus,NA,valid,Mag. Encycl. 9(5): 480 (1804),synonym,wfo-4000034966,2022-08-11,2025-03-19
@@ -64400,7 +64398,7 @@ wfo-1000040972,Abrodictyum inexpectatum,Dubuisson & Rouhan,species,wfo-350000169
 wfo-1000040987,Lycopodium brevibracteatum,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg ser. 2, 24: 5 (1917)",synonym,wfo-0001328452,2022-11-03,2026-07-06
 wfo-1000041040,Lycopodium pritzelii,Herter ex Nessel,species,NA,invalid,"Bärlappgewächse 311, Abb. 71. 1939",unchecked,NA,2022-11-03,2022-11-20
 wfo-1200024423,Lycopodium pritzelii,Herter,species,NA,invalid,"Bot. Jahrb. Syst. 43(Heft 1-2, Beibl. 98): 29. 1909",unchecked,NA,2022-11-03,2024-06-04
-wfo-1200024425,Asplenium oxyphyllum,J.Sm. ex Kunze,species,NA,valid,Bot. Zeitung (Berlin) 4: 441. 1846,unchecked,NA,2022-11-03,2024-06-04
+wfo-1200024425,Asplenium oxyphyllum,J.Sm. ex Kunze,species,NA,valid,Bot. Zeitung (Berlin) 4: 441. 1846,synonym,wfo-0001118523,2022-11-03,2026-12-06
 wfo-1000041048,Hymenasplenium obtusidentatum,Y.Fen Chang & G.Cheng Zhang,species,wfo-4000018635,valid,"PhytoKeys 211: 101, figs. 1-3 (2022)",accepted,NA,2022-11-03,2025-03-19
 wfo-1200024438,Selaginella caulescens var. subintegerrima,Spring,variety,NA,valid,Mém. Acad. Roy. Sci. Belgique 24: 159 (1849),synonym,wfo-0000748166,2022-11-03,2025-03-19
 wfo-1200024439,Hymenophyllum neesii var. aculeatum,Ces.,variety,NA,valid,Felci 8. 1876,unchecked,NA,2022-11-03,2024-06-04
@@ -64694,7 +64692,7 @@ wfo-1000055659,Aspidium alternifrons,Dennst.,species,NA,NA,"Schlüssel Hortus Ma
 wfo-1200067792,Alsophila truncata var. nivea,Christ,variety,NA,NA,Nachtr. Fl. Schutzgeb. Südsee [Schumann & Lauterbach] 36 (1905),synonym,wfo-0000140324,2023-11-02,2025-03-19
 wfo-1200067801,Lygodium polystachyum,Wall. ex T.Moore,species,wfo-4000022532,valid,Gard. Chron. 1859: 671 1859,accepted,NA,2023-11-02,2026-02-25
 wfo-1200067803,Huperzia javanica,(Sw.) C.Y.Yang,species,wfo-4000018438,valid,Bull. Acad. Military Med. Sci. 13: 368 1989,accepted,NA,2023-11-02,2026-11-26
-wfo-1200067814,Gleichenia excelsa,J.Sm. ex Hook.,species,NA,NA,"Sp. Fil. [W. J. Hooker] 1: 5, t. 4 1844",synonym,wfo-0001124225,2023-11-02,2024-12-16
+wfo-1200067814,Gleichenia excelsa,J.Sm. ex Hook.,species,NA,valid,"Sp. Fil. [W. J. Hooker] 1: 5, t. 4 1844",synonym,wfo-0001124225,2023-11-02,2026-12-06
 wfo-1200067815,Asplenium persicifolium,J.Sm. ex Mett.,species,wfo-4000003342,valid,"Abh. Senckenberg. Naturf. Ges. 3(1): 112, 141 1859",accepted,NA,2023-11-02,2024-12-16
 wfo-1200067818,Photinopteris horsfieldii,J.Sm. ex Hook.,species,NA,NA,Gen. Fil. [Hooker] t. 92 1842,synonym,wfo-0001422027,2023-11-02,2024-12-16
 wfo-1200067820,Polystichum obtusum,J.Sm. ex C.Presl,species,wfo-4000030832,valid,"Abh. Königl. Böhm. Ges. Wiss. ser. 5, 6: 413 1849",accepted,NA,2023-11-02,2024-12-16
@@ -67798,7 +67796,7 @@ wfo-1000068078,Cassebeera intramarginalis,(Kaulf. ex Link) J.Sm.,species,NA,NA,J
 wfo-1000068079,Cephaloceraton gymnocarpum,Gennari,species,NA,valid,Comment. Soc. Crittog. Ital.1: 113 (1862),synonym,wfo-0001421983,2024-08-13,2026-08-05
 wfo-1200102453,Cephaloceraton histrix var. subinerme,Gennari,variety,NA,valid,Comment. Soc. Crittog. Ital. 1: 112 (1862),synonym,wfo-0001421983,2024-08-13,2026-11-11
 wfo-1000068080,Cephaloceraton pseudohystrix,Gennari,species,NA,valid,Ann. Agric. Siciliana11: 175 (1865),synonym,wfo-0001421983,2024-08-13,2026-08-05
-wfo-1200102454,Cephalomanes atrovirens subsp. atrovirens,C.Presl,subspecies,wfo-0001035049,valid,"Abh. Königl. Böhm. Ges. Wiss., ser. 5, 3: 18, t. 5 (1843)",accepted,NA,2024-08-13,2024-12-16
+wfo-1200102454,Cephalomanes atrovirens f. atrovirens,NA,form,wfo-0001035049,valid,"Abh. Königl. Böhm. Ges. Wiss., ser. 5, 3: 18, t. 5 (1843)",accepted,NA,2024-08-13,2026-12-06
 wfo-4100004348,Cephalosorium,T.Moore,genus,NA,NA,Index Fil. [T. Moore] 75 (1857),synonym,wfo-4000030796,2024-08-13,2024-12-16
 wfo-4100004349,Ceratopterideae,J.Sm.,tribe,NA,NA,"Hist. Fil. 170 (1875), nom. illeg.",synonym,wfo-6500000519,2024-08-13,2024-12-16
 wfo-1000068081,Ceratopteris richardi,Brongn.,species,NA,NA,Dict. Class d'Hist. Nat. 8: 351 (1823),synonym,wfo-0001425759,2024-08-13,2024-12-16
@@ -71940,11 +71938,11 @@ wfo-1200104921,Trichomanes digitatum var. uluguruense,Reimers,variety,NA,valid,N
 wfo-1000069899,Trichomanes dubium,(R.Br.) Poir.,species,NA,NA,Encycl. [J. Lamarck et al.] suppl. 5: 352 (1817),synonym,wfo-0001115550,2024-08-13,2026-10-19
 wfo-1200104922,Trichomanes eximium var. crispulum,Rosenst.,variety,NA,valid,Repert. Spec. Nov. Regni Veg. 20: 89 (1924),synonym,wfo-0001280796,2024-08-13,2026-11-11
 wfo-1200104923,Trichomanes humile var. endlicherianum,(C.Presl) Hook. & Baker,variety,NA,NA,(1874),synonym,wfo-0000146292,2024-08-13,2024-12-16
-wfo-1200104926,Trichomanes javanicum var. atrovirens,(C.Presl) C.Chr.,variety,NA,NA,Index Filic. 635 (1906),synonym,wfo-1200102454,2024-08-13,2024-12-16
-wfo-1200104927,Trichomanes javanicum var. australicum,(Bosch) C.Chr.,variety,NA,valid,Index Filic. 169 (1905),synonym,wfo-0001359211,2024-08-13,2026-11-11
+wfo-1200104926,Trichomanes javanicum var. atrovirens,(C.Presl) C.Chr.,variety,NA,NA,Index Filic. 635 (1906),synonym,wfo-0001035049,2024-08-13,2026-12-06
+wfo-1200104927,Trichomanes javanicum var. australicum,(Bosch) C.Chr.,variety,NA,valid,Index Filic. 169 (1905),synonym,wfo-0001118541,2024-08-13,2026-12-06
 wfo-1200104928,Trichomanes javanicum var. curvatum,(Bosch) C.Chr.,variety,NA,valid,Index Filic. 638 (1906),synonym,wfo-1200102454,2024-08-13,2026-11-11
 wfo-1200104929,Trichomanes javanicum var. intercalatum,Christ,variety,NA,valid,"Philipp. J. Sci., C, 2: 156 (1907)",synonym,wfo-0001124572,2024-08-13,2026-11-11
-wfo-1200104930,Trichomanes javanicum var. wilkesii,(Bosch) C.Chr.,variety,NA,valid,Index Filic. 169 (1905),synonym,wfo-0001359211,2024-08-13,2026-11-11
+wfo-1200104930,Trichomanes javanicum var. wilkesii,(Bosch) C.Chr.,variety,NA,valid,Index Filic. 169 (1905),synonym,wfo-0001118541,2024-08-13,2026-12-06
 wfo-1200104931,Trichomanes kaulfussii subsp. ecuadorense,Hieron.,subspecies,NA,NA,Hedwigia 45: 219 (1906),synonym,wfo-0001124341,2024-08-13,2024-12-16
 wfo-1000069900,Trichomanes latilobum,Bonap.,species,NA,NA,"A. Chevalier, Expl. Bot. Afr. Occ. Franc. 1: 755 (1920), nom. nud.",synonym,wfo-0001041594,2024-08-13,2024-12-16
 wfo-1000069901,Trichomanes lepervanchei,Cordem.,species,NA,NA,Bull. Soc. Sci. Arts La Réunion 1890-91 (1891),synonym,wfo-1000026526,2024-08-13,2024-12-16
@@ -73005,7 +73003,7 @@ wfo-1200106636,Goniophlebium amoenum var. pilosum,(C.B.Clarke & Baker) X.C.Zhang
 wfo-1200106638,Gymnogramma calomelanos f. peruviana,(Desv.) J.Bommer & Christ,form,NA,NA,"Bull. Soc. Roy. Bot. Belgique 35, pt. 1: 236 (1896)",synonym,wfo-0001109228,2024-09-12,2024-12-16
 wfo-1200106639,Gymnogramma tartarea var. ochracea,(C.Presl) Christ,variety,NA,illegitimate,"Bull. Herb. Boissier, ser. 2, 3: 614 (1903)",synonym,wfo-0001112262,2024-09-12,2024-12-16
 wfo-1200106640,Gymnosphaera melleri var. virescens,(C.Chr.) Tardieu,variety,NA,NA,Fl. Madag. Comor. 4: 38 (1951),synonym,wfo-0001383544,2024-09-12,2026-10-24
-wfo-1200106641,Hemianemia tomentosa var. oblonga,(Sturm) C.F. Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 161 (1947)",synonym,wfo-0001111957,2024-09-12,2026-10-31
+wfo-1200106641,Hemianemia tomentosa var. oblonga,(J.W.Sturm) C.F. Reed,variety,NA,NA,"Bol. Soc. Brot. sér. 2, 21: 161 (1947)",synonym,wfo-0001111957,2024-09-12,2026-12-07
 wfo-1200106642,Hemitelia grandifolia var. obtusa,(Kaulf. ) Kuntze,variety,NA,NA,Revis. Gen. Pl. 2: 815 (1891),synonym,wfo-0000140055,2024-09-12,2024-12-16
 wfo-1200106643,Hemitelia grandifolia var. obtusa,(Kaulf. ) Rosenst.,variety,NA,illegitimate,Contr. Fl. Bolivia 1: 9 (1910),synonym,wfo-0000140055,2024-09-12,2024-12-16
 wfo-1200106644,Hippochaete variegata f. anceps,(Milde) M.Broun,form,NA,NA,Index No. Amer. Ferns: 97 (1938),synonym,wfo-0001111186,2024-09-12,2026-12-03
@@ -73457,7 +73455,7 @@ wfo-1000071604,Polypodium cuspidatum,Moritz,species,NA,illegitimate,Syst. Verz. 
 wfo-1000071605,Polypodium cuspidatum,Roxb.,species,NA,illegitimate,Calcutta J. Nat. Hist. 4: 491 (1844),synonym,wfo-1000025297,2024-09-12,2024-12-16
 wfo-1000071606,Polypodium davidii,Franch.,species,NA,NA,"Nouv. Arch. Mus. Hist. Nat., sér. 2, 10: 119 (1887)",synonym,wfo-0001253991,2024-09-12,2024-12-16
 wfo-1000071607,Polypodium decipiens,Mett.,species,NA,illegitimate,"Kuhn, Linnaea 36: 129 (1869)",synonym,wfo-0000145472,2024-09-12,2024-12-16
-wfo-1000071608,Polypodium decurrens,(Blume) Kunze,species,NA,illegitimate,Bot. Zeitung (Berlin) 421 (1846),synonym,wfo-0001122478,2024-09-12,2024-12-16
+wfo-1000071608,Polypodium decurrens,(Blume) Kunze,species,NA,NA,Bot. Zeitung (Berlin) 421 (1846),synonym,wfo-0001122478,2024-09-12,2026-12-06
 wfo-1000071609,Polypodium deflexum,(T.Moore & Houlston) Lowe,species,NA,NA,"Ferns 1, t. 45 (1856)",synonym,wfo-0001276704,2024-09-12,2024-12-16
 wfo-1000071610,Polypodium deltoideum,Baker,species,NA,illegitimate,J. Bot. 26: 230 (1888),synonym,wfo-0001233442,2024-09-12,2024-12-16
 wfo-1000071611,Polypodium deltoideum,Liebm.,species,NA,NA,Kongel. Danske Vidensk.-Selsk. Skr. V(1): 190 (seors. 38) (1849),synonym,wfo-0001127983,2024-09-12,2025-03-19
@@ -73600,7 +73598,7 @@ wfo-1000071753,Polypodium lineare,Houtt.,species,NA,illegitimate,Nat. Hist. 2(14
 wfo-1000071754,Polypodium lineare,Thunb.,species,NA,illegitimate,Fl. Jap. 335 (1784),synonym,wfo-0001107330,2024-09-12,2024-12-16
 wfo-1000071755,Polypodium lingua,Vahl,species,NA,illegitimate,Eclog. Amer. 3: 50 (1807),synonym,wfo-0000149961,2024-09-12,2024-12-16
 wfo-1000071756,Polypodium lobatum,Roxb.,species,NA,NA,non Rich. ex Willd.,synonym,wfo-0000148652,2024-09-12,2024-12-16
-wfo-1000071757,Polypodium longifolium,(Blume) Mett.,species,NA,illegitimate,"Abh. Senckenberg. Naturf. Ges. 2: 87, n. 153, t. 1, f. 6 (1857)",synonym,wfo-0001122478,2024-09-12,2024-12-16
+wfo-1000071757,Polypodium longifolium,(Blume) Mett.,species,NA,NA,"Abh. Senckenberg. Naturf. Ges. 2: 87, n. 153, t. 1, f. 6 (1857)",synonym,wfo-0001122478,2024-09-12,2026-12-06
 wfo-1000071758,Polypodium longifolium,C.Presl,species,NA,illegitimate,"J. & C. Presl, Delic. Prag.: 167 (1822)",synonym,wfo-0001279631,2024-09-12,2024-12-16
 wfo-1000071759,Polypodium longifolium,Roxb.,species,NA,illegitimate,Calcutta J. Nat. Hist. 4: 462 (1844),synonym,wfo-0001125605,2024-09-12,2024-12-16
 wfo-1000071760,Polypodium longifrons,Wall. ex Hook. & Grev.,species,NA,NA,Icon. Filic. 1: t. 65 (1828),synonym,wfo-1000032990,2024-09-12,2024-12-16
@@ -73946,7 +73944,7 @@ wfo-1000072121,Pteris piloselloides,Thunb.,species,NA,illegitimate,Fl. Jap. 331 
 wfo-1000072122,Pteris podophylla,Kunze,species,NA,illegitimate,Linnaea 9: 75 (1834),synonym,wfo-0001109284,2024-09-12,2024-12-16
 wfo-1000072123,Pteris polita,Wall.,species,NA,invalid,Numer. List [Wallich] n. 92 (p. 5) (1829),synonym,wfo-0001107701,2024-09-12,2025-03-19
 wfo-1000072124,Pteris prolifera,Hieron.,species,NA,NA,Bot. Jahrb. Syst. 53(3-5): 397 (1915),synonym,wfo-0001119914,2024-09-12,2025-03-19
-wfo-1000072125,Pteris propinqua,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001123774,2024-09-12,2024-12-16
+wfo-1000072125,Pteris propinqua,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 405 (1841),synonym,wfo-0001123774,2024-09-12,2026-12-06
 wfo-1000072126,Pteris pseudolonchitis,Ettingsh.,species,NA,illegitimate,Farnkr. Jetztw. 97 (1865 publ. 1864),synonym,wfo-0001107856,2024-09-12,2024-12-16
 wfo-1000072127,Pteris pulchra,Vell.,species,NA,NA,Fl. Flumin. Icon. 11: t.83 (1831),synonym,wfo-0001116166,2024-09-12,2025-03-19
 wfo-1000072128,Pteris quadriaurita,Hook.,species,NA,NA,Sp. Fil. 2: 179 (1852),synonym,wfo-0001107408,2024-09-12,2024-12-16
@@ -74158,7 +74156,7 @@ wfo-1000072339,Trichomanes aculeatum,(L.) Poir.,species,NA,NA,Encycl. 8: 81 (180
 wfo-1000072340,Trichomanes aculeatum,Sw.,species,NA,NA,Prodr. [O. P. Swartz] 137 (1788),synonym,wfo-0001125211,2024-09-12,2025-03-19
 wfo-1000072341,Trichomanes acutum,Makino,species,NA,invalid,Bot. Mag. (Tokyo) 6: 45 (1892),synonym,wfo-0001117490,2024-09-12,2024-12-16
 wfo-1000072342,Trichomanes alatum,(Sm.) Hook.,species,NA,NA,"Curtis, Fl. Lindin. ed. nov., t. 53 (1821)",synonym,wfo-0000146720,2024-09-12,2026-06-25
-wfo-1000072343,Trichomanes alatum,Bory,species,NA,illegitimate,"Dup., Voy. Bot. 1: 282, t. 38, f. 2 (1828)",synonym,wfo-0001359211,2024-09-12,2024-12-16
+wfo-1000072343,Trichomanes alatum,Bory,species,NA,illegitimate,"Dup., Voy. Bot. 1: 282, t. 38, f. 2 (1828)",synonym,wfo-0001118541,2024-09-12,2026-12-06
 wfo-1000072344,Trichomanes anceps,Hook.,species,NA,NA,"Sp. 1: 135, t. 40 (1846)",synonym,wfo-0001112245,2024-09-12,2024-12-16
 wfo-1000072345,Trichomanes asplenioides,C.Presl,species,NA,illegitimate,"Abh. Königl. Böhm. Ges. Wiss. 5(3): 15, 37 (1843)",synonym,wfo-0001226991,2024-09-12,2024-12-16
 wfo-1000072346,Trichomanes bifidum,C.Presl,species,NA,illegitimate,Abh. Königl. Böhm. Ges. Wiss. 5(3): 43 (1843),synonym,wfo-0000145615,2024-09-12,2024-12-16
@@ -74174,10 +74172,10 @@ wfo-1000072355,Trichomanes dilatatum,(Bosch) Kuhn,species,NA,NA,Filic. Afr. 33 (
 wfo-1000072356,Trichomanes elatum,Bosch,species,NA,illegitimate,Ned. Kruidk. Arch. 5(2): 177 (1861),synonym,wfo-0000145680,2024-09-12,2024-12-16
 wfo-1000072357,Trichomanes elegans,(Sw.) Poir.,species,NA,NA,Encycl. 8: 79 (1808),synonym,wfo-1200105049,2024-09-12,2026-10-24
 wfo-1000072358,Trichomanes elegans,Rudge,species,NA,illegitimate,"Ic. pl. Guian. 24, t. 35 (1805)",synonym,wfo-0001112306,2024-09-12,2024-12-16
-wfo-1000072359,Trichomanes eximium,Kunze ex Sturm,species,NA,NA,"Mart., Fl. Bras. 1(2): 271 (1859)",synonym,wfo-0001280796,2024-09-12,2024-12-16
+wfo-1000072359,Trichomanes eximium,Kunze ex J.W.Sturm,species,NA,NA,"Mart., Fl. Bras. 1(2): 271 (1859)",synonym,wfo-0001280796,2024-09-12,2026-12-07
 wfo-1000072360,Trichomanes foeniculaceum,Hook.,species,NA,illegitimate,"Species filicum 1, 3: 135 (1845)",synonym,wfo-1000025305,2024-09-12,2024-12-16
 wfo-1000072361,Trichomanes furcatum,Bosch,species,NA,illegitimate,Ned. Kruidk. Arch. 5(2): 168 (1861),synonym,wfo-0001219316,2024-09-12,2024-12-16
-wfo-1000072362,Trichomanes gemmatum,J.Sm. ex Baker,species,NA,NA,"Hook., Syn. Fil. 87 (1867)",synonym,wfo-0000145615,2024-09-12,2024-12-16
+wfo-1000072362,Trichomanes gemmatum,J.Sm. ex Baker,species,NA,valid,"Hook., Syn. Fil. 87 (1867)",synonym,wfo-0000145615,2024-09-12,2026-12-06
 wfo-1000072363,Trichomanes heterophyllum,Humb. & Bonpl. ex Willd.,species,NA,NA,"Sp. Pl. ed. 4, 5: 503 (1810)",synonym,wfo-0001112317,2024-09-12,2026-10-25
 wfo-1000072364,Trichomanes hirsutum,Thouars,species,NA,NA,Esquisse Fl. Tristan d'Acugna: 34 (1808),synonym,wfo-0001107538,2024-09-12,2024-12-16
 wfo-1000072365,Trichomanes hookeri,(C.Presl) Kunze,species,NA,NA,Bot. Zeitung (Berlin) 300 (1847),synonym,wfo-0001363615,2024-09-12,2024-12-16
@@ -74351,7 +74349,7 @@ wfo-1000072535,Asplenium trichomanes,Thunb.,species,NA,valid,Fl. Jap. (Thunberg)
 wfo-1000072536,Acrostichum marginatum,Wall. ex Fée,species,NA,illegitimate,Acrost. 31 (1845),synonym,wfo-0001125335,2024-09-13,2024-12-16
 wfo-1000072537,Acrostichum dichotomum,Forssk.,species,NA,illegitimate,Fl. Aegypt.-Arab. 184 (1775),synonym,wfo-0001107816,2024-09-13,2024-12-16
 wfo-1000072538,Acrostichum aculeatum,(Blume) Racib.,species,NA,illegitimate,Fl. Buitenz. 1: 53 (1898),synonym,wfo-0001257046,2024-09-13,2024-12-16
-wfo-1000072539,Asplenium tomentosum,Mett.,species,NA,illegitimate,"Aspl. 182, n. 209 (1849)",synonym,wfo-0001226896,2024-09-13,2024-12-16
+wfo-1000072539,Asplenium tomentosum,Mett.,species,NA,NA,"Aspl. 182, n. 209 (1849)",synonym,wfo-0001226896,2024-09-13,2026-12-06
 wfo-1000072540,Asplenium adiantoides,Raoul,species,NA,illegitimate,"Ann. Sci. Nat., Bot. III, 2: 115 (1844)",synonym,wfo-0000156119,2024-09-13,2024-12-16
 wfo-1000072541,Asplenium adiantoides,Raddi,species,NA,illegitimate,Opusc. sci. Bot. 8: 291 (1819),synonym,wfo-0001128136,2024-09-13,2024-12-16
 wfo-1000072542,Asplenium cristatum,Brack.,species,NA,illegitimate,"U.S. Expl. Exped., Filic. 16: 163, t. 21, f. 3 (1854)",synonym,wfo-0001109325,2024-09-13,2024-12-16
@@ -74492,14 +74490,14 @@ wfo-1000072682,Aspidium cuspidatopinnatum,Hayata,species,NA,invalid,Bot. Mag. (T
 wfo-1000072683,Athyrium costale,T.Moore,species,NA,NA,Index Filic. (T. Moore),synonym,wfo-0001225885,2024-09-13,2024-12-16
 wfo-1000072684,Angiopteris magna,Ching ex C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Paris),synonym,wfo-0001115074,2024-09-13,2024-12-16
 wfo-1000072685,Aspidium auritum,(Fée) Baker,species,NA,NA,Ann. Bot. (Oxford) 5: 313 (1891),synonym,wfo-0000144156,2024-09-13,2024-12-16
-wfo-1000072686,Asplenium spathulinum,J.Sm. ex Kunze,species,NA,NA,Bot. Zeitung (Berlin) 6: 524 (1848),synonym,wfo-0000158070,2024-09-13,2024-12-16
+wfo-1000072686,Asplenium spathulinum,J.Sm. ex Kunze,species,NA,valid,Bot. Zeitung (Berlin) 6: 524 (1848),synonym,wfo-0000158070,2024-09-13,2026-12-06
 wfo-1000072687,Asplenium grande,Sw.,species,NA,NA,Syn. Fil. (Swartz) 77 (1806),synonym,wfo-0001263909,2024-09-13,2025-03-19
 wfo-1000072688,Aspidium riparium,Moritz,species,NA,illegitimate,Bot. Zeitung (Berlin) 855 (1864),synonym,wfo-0001116165,2024-09-13,2024-12-16
 wfo-1000072689,Asplenium humile,(Bojer) Baker,species,NA,NA,Syn. Fil. (Hook. & Baker),synonym,wfo-0001111650,2024-09-13,2024-12-16
 wfo-1000072690,Asplenium drepanophyllum,Baker,species,NA,illegitimate,Syn. Fil. (Hook. & Baker),synonym,wfo-0001115221,2024-09-13,2024-12-16
 wfo-1000072691,Asplenium herbaceum,(Fée) Baker,species,NA,illegitimate,Syn. Fil. (Hook. & Baker),synonym,wfo-0001112902,2024-09-13,2024-12-16
 wfo-1000072692,Acrostichum serratum,(Kuhn) Baker,species,NA,illegitimate,Syn. Fil. (Hook. & Baker),synonym,wfo-0001111919,2024-09-13,2024-12-16
-wfo-1000072693,Asplenium oxyphyllum,J.Sm.,species,NA,illegitimate,J. Bot. 8: 408 (1841),synonym,wfo-0001118523,2024-09-13,2024-12-16
+wfo-1000072693,Asplenium oxyphyllum,J.Sm.,species,NA,invalid,J. Bot. 8: 408 (1841),synonym,wfo-0001118523,2024-09-13,2026-12-06
 wfo-1000072694,Aspidium concinnum,(Willd.) Link,species,NA,NA,Hort. Berol. 2: 120 (1833),synonym,wfo-0001120473,2024-09-13,2026-11-17
 wfo-1000072695,Allantodia cavaleriana,(Christ) Ching,species,NA,illegitimate,Acta Phytotax. Sin. 9: 47 (1964),synonym,wfo-1000068389,2024-09-13,2024-12-16
 wfo-1000072696,Athyrium bulbiferum,(Brack.) Merr.,species,NA,illegitimate,Philipp. J. Sci. 13: 126 (1918),synonym,wfo-0000154423,2024-09-13,2024-12-16
@@ -74687,7 +74685,7 @@ wfo-1000072885,Asplenium obtusum,Kit. ex Willd.,species,NA,NA,"Sp. Pl., ed. 4, 5
 wfo-1000072886,Asplenium oligophyllum,Luerss.,species,NA,NA,Fil. Graeff. 152 (1871),synonym,wfo-0000160055,2024-09-13,2024-12-16
 wfo-1000072887,Asplenium pectinatum,Wall. ex C.Hope,species,NA,NA,J. Bombay Nat. Hist. Soc. 14: 253 (1902),synonym,wfo-1200105036,2024-09-13,2024-12-16
 wfo-1000072888,Asplenium planicaule,Wall. ex E.J.Lowe,species,NA,NA,Ferns 5: 31 (1858),synonym,wfo-0001113344,2024-09-13,2024-12-16
-wfo-1000072889,Asplenium platyphyllum,J.Sm.,species,NA,NA,J. Bot. 8: 408 (1841),synonym,wfo-0000159283,2024-09-13,2024-12-16
+wfo-1000072889,Asplenium platyphyllum,J.Sm.,species,NA,invalid,J. Bot. 8: 408 (1841),synonym,wfo-0000159283,2024-09-13,2026-12-06
 wfo-1000072890,Asplenium polyanthes,Sol. ex Baker,species,NA,NA,"Syn. Fil., ed. 2: 492 (1874)",synonym,wfo-0000154508,2024-09-13,2024-12-16
 wfo-1000072891,Asplenium polymorphum,M.Martens & Galeotti,species,NA,NA,"Mém. Acad. Roy. Sci. Bruxelles 16: 56, t. 15, f. 2 (1842)",synonym,wfo-0001109301,2024-09-13,2024-12-16
 wfo-1000072892,Asplenium procerum,(G.Forst.) Bernh.,species,NA,NA,Schrift. Akad. Erfurt 17 (1802),synonym,wfo-0001274046,2024-09-13,2024-12-16
@@ -74823,7 +74821,7 @@ wfo-1000073026,Asplenium schimperi,(Moug. ex Fée) A.Braun,species,NA,illegitima
 wfo-1000073027,Asplenium spinulosum,Dulac,species,NA,illegitimate,Fl. Hautes-Pyrénées: 35 (1867),synonym,wfo-0001407521,2024-09-13,2024-12-16
 wfo-1000073028,Asplenium striatum,Hook.,species,NA,illegitimate,Sp. Fil. [W. J. Hooker] 3: 245 (1860),synonym,wfo-0001109576,2024-09-13,2024-12-16
 wfo-1000073029,Asplenium striatum,Mett.,species,NA,illegitimate,Fil. Hort. Bot. Lips.: 78 (1856),synonym,wfo-0001109578,2024-09-13,2024-12-16
-wfo-1000073030,Asplenium tomentosum,(Blume) Hook.,species,NA,illegitimate,Sp. Fil. 3: 249 (1860),synonym,wfo-0001255199,2024-09-13,2024-12-16
+wfo-1000073030,Asplenium tomentosum,(Blume) Hook.,species,NA,NA,Sp. Fil. 3: 249 (1860),synonym,wfo-0001255199,2024-09-13,2026-12-06
 wfo-1000073031,Asplenium trichomanoides,Michx.,species,NA,illegitimate,Fl. Bor.-Amer. 2: 265 (1803),synonym,wfo-0001110406,2024-09-13,2024-12-16
 wfo-1000073032,Asplenium tripinnatum,(Baker) Panigrahi,species,NA,valid,"Proc. Natl. Inst. Sci. India, Pt. B, Biol. Sci.29: 394 (1963)",synonym,wfo-0001118082,2024-09-13,2026-08-05
 wfo-1000073033,Asplenium breynii,Retz. ex W.D.J.Koch,species,NA,illegitimate,"Syn. Fl. Germ. Helv., ed. 2, pt. 3: 983 (1845)",synonym,wfo-0001427658,2024-09-13,2024-12-16
@@ -75361,18 +75359,18 @@ wfo-1000073581,Nephrodium asplenioides,(Sw.) Baker,species,NA,NA,Syn. Fil. (Hook
 wfo-1000073583,Nephrodium elatum,(J.Sm.) Baker,species,NA,NA,Syn. Fil. (Hook. & Baker) 298 (1867),synonym,wfo-0001230169,2024-09-13,2024-12-16
 wfo-1000073584,Davallia scandens,(Desv.) T.Moore,species,NA,NA,Index Filic. (T. Moore) 299 (1861),synonym,wfo-0001274639,2024-09-13,2024-12-16
 wfo-1000073585,Monogramma trichoidea,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 394 (1841),synonym,wfo-0000153780,2024-09-13,2024-12-16
-wfo-1000073586,Goniopteris aspera,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 396 (1841),synonym,wfo-0001035053,2024-09-13,2024-12-16
+wfo-1000073586,Goniopteris aspera,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 396 (1841),synonym,wfo-0001035053,2024-09-13,2026-12-06
 wfo-1000073587,Niphobolus nummulariifolius,(Sw.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 396 (1841),synonym,wfo-0001238026,2024-09-13,2024-12-16
 wfo-1000073588,Elaphoglossum obtusifolium,(Spreng.) J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 401 (1841),synonym,wfo-0000146920,2024-09-13,2024-12-16
 wfo-1000073589,Diplazium frondosum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 408 (1841),synonym,wfo-0001122922,2024-09-13,2024-12-16
 wfo-1000073590,Neottopteris phyllitidis,(D.Don) J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 409 (1841),synonym,wfo-0001118135,2024-09-13,2024-12-16
-wfo-1000073591,Nephrodium abruptum,(Blume) J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 411 (1841),synonym,wfo-1000028750,2024-09-13,2024-12-16
-wfo-1000073592,Nephrodium hirsutum,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0000152976,2024-09-13,2024-12-16
+wfo-1000073591,Nephrodium abruptum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 411 (1841),unchecked,NA,2024-09-13,2026-12-06
+wfo-1000073592,Nephrodium hirsutum,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 412 (1841),synonym,wfo-0000152976,2024-09-13,2026-12-06
 wfo-1000073593,Lindsaea concinna,J.Sm.,species,NA,NA,J. Bot. (Hook.) 3: 415 (1841),synonym,wfo-0001120196,2024-09-13,2024-12-16
 wfo-1000073594,Lindsaea decomposita,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 415 (1841),synonym,wfo-0000141290,2024-09-13,2024-12-16
 wfo-1000073595,Hymenophyllum bivalve,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 418 (1841),synonym,wfo-0000146060,2024-09-13,2024-12-16
 wfo-1000073596,Gymnosphaera squamulata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-1000004240,2024-09-13,2026-10-24
-wfo-1000073597,Cyathea petiolata,J.Sm.,species,NA,NA,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0000140340,2024-09-13,2024-12-16
+wfo-1000073597,Cyathea petiolata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 419 (1841),synonym,wfo-0000140340,2024-09-13,2026-12-06
 wfo-1000073598,Nephrodium giganteum,(Blume) Baker,species,NA,NA,Syn. Fil. (Hook. & Baker) 300 (1867),synonym,wfo-0001267056,2024-09-13,2024-12-16
 wfo-1000073599,Dryopteris leveillei,Nakai,species,NA,valid,Bull. Natl. Sci. Mus. Tokyo31: 17 (1952),synonym,wfo-0001116404,2024-09-13,2026-08-05
 wfo-1000073600,Cyclosorus clarkei,(Sarn.Singh & Panigrahi) Mazumdar & R.Mukhop.,species,NA,valid,Bionature33: 726 (2013),synonym,wfo-1000025296,2024-09-13,2026-08-05
@@ -76153,7 +76151,7 @@ wfo-1000074429,Lastrea palustris,(Schott) J.Sm.,species,NA,NA,Cat. Cult. Ferns 5
 wfo-1000074430,Lastrea palustris,(Schott) Bubani,species,NA,NA,Fl. Pyr. 4: 432 (1901),synonym,wfo-0001425768,2024-09-13,2024-12-16
 wfo-1000074431,Lepisorus scolopendrium,(Buch.-Ham. ex D.Don) Tagawa,species,NA,NA,"H. Hara, Fl. E. Himal. 494 (1966)",synonym,wfo-0001118562,2024-09-13,2024-12-16
 wfo-1000074432,Lycopodium bryopteris,Wall.,species,NA,NA,Numer. List no. 2188 (1829),synonym,wfo-1000067716,2024-09-13,2024-12-16
-wfo-1000074433,Nephrodium acrostichoides,(Desv.) J.Sm.,species,NA,NA,J. Bot. 8: 411 (1841),synonym,wfo-0000152909,2024-09-13,2024-12-16
+wfo-1000074433,Nephrodium acrostichoides,J.Sm.,species,NA,invalid,J. Bot. 8: 411 (1841),synonym,wfo-0001118430,2024-09-13,2026-12-06
 wfo-1000074434,Diplazium giganteum,H.Karst. ex Kunze,species,NA,NA,Linnaea 23: 251 (1810),synonym,wfo-0001109144,2024-09-13,2024-12-16
 wfo-1000074435,Isoetes andina,Spruce,species,NA,NA,Actes Soc. Linn. Bord. 36: 325 (1883),synonym,wfo-0001126445,2024-09-13,2024-12-16
 wfo-1000074436,Grammitis macrophylla,Wall.,species,NA,NA,Numer. List no. 10 (1829),synonym,wfo-0001117817,2024-09-13,2024-12-16
@@ -76604,7 +76602,7 @@ wfo-1000074967,Pleopeltis marginalis,Kaulf.,species,NA,NA,Enum. Filic. 246 (1824
 wfo-1000074969,Polypodiodes hendersonii,(Bedd.) Fraser-Jenk.,species,NA,NA,New Sp. Syndr. Indian Pteridol. 202 (1997),synonym,wfo-0001127784,2024-09-13,2025-03-19
 wfo-1000074970,Cyathea beyrichiana,C.Presl ex Hook.,species,NA,valid,Hooker's Icon. Pl. 7: 623 (1844),synonym,wfo-0001124873,2024-09-13,2026-10-24
 wfo-1000074971,Microlepia pilosula,(Wall.) C.Presl ex Prantl,species,NA,valid,Arbeiten Königl. Bot. Gart. Breslau1: 36 (1892),synonym,wfo-0001107361,2024-09-13,2026-08-05
-wfo-1000074972,Pteris asperula,J.Sm. ex Hieron.,species,NA,NA,Hedwigia 55: 362 (1914),synonym,wfo-1000069421,2024-09-13,2024-12-16
+wfo-1000074972,Pteris asperula,J.Sm. ex Hieron.,species,NA,valid,Hedwigia 55: 362 (1914),synonym,wfo-1000069421,2024-09-13,2026-12-06
 wfo-1000074973,Pteris sefuricola,Sa.Kurata,species,NA,NA,nom. nud. unpubl.,synonym,wfo-0001342818,2024-09-13,2024-12-16
 wfo-1000074974,Taeniopsis falcata,(Kunze) Bedd.,species,NA,NA,"Handb. Ferns Brit. India, Suppl. 25 (1876)",synonym,wfo-0001126041,2024-09-13,2024-12-16
 wfo-1000074975,Tricholepidium superficiale,"(Blume) Fraser-Jenk., Kandel & Pariyar",species,NA,NA,Ferns and Fern-allies of Nepal 1: 43 (2015),synonym,wfo-1000033007,2024-09-13,2024-12-16
@@ -77580,7 +77578,7 @@ wfo-1000087900,Equisetum nipponicum,(Lubienski) Z.H.Feng,species,NA,valid,Plant 
 wfo-1000087996,Pleopeltis × haitiensis,(Urb.) Z.H.Feng,species,wfo-4000030272,valid,Plant 14(1): 9 (2026),accepted,NA,2026-02-02,2026-07-21
 wfo-1200116689,Isoetes flaccida subsp. chapmanii,(Engelm.) D.F.Brunt. & Kartesz,subspecies,wfo-0001108953,valid,Consp. North Amer. Isoet. 1: 28 (2025),accepted,NA,2026-02-02,2026-03-06
 wfo-1200116690,Isoetes riparia subsp. reticulata,(A.A.Eaton) D.F.Brunt. & Kartesz,subspecies,NA,valid,Consp. North Amer. Isoet. 1:80 (2025),synonym,wfo-0001108966,2026-02-02,2026-11-02
-wfo-1200116761,Matteuccia struthiopteris subsp. struthiopteris,(L.) Tod.,subspecies,wfo-0001109164,valid,NA,accepted,NA,2026-02-05,2026-02-05
+wfo-1200116761,Matteuccia struthiopteris subsp. struthiopteris,NA,subspecies,wfo-0001109164,valid,NA,accepted,NA,2026-02-05,2026-12-07
 wfo-1000088009,Cleistoblechnum eburneum var. eburneum,(Christ) Gasper & Salino,variety,wfo-0001346704,valid,Phytotaxa 275: 207,accepted,NA,2026-02-10,2026-02-10
 wfo-1200116930,Lycopodium phlegmaria var. densifolium,Spring,variety,NA,NA,Mém. Acad. Roy. Sci. Belgique 24: 63,synonym,wfo-0001334910,2026-02-27,2026-02-27
 wfo-1200116934,Urostachys squarrosus var. tenera,NA,variety,NA,NA,NA,synonym,wfo-0001345409,2026-03-02,2026-03-02
@@ -77621,7 +77619,7 @@ wfo-1200117729,Polystichum aculeatum var. gracile,Fée,variety,NA,NA,"Mém. Foug
 wfo-1200117730,Polystichum aculeatum var. distans,Fée,variety,NA,NA,"Mém. Foug., 8. Ic. Esp. Nouv. 100 (-101) (1857)",unchecked,NA,2026-04-13,2026-04-13
 wfo-1000089123,Serpocaulon biauriculatum,D.Sanín & Testo,species,NA,valid,Brittonia 77(4): 412 (2025),unchecked,NA,2026-04-13,2026-11-19
 wfo-1000089191,Elaphoglossum hainanense,"Y.J.Yang bis, J.P.Shu & Y.H.Yan",species,NA,NA,Phytotaxa 749(1): 73 (2026),unchecked,NA,2026-04-13,2026-04-13
-wfo-1200117784,Polybotrya articulata,J.Sm. ex Fée,species,NA,NA,"Mém. Foug., 2. Hist. Acrostich. 74 (-75, t.37) (1845)",unchecked,NA,2026-04-13,2026-04-13
+wfo-1200117784,Polybotrya articulata,J.Sm. ex Fée,species,NA,NA,"Mém. Foug., 2. Hist. Acrostich. 74 (-75, t.37) (1845)",synonym,wfo-0001114889,2026-04-13,2026-12-06
 wfo-1200117785,Vittaria lineata subsp. graminifolia,(Kaulf.) Fée,subspecies,NA,NA,"Mém. Foug., 3. Hist. Vittar. 18 (t.3, f.8) (1852)",synonym,wfo-0001109452,2026-04-13,2026-11-20
 wfo-1200117796,Lycopodium repens,(P.Beauv.) Sw.,species,NA,illegitimate,Syn. Fil. (Kiliae) 180 (1806),synonym,wfo-0001226141,2026-04-13,2026-11-02
 wfo-1200117801,Hypopterygiopsis spinulosovena,Li Bing Zhang & X.M.Zhou,species,NA,NA,Phytotaxa 749(1): 111 (2026),unchecked,NA,2026-04-13,2026-04-13
@@ -78096,7 +78094,7 @@ wfo-1200144347,Microlepia marginata var. villosa,Y.C.Wu,variety,NA,NA,NA,uncheck
 wfo-1200144361,Nephrodium parasiticum var. aureum,C.B.Clarke,variety,NA,NA,"Trans. Linn. Soc. London, Bot. 1: 533 (1880)",synonym,wfo-0000151498,2026-11-11,2026-11-15
 wfo-1200144365,Osmunda regalis var. plumieri,(Tausch) Milde,variety,NA,NA,NA,synonym,wfo-0001109067,2026-11-11,2026-11-21
 wfo-1200144388,Plagiogyria glauca var. philippinensis,Matsum. & Hayata,variety,NA,NA,NA,unchecked,NA,2026-11-11,2026-11-11
-wfo-1200144393,Polybotrya appendiculata var. marginata,C.Chr.,variety,NA,NA,NA,unchecked,NA,2026-11-11,2026-11-11
+wfo-1200144393,Polybotrya appendiculata var. marginata,C.Chr.,variety,NA,NA,NA,synonym,wfo-0001114885,2026-11-11,2026-12-06
 wfo-1200144400,Polypodium phyllomanes var. ovatum,(Wall. ex Hook. & Grev.) Christ,variety,NA,NA,NA,unchecked,NA,2026-11-11,2026-11-11
 wfo-1200144401,Polypodium membranaceum var. grandifolium,(Wall.) Alderw.,variety,NA,NA,NA,unchecked,NA,2026-11-11,2026-11-11
 wfo-1200144403,Polystichum triangulum var. laxum,Hook.,variety,NA,NA,NA,unchecked,NA,2026-11-11,2026-11-11
@@ -78135,7 +78133,7 @@ wfo-1200146587,Nephrodium filix-mas f. heterolobum,(Trevis.) Fiori,form,NA,valid
 wfo-1200146607,Osmunda regalis f. latifolia,Milde,form,NA,valid,Monogr. Osmund. 63 (1868),unchecked,NA,2026-12-02,2026-12-03
 wfo-1200146608,Osmunda regalis f. interrupta,Milde,form,NA,valid,Monogr. Osmund. 61 (1868),unchecked,NA,2026-12-02,2026-12-03
 wfo-1200146609,Osmunda regalis f. minor,Milde,form,NA,valid,Monogr. Osmund. 64 (1868),unchecked,NA,2026-12-02,2026-12-03
-wfo-1200146616,Osmunda lancea f. intermedia,(Honda) Tagawa,form,NA,valid,Acta Phytotax. Geobot. 15: 96 (1953),unchecked,NA,2026-12-02,2026-12-03
+wfo-1200146616,Osmunda lancea f. intermedia,(Honda) Tagawa,form,NA,valid,Acta Phytotax. Geobot. 15: 96 (1953),synonym,wfo-1000038124,2026-12-02,2026-12-07
 wfo-1200146687,Phegopteris decursive-pinnata f. truncata,H.Ito,form,NA,valid,Nov. Fl. Jap. 4: 154 (1939),unchecked,NA,2026-12-02,2026-12-03
 wfo-1200146841,Polystichum tripteron f. pedatiforme,Akasawa,form,NA,valid,"Bull. Kochi Women's Univ., Ser. Nat. Sci. 18: 2 (1970)",unchecked,NA,2026-12-02,2026-12-03
 wfo-1200146842,Polypodium loxogramme f. submarginata,Rosenst.,form,NA,valid,Hedwigia 56: 348 (1915),unchecked,NA,2026-12-02,2026-12-03
@@ -78169,7 +78167,7 @@ wfo-1200148447,Dryopteris crassirhizoma f. maackii,(Milde) Tagawa,form,NA,valid,
 wfo-1200148448,Dryopteris lacera f. dentata,(Koidz.) H.Ito,form,NA,valid,Nov. Fl. Jap. 4: 13 (1939),unchecked,NA,2026-12-03,2026-12-03
 wfo-1200148451,Dryopteris austriaca f. deltoidea,(Milde) H.Ito,form,NA,valid,Nov. Fl. Jap. 4: 69 (1939),unchecked,NA,2026-12-03,2026-12-03
 wfo-1200148456,Equisetum ramosissimum f. subverticillata,(A.Braun ex Milde) Luerss.,form,NA,valid,Farnpflanzen 3: 739 (1889),unchecked,NA,2026-12-03,2026-12-03
-wfo-1200148608,Osmunda biformis f. divisa,Makino,form,NA,valid,J. Jap. Bot. 4: 4 (1927),unchecked,NA,2026-12-03,2026-12-03
+wfo-1200148608,Osmunda biformis f. divisa,Makino,form,NA,valid,J. Jap. Bot. 4: 4 (1927),synonym,wfo-0000750727,2026-12-03,2026-12-07
 wfo-1200148609,Osmunda regalis f. obtusiuscula,(Milde) Milde,form,NA,valid,Monogr. Osmund. 61 (1868),unchecked,NA,2026-12-03,2026-12-03
 wfo-1200148610,Osmunda regalis f. divisa,(Makino) Makino & Nemoto,form,NA,valid,Fl. Japan (Nippon-Shokubutsu-Sōran) 1566 (1925),unchecked,NA,2026-12-03,2026-12-03
 wfo-1200148665,Polystichum lepidocaulon f. appendiculatum,(Nakai) Sugim.,form,NA,valid,"Keys Herb. Pl. Jap. Pterid. 311, 407 (1966)",unchecked,NA,2026-12-03,2026-12-03
