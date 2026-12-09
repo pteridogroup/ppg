@@ -1,4 +1,5 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+drop,wfo-0001107304,Dryopteris goldieana,(Hook. ex Goldie) A.Gray,species,NA,valid,Manual (Gray) 631. 1848,synonym,wfo-1000067277,2022-04-16,2026-10-25
 modify,wfo-0000163112,Blechnum banisterianum,(Michx.) Poir.,species,NA,valid,Encycl. [J. Lamarck & al.] Suppl. 1. 644 (1811),synonym,wfo-0001110381,2022-04-16,2026-12-07
 modify,wfo-0001122449,Lorinseria harlandii,(Hook.) J.Sm.,species,NA,NA,Hist. Fil. 311 (1875),synonym,wfo-0001117200,2022-04-16,2026-12-07
 modify,wfo-0001235513,Chieniopteris martinezii,(Maxon ex Weath.) Pic.Serm.,species,NA,NA,Webbia 31: 254 (1977),synonym,wfo-0001121804,2022-04-16,2026-12-07
