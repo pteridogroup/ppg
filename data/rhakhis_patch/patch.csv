@@ -1,4 +1,6 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-0001120392,Lastrea aspidioides,(Willd.) Vareschi,species,NA,NA,NA,synonym,wfo-0000151444,2022-04-16,2026-12-09
+modify,wfo-0000152029,Lastrea arborea,(Brause) Vareschi,species,NA,NA,NA,synonym,wfo-0001344228,2022-04-16,2026-12-09
 drop,wfo-0001107304,Dryopteris goldieana,(Hook. ex Goldie) A.Gray,species,NA,valid,Manual (Gray) 631. 1848,synonym,wfo-1000067277,2022-04-16,2026-10-25
 modify,wfo-0000163112,Blechnum banisterianum,(Michx.) Poir.,species,NA,valid,Encycl. [J. Lamarck & al.] Suppl. 1. 644 (1811),synonym,wfo-0001110381,2022-04-16,2026-12-07
 modify,wfo-0001122449,Lorinseria harlandii,(Hook.) J.Sm.,species,NA,NA,Hist. Fil. 311 (1875),synonym,wfo-0001117200,2022-04-16,2026-12-07

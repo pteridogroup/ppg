@@ -1,4 +1,9 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-0001215065,Mertensia paniculata,(record),absent,accepted (Aiton) G.Don
+wfo-0001120392,Lastrea aspidioides,taxonomicStatus,unchecked,synonym
+wfo-0001120392,Lastrea aspidioides,acceptedNameUsageID,NA,wfo-0000151444
+wfo-0000152029,Lastrea arborea,taxonomicStatus,unchecked,synonym
+wfo-0000152029,Lastrea arborea,acceptedNameUsageID,NA,wfo-0001344228
 wfo-0001107304,Dryopteris goldieana,(record),present,deprecated: dropped
 wfo-0000163112,Blechnum banisterianum,scientificNameAuthorship,Poir.,(Michx.) Poir.
 wfo-0001122449,Lorinseria harlandii,scientificNameAuthorship,J.Sm.,(Hook.) J.Sm.

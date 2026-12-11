@@ -12512,7 +12512,7 @@ wfo-0000152025,Lastrea anisoptera,(Kunze) T.Moore,species,NA,NA,Index Fil. (T.Mo
 wfo-0000152026,Lastrea aperta,(Fée) T.Moore,species,NA,valid,Index Fil. (T.Moore) 5: 85 (1858),synonym,wfo-0001109092,2022-04-16,2026-11-17
 wfo-0000152027,Lastrea appendiculata,C.Presl,species,NA,invalid,Tent. Pterid. 75 (1836),synonym,wfo-0001331070,2022-04-16,2026-11-16
 wfo-0000152028,Lastrea arborea,E.Brongn.,species,NA,NA,Bull. Soc. Bot. France 19: 226. 1873 [1872 publ. 1873],unchecked,NA,2022-04-16,2024-06-04
-wfo-0000152029,Lastrea arborea,(Brause) Vareschi,species,NA,NA,NA,unchecked,NA,2022-04-16,2026-11-02
+wfo-0000152029,Lastrea arborea,(Brause) Vareschi,species,NA,NA,NA,synonym,wfo-0001344228,2022-04-16,2026-12-09
 wfo-0000152030,Lastrea armata,Copel.,species,NA,NA,Gen. Fil. [Copeland] 138 (1947),synonym,wfo-0000154388,2022-04-16,2025-03-19
 wfo-0000152031,Lastrea articulata,Brack.,species,NA,NA,"U.S. Expl. Exped., Filic. 16: 191, t.26, f.1 (1854)",synonym,wfo-0000147466,2022-04-16,2025-03-19
 wfo-0000152032,Lastrea ascensionis,(Hook.) J.Sm.,species,NA,NA,Hist. Fil. 215 (1875),synonym,wfo-0000142635,2022-04-16,2025-05-22
@@ -31942,7 +31942,7 @@ wfo-0001120388,Grammitis aspidioides,(Willd.) T.Moore,species,NA,NA,Index Filic.
 wfo-0001120389,Dryopteris aspidioides,C.Chr.,species,NA,NA,Index Filic. 253 (1905),synonym,wfo-0000151444,2022-04-16,2025-03-19
 wfo-0001120390,Dryopteris aspidioides var. subhastata,C.Chr.,variety,NA,NA,"Kongel. Danske Vidensk.-Selsk. Skr. 6, 4: 287 (1907)",synonym,wfo-0000151444,2022-04-16,2025-03-19
 wfo-0001120391,Thelypteris aspidioides var. subhastata,(C.Chr.) C.F.Reed,variety,NA,NA,Phytologia 17: 261 (1968),synonym,wfo-0000151444,2022-04-16,2024-12-16
-wfo-0001120392,Lastrea aspidioides,(Willd.) Vareschi,species,NA,NA,NA,unchecked,NA,2022-04-16,2025-12-15
+wfo-0001120392,Lastrea aspidioides,(Willd.) Vareschi,species,NA,NA,NA,synonym,wfo-0000151444,2022-04-16,2026-12-09
 wfo-0001120393,Lastrea sprengelii,C.Presl,species,NA,NA,Tent. Pterid. 75 (1836),synonym,wfo-1200010673,2022-04-16,2025-03-19
 wfo-0001120394,Aspidium glanduliferum,Karst.,species,NA,NA,Linnaea 20: 369. 1847 (1847),unchecked,NA,2022-04-16,2024-11-08
 wfo-0001120395,Phegopteris adenochrysa,Fée,species,NA,NA,"Mém. Foug., 5. Gen. Filic. 245 (1852)",synonym,wfo-1200010673,2022-04-16,2025-03-19
