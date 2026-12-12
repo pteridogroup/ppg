@@ -1,4 +1,17 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-1200149558,Nephrodium filix-mas lus. crenatum,(Milde) Fiori,lusus,NA,valid,Fl. Anal. Italia 4: 3 (1907),synonym,wfo-0001425773,2026-12-03,2026-12-11
+modify,wfo-1200149562,Nephrodium filix-mas lus. affine,(Lowe) Fiori,lusus,NA,valid,Fl. Anal. Italia 4: 3 (1907),synonym,wfo-0001407500,2026-12-03,2026-12-11
+modify,wfo-0000143774,Nephrodium evolutum,Bedd.,species,NA,NA,Suppl. Ferns Brit. Ind. : 77 (1892),synonym,wfo-0001252898,2022-04-16,2026-12-11
+modify,wfo-0001107264,Ctenitis eatonii,(Baker) Ching,species,wfo-4000009957,valid,Bull. Fan Mem. Inst. Biol. Bot. 8: 291 (1938),accepted,NA,2022-04-16,2026-12-11
+modify,wfo-1200136753,Nephrodium eatonii var. formosanum,Harr.,variety,NA,valid,"J. Linn. Soc., Bot. 16: 27 (1877)",synonym,wfo-0001107264,2026-11-10,2026-12-11
+modify,wfo-0001232315,Nephrodium decurrenti-alatum,(Hook.) Diels,species,NA,NA,Nat. Pflanzenfam. 1 [4]. 171 (1899),synonym,wfo-1000068124,2022-04-16,2026-12-11
+modify,wfo-0000143749,Nephrodium decorum,(Domin) W.W.Watts,species,NA,NA,Proc. Linn. Soc. New South Wales 41: 380 (1916),synonym,wfo-1000025438,2022-04-16,2026-12-11
+modify,wfo-1200136735,Nephrodium catopteron var. glabrum,Hook.,variety,NA,valid,Sp. Fil. 4: 137 (1862),synonym,wfo-0001425772,2026-11-10,2026-12-11
+modify,wfo-0001394987,Nephrodium cicutarium var. dubia,Clarke & Baker,variety,NA,NA,"J. Linn. Soc., Bot. 24: 417. 1888",synonym,wfo-0001275622,2022-04-16,2026-12-11
+modify,wfo-0000143705,Nephrodium caespitosa,Diels,species,NA,NA,Nat. Pflanzenfam. 1(4): 172 (1899),synonym,wfo-0001344188,2022-04-16,2026-12-11
+modify,wfo-0000143690,Nephrodium benoitianum,(Gaudich.) C.Presl,species,NA,NA,Tent. Pterid. 81. 1836 (1836),synonym,wfo-0000152930,2022-04-16,2026-12-11
+modify,wfo-0001247351,Nephrodium basilaris,C.Presl,species,NA,NA,Epim. Bot. 1849,synonym,wfo-0001231182,2022-04-16,2026-12-11
+modify,wfo-0001116480,Nephrodium banksiaefolium,C.Presl,species,NA,NA,Reliq. Haenk. 1: 34 (1825),synonym,wfo-0001116481,2022-04-16,2026-12-11
 modify,wfo-0001120392,Lastrea aspidioides,(Willd.) Vareschi,species,NA,NA,NA,synonym,wfo-0000151444,2022-04-16,2026-12-09
 modify,wfo-0000152029,Lastrea arborea,(Brause) Vareschi,species,NA,NA,NA,synonym,wfo-0001344228,2022-04-16,2026-12-09
 drop,wfo-0001107304,Dryopteris goldieana,(Hook. ex Goldie) A.Gray,species,NA,valid,Manual (Gray) 631. 1848,synonym,wfo-1000067277,2022-04-16,2026-10-25

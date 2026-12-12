@@ -1,4 +1,32 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-1200149558,Nephrodium filix-mas lus. crenatum,taxonomicStatus,unchecked,synonym
+wfo-1200149558,Nephrodium filix-mas lus. crenatum,acceptedNameUsageID,NA,wfo-0001425773
+wfo-1200149562,Nephrodium filix-mas lus. affine,taxonomicStatus,unchecked,synonym
+wfo-1200149562,Nephrodium filix-mas lus. affine,acceptedNameUsageID,NA,wfo-0001407500
+wfo-0000143774,Nephrodium evolutum,taxonomicStatus,unchecked,synonym
+wfo-0000143774,Nephrodium evolutum,acceptedNameUsageID,NA,wfo-0001252898
+wfo-0001107264,Ctenitis eatonii,scientificNameAuthorship,(Bak.Hook. & Baker) Ching,(Baker) Ching
+wfo-1200136753,Nephrodium eatonii var. formosanum,taxonomicStatus,unchecked,synonym
+wfo-1200136753,Nephrodium eatonii var. formosanum,acceptedNameUsageID,NA,wfo-0001107264
+wfo-0001232315,Nephrodium decurrenti-alatum,taxonomicStatus,unchecked,synonym
+wfo-0001232315,Nephrodium decurrenti-alatum,acceptedNameUsageID,NA,wfo-1000068124
+wfo-0000143749,Nephrodium decorum,taxonomicStatus,unchecked,synonym
+wfo-0000143749,Nephrodium decorum,acceptedNameUsageID,NA,wfo-1000025438
+wfo-1200136735,Nephrodium catopteron var. glabrum,taxonomicStatus,unchecked,synonym
+wfo-1200136735,Nephrodium catopteron var. glabrum,acceptedNameUsageID,NA,wfo-0001425772
+wfo-0001394987,Nephrodium cicutarium var. dubia,taxonomicStatus,unchecked,synonym
+wfo-0001394987,Nephrodium cicutarium var. dubia,acceptedNameUsageID,NA,wfo-0001275622
+wfo-0000143705,Nephrodium caespitosa,taxonomicStatus,unchecked,synonym
+wfo-0000143705,Nephrodium caespitosa,acceptedNameUsageID,NA,wfo-0001344188
+wfo-0000143690,Nephrodium benoitianum,taxonomicStatus,unchecked,synonym
+wfo-0000143690,Nephrodium benoitianum,acceptedNameUsageID,NA,wfo-0000152930
+wfo-0001247351,Nephrodium basilaris,taxonomicStatus,unchecked,synonym
+wfo-0001247351,Nephrodium basilaris,acceptedNameUsageID,NA,wfo-0001231182
+wfo-0001116480,Nephrodium banksiaefolium,taxonomicStatus,unchecked,synonym
+wfo-0001116480,Nephrodium banksiaefolium,acceptedNameUsageID,NA,wfo-0001116481
+wfo-0000732610,Isoloma seemannii,(record),absent,synonym (Hook.) Benth. & Hook.f.
+wfo-0001234902,Isoloma bogotense var. giganteum,(record),absent,synonym (Planch.) Voss
+wfo-0001234918,Isoloma bogotense var. hansteinii,(record),absent,synonym (Ortgies) Voss
 wfo-0001215065,Mertensia paniculata,(record),absent,accepted (Aiton) G.Don
 wfo-0001120392,Lastrea aspidioides,taxonomicStatus,unchecked,synonym
 wfo-0001120392,Lastrea aspidioides,acceptedNameUsageID,NA,wfo-0000151444
