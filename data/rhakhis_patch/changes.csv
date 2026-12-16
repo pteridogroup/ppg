@@ -1,4 +1,79 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-0001125781,Pleopeltis hemionitidea,scientificNameAuthorship,T.Moore,(C.Presl) T.Moore
+wfo-0001125781,Pleopeltis hemionitidea,nomenclaturalStatus,NA,valid
+wfo-0001125781,Pleopeltis hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-0001260545,Microsorum hemionitideum,scientificNameAuthorship,Copel.,(C.Presl) Copel.
+wfo-0001260545,Microsorum hemionitideum,nomenclaturalStatus,NA,valid
+wfo-0001260545,Microsorum hemionitideum,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-0000148648,Microsorum ensato-sessilifrons,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-0001361607,Leptochilus decurrens subsp. hemionitideus,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-0001117223,Colysis hemionitidea,nomenclaturalStatus,NA,valid
+wfo-0001117223,Colysis hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-1000074234,Colysis hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-0000145949,Gymnogramma plantaginea,nomenclaturalStatus,NA,valid
+wfo-0000145949,Gymnogramma plantaginea,taxonomicStatus,unchecked,synonym
+wfo-0000145949,Gymnogramma plantaginea,acceptedNameUsageID,NA,wfo-1000095726
+wfo-0001260546,Leptochilus hemionitideus,parentNameUsageID,wfo-4000021236,NA
+wfo-0001260546,Leptochilus hemionitideus,taxonomicStatus,accepted,synonym
+wfo-0001260546,Leptochilus hemionitideus,acceptedNameUsageID,NA,wfo-1000095726
+wfo-0001126810,Polypodium ensato-sessilifrons,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-0001245586,Selliguea hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-1000071695,Polypodium hemionitideum,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-0001247910,Drynaria hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
+wfo-1200129858,Leptochilus plantagineus subsp. decurrens,taxonomicStatus,unchecked,synonym
+wfo-1200129858,Leptochilus plantagineus subsp. decurrens,acceptedNameUsageID,NA,wfo-0001115283
+wfo-1000095726,Leptochilus plantagineus,parentNameUsageID,NA,wfo-4000021236
+wfo-1000095726,Leptochilus plantagineus,taxonomicStatus,unchecked,accepted
+wfo-1000087996,Pleopeltis × haitiensis,scientificNameAuthorship,(Urb.) Z.H.Feng,Z.H.Feng
+wfo-1000089034,Cystopteris pertusionensis,nomenclaturalStatus,NA,valid
+wfo-1000088997,Cystopteris heptaploidea,nomenclaturalStatus,NA,valid
+wfo-0001399847,Cystopteris bulbifera var. flagelliformis,taxonomicStatus,unchecked,synonym
+wfo-0001399847,Cystopteris bulbifera var. flagelliformis,acceptedNameUsageID,NA,wfo-0001109558
+wfo-1000089033,Cystopteris axalpensis,nomenclaturalStatus,NA,valid
+wfo-0000151115,Pteris rangiferina,scientificNameAuthorship,Pr.; Miq.,C.Presl ex Miq.
+wfo-1200149954,Lygodium palmatum subsp. palmatum,(record),absent,accepted NA
+wfo-0001277285,Selaginella diminutifolia,acceptedNameUsageID,wfo-0001119245,wfo-0001119246
+wfo-0001328154,Lycopodioides brachycladum,scientificNameAuthorship,Kuntze,(Baker) Kuntze
+wfo-0001328154,Lycopodioides brachycladum,acceptedNameUsageID,wfo-0001119245,wfo-0001119246
+wfo-1000068809,Lycopodioides brachyclada,nomenclaturalStatus,NA,valid
+wfo-1000068809,Lycopodioides brachyclada,acceptedNameUsageID,wfo-0001119245,wfo-0001119246
+wfo-0001119246,Selaginella brachyclada,parentNameUsageID,NA,wfo-4000034966
+wfo-0001119246,Selaginella brachyclada,nomenclaturalStatus,NA,valid
+wfo-0001119246,Selaginella brachyclada,taxonomicStatus,synonym,accepted
+wfo-0001119246,Selaginella brachyclada,acceptedNameUsageID,wfo-0001119245,NA
+wfo-1000068921,Lycopodioides rhodostachya,nomenclaturalStatus,NA,valid
+wfo-0001328251,Lycopodioides rhodostachyum,scientificNameAuthorship,Kuntze,(Baker) Kuntze
+wfo-1200101627,Selaginella flabellata var. latifrons,parentNameUsageID,wfo-0001109646,NA
+wfo-1200101627,Selaginella flabellata var. latifrons,taxonomicStatus,accepted,synonym
+wfo-1200101627,Selaginella flabellata var. latifrons,acceptedNameUsageID,NA,wfo-1000090773
+wfo-0001421976,Selaginella gracillima,scientificNameAuthorship,(Kuntze) Alston,(Kunze) Alston
+wfo-0001421976,Selaginella gracillima,parentNameUsageID,wfo-4000034966,NA
+wfo-0001421976,Selaginella gracillima,nomenclaturalStatus,valid,NA
+wfo-0001421976,Selaginella gracillima,taxonomicStatus,accepted,synonym
+wfo-0001421976,Selaginella gracillima,acceptedNameUsageID,NA,wfo-1000072222
+wfo-1000070084,Selaginella cumingiana,parentNameUsageID,wfo-4000034966,NA
+wfo-1000070084,Selaginella cumingiana,nomenclaturalStatus,valid,invalid
+wfo-1000070084,Selaginella cumingiana,taxonomicStatus,accepted,synonym
+wfo-1000070084,Selaginella cumingiana,acceptedNameUsageID,NA,wfo-0001127696
+wfo-0001231592,Selaginella hombronii,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
+wfo-0001231609,Selaginella moseleyi,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
+wfo-1000040079,Selaginella vidalii,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
+wfo-1000069583,Selaginella lagunensis,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
+wfo-1200104720,Selaginella philippsiana var. longiciliata,scientificName,Selaginella philippsiana var. longiciliata,Selaginella philippina var. longiciliata
+wfo-1200104720,Selaginella philippsiana var. longiciliata,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
+wfo-1000069652,Selaginella polyblepharis,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
+wfo-0001128621,Selaginella conferta,parentNameUsageID,wfo-4000034966,NA
+wfo-0001128621,Selaginella conferta,nomenclaturalStatus,valid,NA
+wfo-0001128621,Selaginella conferta,taxonomicStatus,accepted,synonym
+wfo-0001128621,Selaginella conferta,acceptedNameUsageID,NA,wfo-1000072208
+wfo-1000062731,Hypopterygiopsis busuensis,taxonomicStatus,unchecked,synonym
+wfo-1000062731,Hypopterygiopsis busuensis,acceptedNameUsageID,NA,wfo-1000064194
+wfo-1200096971,Selaginella darmandvillei var. busuensis,taxonomicStatus,unchecked,synonym
+wfo-1200096971,Selaginella darmandvillei var. busuensis,acceptedNameUsageID,NA,wfo-1000064194
+wfo-0001268836,Selaginella bradeorum,parentNameUsageID,wfo-4000034966,NA
+wfo-0001268836,Selaginella bradeorum,nomenclaturalStatus,valid,invalid
+wfo-0001268836,Selaginella bradeorum,taxonomicStatus,accepted,synonym
+wfo-0001268836,Selaginella bradeorum,acceptedNameUsageID,NA,wfo-0001119515
 wfo-0000593587,Celtis lactea,(record),absent,unchecked Sim
 wfo-1200149558,Nephrodium filix-mas lus. crenatum,taxonomicStatus,unchecked,synonym
 wfo-1200149558,Nephrodium filix-mas lus. crenatum,acceptedNameUsageID,NA,wfo-0001425773
