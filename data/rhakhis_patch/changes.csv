@@ -1,4 +1,25 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-1000090896,Vietiglossa banaensis,(record),absent,"synonym (C.Chr.) Li Bing Zhang, Liang Zhang & N.T.Lu"
+wfo-1000097528,Pteris caudatipinna,(record),absent,accepted Y.S.Chao
+wfo-0001115871,Polypodium banaense,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
+wfo-0001255342,Phymatodes banaensis,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
+wfo-0001255341,Paragramma banaensis,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
+wfo-0001115870,Crypsinus banaensis,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
+wfo-1000097527,Selliguea banaensis,(record),absent,accepted (C.Chr.) B.Y.Sun & I.C.Hwang
+wfo-0000145761,Didymoglossum pumilum,nomenclaturalStatus,NA,valid
+wfo-1000080939,Asplenium latipinnulum,parentNameUsageID,NA,wfo-4000003342
+wfo-1000080939,Asplenium latipinnulum,taxonomicStatus,unchecked,accepted
+wfo-1000096906,Polystichum multispinulosum,parentNameUsageID,NA,wfo-4000030832
+wfo-1000096906,Polystichum multispinulosum,taxonomicStatus,unchecked,accepted
+wfo-0001224979,Didymoglossum alatum,taxonomicStatus,unchecked,synonym
+wfo-0001224979,Didymoglossum alatum,acceptedNameUsageID,NA,wfo-0000146720
+wfo-0001114001,Hemiphlebium kraussii,taxonomicStatus,unchecked,synonym
+wfo-0001114001,Hemiphlebium kraussii,acceptedNameUsageID,NA,wfo-0001114000
+wfo-1000068635,Hymneophyllum halconense,(record),present,deprecated: dropped
+wfo-0000145906,Hymenophyllum halconeuse,scientificName,Hymenophyllum halconeuse,Hymenophyllum halconense
+wfo-0000145906,Hymenophyllum halconeuse,nomenclaturalStatus,NA,valid
+wfo-0000145906,Hymenophyllum halconeuse,taxonomicStatus,unchecked,synonym
+wfo-0000145906,Hymenophyllum halconeuse,acceptedNameUsageID,NA,wfo-0000145985
 wfo-0001386250,Doodia caudata var. typica,(record),absent,synonym Regel
 wfo-0001372081,Hymenophyllum cuneatum var. typicum,nomenclaturalStatus,NA,invalid
 wfo-0001372081,Hymenophyllum cuneatum var. typicum,taxonomicStatus,unchecked,synonym

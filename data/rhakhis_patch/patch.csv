@@ -1,4 +1,18 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+add,wfo-1000090896,Vietiglossa banaensis,"(C.Chr.) Li Bing Zhang, Liang Zhang & N.T.Lu",species,NA,valid,J. Syst. Evol. 64[early view]: [21 of 23] (2026),synonym,wfo-1000097527,2026-12-17,2026-12-17
+add,wfo-1000097528,Pteris caudatipinna,Y.S.Chao,species,wfo-4000031909,valid,Taiwania 71(4): 706 (2026),accepted,NA,2026-12-17,2026-12-17
+modify,wfo-0001115871,Polypodium banaense,C.Chr.,species,NA,valid,Bull. Mus. Natl. Hist. Nat. II(6): 105 (1934),synonym,wfo-1000097527,2022-04-16,2026-12-17
+modify,wfo-0001255342,Phymatodes banaensis,(C.Chr.) C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Paris) 8: 190 (1939),synonym,wfo-1000097527,2022-04-16,2026-12-17
+modify,wfo-0001255341,Paragramma banaensis,(C.Chr.) Ching,species,NA,valid,Sunyatsenia 5: 258 (1940),synonym,wfo-1000097527,2022-04-16,2026-12-17
+modify,wfo-0001115870,Crypsinus banaensis,(C.Chr.) Hett.,species,NA,NA,Fern Gaz. 13(1): 43 (1985),synonym,wfo-1000097527,2022-04-16,2026-12-17
+add,wfo-1000097527,Selliguea banaensis,(C.Chr.) B.Y.Sun & I.C.Hwang,species,wfo-4000035000,valid,Biodiversity of Cambodia: Lycophytes and Ferns: 175 (2014),accepted,NA,2026-12-17,2026-12-17
+modify,wfo-0000145761,Didymoglossum pumilum,Hassk.,species,NA,valid,Obs. Bot. Fil. 2: 14. 1857,unchecked,NA,2022-04-16,2026-12-17
+modify,wfo-1000080939,Asplenium latipinnulum,H.Ding & K.W.Xu,species,wfo-4000003342,valid,Phytotaxa 698(2): 137 (2025),accepted,NA,2025-05-01,2026-12-17
+modify,wfo-1000096906,Polystichum multispinulosum,"Li Bing Zhang, M.Q.Han & Yan Liu",species,wfo-4000030832,valid,Phytotaxa 280(3): 209 (2016),accepted,NA,2026-12-02,2026-12-17
+modify,wfo-0001224979,Didymoglossum alatum,(Sm.) Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6(3): 331 (1827),synonym,wfo-0000146720,2022-04-16,2026-12-17
+modify,wfo-0001114001,Hemiphlebium kraussii,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. : 46 (1875),synonym,wfo-0001114000,2022-04-16,2026-12-17
+drop,wfo-1000068635,Hymneophyllum halconense,Copel.,species,NA,NA,"Philipp. J. Sci., C, 2: 144 (1907)",synonym,wfo-0000145985,2024-08-13,2024-12-16
+modify,wfo-0000145906,Hymenophyllum halconense,Copel.,species,NA,valid,"Philipp. J. Sci., C 2: 144 (1907)",synonym,wfo-0000145985,2022-04-16,2026-12-17
 add,wfo-0001386250,Doodia caudata var. typica,Regel,variety,NA,invalid,Index Seminum [St.Petersburg (Petropolitanus)] 75 (1867),synonym,wfo-0001119874,2026-12-17,2026-12-17
 modify,wfo-0001372081,Hymenophyllum cuneatum var. typicum,C.Chr. & Skottsb.,variety,NA,invalid,"Nat. Hist. Juan Fernandez 2: 8, fig. 3 (1920)",synonym,wfo-0001111463,2022-04-16,2026-12-17
 modify,wfo-0000139834,Cyathea balakrishnanii,R.D.Dixit & A.K.Tripathi,species,NA,valid,Bull. Bot. Surv. India 26(3-4): 170 (1986),synonym,wfo-1200009156,2022-04-16,2026-12-17

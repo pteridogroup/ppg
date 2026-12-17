@@ -6306,7 +6306,7 @@ wfo-0000145757,Didymoglossum myrioneuron,(Lindm.) Copel.,species,NA,NA,Philipp. 
 wfo-0000145758,Didymoglossum obscurum,Hassk.,species,NA,NA,Acta Soc. Regiae Sci. Indo-Neerl. 2: 22 (1857),synonym,wfo-0001042407,2022-04-16,2025-03-19
 wfo-0000145759,Didymoglossum pabstianum,(Müll.Berol.) Bosch,species,NA,NA,Ned. Kruidk. Arch. 4(4): 380 (1859),synonym,wfo-0001112259,2022-04-16,2025-05-22
 wfo-0000145760,Didymoglossum pinnatinervum,(Jenman) Pic.Serm.,species,NA,NA,Webbia 28(2): 469. 1973,synonym,wfo-1000067260,2022-04-16,2026-07-15
-wfo-0000145761,Didymoglossum pumilum,Hassk.,species,NA,NA,Obs. Bot. Fil. 2: 14. 1857,unchecked,NA,2022-04-16,2024-06-04
+wfo-0000145761,Didymoglossum pumilum,Hassk.,species,NA,valid,Obs. Bot. Fil. 2: 14. 1857,unchecked,NA,2022-04-16,2026-12-17
 wfo-0000145762,Gymnogramma massonii,Loud.,species,NA,NA,Linnaea 23(2): 255 (1850),synonym,wfo-0001107385,2022-04-16,2025-03-19
 wfo-0000145763,Didymoglossum rhipidophyllum,(Sloss.) Pic.Serm.,species,wfo-4100006931,valid,Webbia 28(2): 469 (1973),accepted,NA,2022-04-16,2026-10-23
 wfo-0000145764,Gymnogramma massonii,Loud. & Kunze,species,NA,NA,1850,unchecked,NA,2022-04-16,2024-06-04
@@ -6449,7 +6449,7 @@ wfo-0000145902,Hymenophyllum grandis,Lellinger,species,NA,NA,Proc. Biol. Soc. Wa
 wfo-0000145903,Hymenophyllum gunnii,Bosch ex Baker,species,NA,NA,"Syn. Fil. (Hooker & Baker), ed. 2. 463 (1874)",synonym,wfo-0001109729,2022-04-16,2025-03-19
 wfo-0000145904,Hymenophyllum gunnii,Hook. & Baker,species,NA,NA,Synopsis Filicum ed. 2 1874,unchecked,NA,2022-04-16,2024-06-04
 wfo-0000145905,Hymenophyllum haematochroum,Mett.,species,NA,NA,Nat. Pflanzenfam. [Engler & Prantl] 1(4): 110 (1899),synonym,wfo-0001124423,2022-04-16,2025-03-19
-wfo-0000145906,Hymenophyllum halconeuse,Copel.,species,NA,NA,"Philipp. J. Sci., C 2: 144 (1907)",unchecked,NA,2022-04-16,2024-06-04
+wfo-0000145906,Hymenophyllum halconense,Copel.,species,NA,valid,"Philipp. J. Sci., C 2: 144 (1907)",synonym,wfo-0000145985,2022-04-16,2026-12-17
 wfo-0000145907,Hymenophyllum hallierii,Rosenst.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg, ser. 2, 2: 23 (1911)",synonym,wfo-0001117555,2022-04-16,2025-12-15
 wfo-0000145908,Hymenophyllum herterianum,Brause,species,NA,valid,Bot. Jahrb. Syst. 56(1): 43 (1920),synonym,wfo-0001126774,2022-04-16,2024-12-16
 wfo-0000145909,Hymenophyllum hieronymi,(Brause) C.Chr.,species,wfo-3500001571,valid,"Index Filic., Suppl. Tert. 114 (1934)",accepted,NA,2022-04-16,2026-10-23
@@ -25598,7 +25598,7 @@ wfo-0001113997,Trichomanes curtii,Rosenst.,species,NA,valid,Repert. Spec. Nov. R
 wfo-0001113998,Didymoglossum curtii,(Rosenst.) Pic.Serm.,species,wfo-4100006931,valid,Webbia 28(2): 469 (1973),accepted,NA,2022-04-16,2026-10-23
 wfo-0001113999,Trichomanes godmanii,Hook. ex Baker,species,NA,valid,"J. Linn. Soc., Bot. 9: 337, t.8, f A (1866)",synonym,wfo-0001280793,2022-04-16,2025-03-19
 wfo-0001114000,Didymoglossum krausii,(Hook. & Grev.) C.Presl,species,wfo-4100006931,valid,Hymenophyllaceae [Presl] 23 (1843),accepted,NA,2022-04-16,2026-10-23
-wfo-0001114001,Hemiphlebium kraussii,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. : 46 (1875),unchecked,NA,2022-04-16,2024-11-05
+wfo-0001114001,Hemiphlebium kraussii,Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. : 46 (1875),synonym,wfo-0001114000,2022-04-16,2026-12-17
 wfo-0001114002,Hemiphlebium membranaceum,(L.) Prantl,species,NA,NA,Unters. Morph. Gefasskrypt. 1: 46 (1875),synonym,wfo-0001112274,2022-04-16,2024-12-16
 wfo-0001114003,Lecanolepis membranacea,(L.) Pic.Serm.,species,NA,NA,Webbia 28(2): 449 (1973),synonym,wfo-0001112274,2022-04-16,2024-12-16
 wfo-0001114004,Trichomanes schaffneri,Schltdl.,species,NA,NA,Linnaea 26(3): 368 (1854),synonym,wfo-0001114005,2022-04-16,2025-03-19
@@ -27448,8 +27448,8 @@ wfo-0001115866,Ophioglossum azoricum,C.Presl,species,wfo-4000026939,valid,Suppl.
 wfo-0001115867,Tmesipteris oblongifolia,A.F.Braithw.,species,wfo-4000038502,valid,Fern Gaz. 13(2): 93 (1986),accepted,NA,2022-04-16,2024-12-16
 wfo-0001115868,Tmesipteris vanuatensis,A.F.Braithw.,species,wfo-4000038502,valid,Fern Gaz. 13(2): 94 (1986),accepted,NA,2022-04-16,2024-12-16
 wfo-0001115869,Nistarika bahupunctika,"B.K.Nayar, Madhus. & Molly",species,NA,NA,Fern Gaz. 13(1): 33 (-42) (1985),synonym,wfo-0001118609,2022-04-16,2024-12-16
-wfo-0001115870,Crypsinus banaensis,(C.Chr.) Hett.,species,NA,NA,Fern Gaz. 13(1): 43 (1985),synonym,wfo-0001035158,2022-04-16,2024-12-16
-wfo-0001115871,Polypodium banaense,C.Chr.,species,NA,valid,Bull. Mus. Natl. Hist. Nat. II(6): 105 (1934),synonym,wfo-0001035158,2022-04-16,2025-03-19
+wfo-0001115870,Crypsinus banaensis,(C.Chr.) Hett.,species,NA,NA,Fern Gaz. 13(1): 43 (1985),synonym,wfo-1000097527,2022-04-16,2026-12-17
+wfo-0001115871,Polypodium banaense,C.Chr.,species,NA,valid,Bull. Mus. Natl. Hist. Nat. II(6): 105 (1934),synonym,wfo-1000097527,2022-04-16,2026-12-17
 wfo-0001115872,Asplenium punjabense,"Bir, Fraser-Jenk. & Lovis",species,wfo-4000003342,valid,Fern Gaz. 13(1): 55 (1985),accepted,NA,2022-04-16,2024-12-16
 wfo-0001115873,Asplenium capense,"(Kunze) Bir, Fraser-Jenk. & Lovis",species,wfo-4000003342,valid,Fern Gaz. 13(1): 61 (1985),accepted,NA,2022-04-16,2024-12-16
 wfo-0001115874,Asplenium phillipsianum,"(Kümmerle) Bir, Fraser-Jenk. & Lovis",species,wfo-4000003342,valid,Fern Gaz. 13(1): 62 (1985),accepted,NA,2022-04-16,2024-12-16
@@ -41362,7 +41362,7 @@ wfo-0001224975,Humata polypodioides,Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6
 wfo-0001224976,Dicksonia polypodioides,Sw.,species,NA,NA,J. Bot. (Schrader) 1800(2) (1801),synonym,wfo-0001107361,2022-04-16,2025-03-19
 wfo-0001224977,Trichomanes thuioides,Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6(3): 328 (1827),synonym,wfo-1000025305,2022-04-16,2024-12-16
 wfo-0001224978,Trichomanes myriophyllum,Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6(3): 329 (1827),synonym,wfo-0001279710,2022-04-16,2024-12-16
-wfo-0001224979,Didymoglossum alatum,(Sm.) Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6(3): 331 (1827),unchecked,NA,2022-04-16,2025-05-22
+wfo-0001224979,Didymoglossum alatum,(Sm.) Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6(3): 331 (1827),synonym,wfo-0000146720,2022-04-16,2026-12-17
 wfo-0001224981,Didymoglossum magellanicum,Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6(3): 331 (1827),synonym,wfo-0001111486,2022-04-16,2024-12-16
 wfo-0001224982,Trichomanes aeruginosum,Poir.,species,NA,NA,Encycl. [J. Lamarck & al.] 8: 76 (1808),synonym,wfo-0001042015,2022-04-16,2025-03-19
 wfo-0001224983,Hymenophyllum arbuscula,Desv.,species,NA,NA,Mém. Soc. Linn. Paris 6(3): 332 (1827),synonym,wfo-0001108937,2022-04-16,2024-12-16
@@ -46838,8 +46838,8 @@ wfo-0001255330,Alsophila caudata,J.Sm.,species,NA,invalid,J. Bot. (Hooker) 3: 41
 wfo-0001255331,Cyathea caudata,(J.Sm.) Copel.,species,NA,NA,Philipp. J. Sci. 1(Suppl. 2): 144 (1906),synonym,wfo-0000139749,2022-04-16,2024-12-16
 wfo-0001255332,Hemitelia manilensis,C.Presl,species,NA,NA,Abh. Königl. Böhm. Ges. Wiss. V(5): 351 (1848),synonym,wfo-0000139749,2022-04-16,2025-03-19
 wfo-0001255333,Amphicosmia manilensis,(C.Presl) T.Moore,species,NA,NA,Index Fil. (T.Moore) 61 (1857),synonym,wfo-0000139749,2022-04-16,2026-10-23
-wfo-0001255341,Paragramma banaensis,(C.Chr.) Ching,species,NA,valid,Sunyatsenia 5: 258 (1940),synonym,wfo-0001035158,2022-04-16,2025-03-19
-wfo-0001255342,Phymatodes banaensis,(C.Chr.) C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Paris) 8: 190 (1939),synonym,wfo-0001035158,2022-04-16,2025-03-19
+wfo-0001255341,Paragramma banaensis,(C.Chr.) Ching,species,NA,valid,Sunyatsenia 5: 258 (1940),synonym,wfo-1000097527,2022-04-16,2026-12-17
+wfo-0001255342,Phymatodes banaensis,(C.Chr.) C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Paris) 8: 190 (1939),synonym,wfo-1000097527,2022-04-16,2026-12-17
 wfo-0001255343,Angiopteris repandula,de Vriese,species,NA,NA,"Monogr. Marattiac. 30, t.3, f.4; t.4, f.4 (1853)",synonym,wfo-0000147217,2022-04-16,2025-03-19
 wfo-0001255344,Loxogramme scolopendria,(Bory) Presley,species,wfo-4000022340,valid,NA,accepted,NA,2022-04-16,2022-04-18
 wfo-0001255361,Lepisorus subrostratus,(C.Chr.) C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Paris) 8: 187 (1939),synonym,wfo-1200009178,2022-04-16,2024-12-16
@@ -69246,7 +69246,6 @@ wfo-1200103405,Hymenophyllum tunbridgense var. wilsonii,(Hook.) Sadeb.,variety,N
 wfo-1200103406,Hymenophyllum tunbrigense var. cupressiforme,(Labill.) Hook.f.,variety,NA,NA,"Bot. Antarct. Voy. II (Fl. Nov.-Zel.), 1: 11 (1852)",synonym,wfo-0001286819,2024-08-13,2024-12-16
 wfo-1000068634,Hymenophyllum viride,Rosenst. ex Copel.,species,NA,valid,Philipp. J. Sci.64: 59 (1937),synonym,wfo-0001124409,2024-08-13,2026-08-05
 wfo-1200103407,Hymenophyllum walleri var. orbiculatum,Watts,variety,NA,NA,(1915),synonym,wfo-0000157989,2024-08-13,2024-12-16
-wfo-1000068635,Hymneophyllum halconense,Copel.,species,NA,NA,"Philipp. J. Sci., C, 2: 144 (1907)",synonym,wfo-0000145985,2024-08-13,2024-12-16
 wfo-1000068636,Hypodematium acutidentatum,Ching,species,NA,NA,"(1976), nom. nud.",synonym,wfo-0001127289,2024-08-13,2024-12-16
 wfo-1000068637,Hypodematium chinense,Ching,species,NA,NA,"(1976), nom. nud.",synonym,wfo-0001127289,2024-08-13,2024-12-16
 wfo-1200103408,Hypodematium crenatum subsp. fauriei,(Kodama) K.Iwats.,subspecies,NA,valid,Acta Phytotax. Geobot. 21: 52 (1964),synonym,wfo-1000027439,2024-08-13,2026-10-02
@@ -77283,7 +77282,7 @@ wfo-1000080872,Physematium hieronymi,Ponce & Arana,species,NA,valid,Willdenowia 
 wfo-1000080873,Physematium peruvianum,(Hook.) Ponce & Arana,species,NA,valid,Willdenowia 55(1): 36 (2025),synonym,wfo-0001128693,2025-05-01,2026-11-17
 wfo-1000080874,Physematium jujuiense,(Copel.) Ponce & Arana,species,NA,valid,Willdenowia 55(1): 38 (2025),synonym,wfo-0001223803,2025-05-01,2026-11-17
 wfo-1000080875,Physematium pallidum,(Copel.) Ponce & Arana,species,NA,valid,Willdenowia 55(1): 45 (2025),synonym,wfo-0001223804,2025-05-01,2026-11-17
-wfo-1000080939,Asplenium latipinnulum,H.Ding & K.W.Xu,species,NA,valid,Phytotaxa 698(2): 137 (2025),unchecked,NA,2025-05-01,2025-05-06
+wfo-1000080939,Asplenium latipinnulum,H.Ding & K.W.Xu,species,wfo-4000003342,valid,Phytotaxa 698(2): 137 (2025),accepted,NA,2025-05-01,2026-12-17
 wfo-1200112561,Asplenium filix-femina var. dentatum,Döll,variety,NA,valid,Rhein. Fl. 12 (1843),synonym,wfo-0001107233,2025-05-01,2026-10-25
 wfo-1200112562,Asplenium filix-femina var. multidentatum,Döll,variety,NA,valid,Rhein. Fl. 12 (1843),synonym,wfo-0001107233,2025-05-01,2026-10-25
 wfo-1200112586,Alsophila dealbata,(G.Forst.) Corda,species,wfo-4000001400,valid,"Vers. Fl. Vorwelt 2(7-8, App.): XXIX (1838)",accepted,NA,2025-05-01,2026-09-21
@@ -78150,7 +78149,7 @@ wfo-1000096901,Polystichum gracillimum,Li Bing Zhang & H.He,species,NA,valid,Phy
 wfo-1000096902,Polystichum luodianense,Li Bing Zhang & H.He,species,NA,valid,Phytotaxa 785(1): 58 (2026),unchecked,NA,2026-12-02,2026-12-03
 wfo-1000096904,Polystichum paraweimingii,Li Bing Zhang & H.He,species,NA,valid,Phytotaxa 785(1): 62 (2026),unchecked,NA,2026-12-02,2026-12-03
 wfo-1000096905,Polystichum wangyui,Li Bing Zhang & H.He,species,NA,valid,Phytotaxa 785(1): 64 (2026),unchecked,NA,2026-12-02,2026-12-03
-wfo-1000096906,Polystichum multispinulosum,"Li Bing Zhang, M.Q.Han & Yan Liu",species,NA,valid,Phytotaxa 280(3): 209 (2016),unchecked,NA,2026-12-02,2026-12-03
+wfo-1000096906,Polystichum multispinulosum,"Li Bing Zhang, M.Q.Han & Yan Liu",species,wfo-4000030832,valid,Phytotaxa 280(3): 209 (2016),accepted,NA,2026-12-02,2026-12-17
 wfo-1000096907,Polystichum arcuatum,"Li Bing Zhang, M.Q.Han & Yan Liu",species,NA,valid,Phytotaxa 280(3): 203 (2016),unchecked,NA,2026-12-02,2026-12-03
 wfo-1000096908,Polystichum crassirachis,"Li Bing Zhang, M.Q.Han & Yan Liu",species,NA,valid,Phytotaxa 280(3): 204 (2016),unchecked,NA,2026-12-02,2026-12-03
 wfo-1000096909,Polystichum membranifolium,"Li Bing Zhang, M.Q.Han & Yan Liu",species,NA,valid,Phytotaxa 280(3): 208 (2016),unchecked,NA,2026-12-02,2026-12-03
@@ -78191,6 +78190,9 @@ wfo-1000097126,Leptochilus dulongjiangensis,"Liang Zhang, Y.Y.Tan & S.Yu Jin",sp
 wfo-1000097127,Leptochilus medogensis,Liang Zhang & Z.L.Liang,species,NA,valid,Phytotaxa 786(1): 133 (2026),unchecked,NA,2026-12-04,2026-12-04
 wfo-1000097128,Leptochilus parahemionitideus,"Liang Zhang, L.Lu Zhang & Q.Wei Zhang",species,NA,valid,Phytotaxa 786(1): 135 (2026),unchecked,NA,2026-12-04,2026-12-04
 wfo-1200149644,Selaginella vogelii unranked foliisvariegatis,Linden,unranked,NA,valid,Co. Continentale Hort. Cat. 1883: 18 (1883),unchecked,NA,2026-12-04,2026-12-04
+wfo-1000090896,Vietiglossa banaensis,"(C.Chr.) Li Bing Zhang, Liang Zhang & N.T.Lu",species,NA,valid,J. Syst. Evol. 64[early view]: [21 of 23] (2026),synonym,wfo-1000097527,2026-12-17,2026-12-17
+wfo-1000097528,Pteris caudatipinna,Y.S.Chao,species,wfo-4000031909,valid,Taiwania 71(4): 706 (2026),accepted,NA,2026-12-17,2026-12-17
+wfo-1000097527,Selliguea banaensis,(C.Chr.) B.Y.Sun & I.C.Hwang,species,wfo-4000035000,valid,Biodiversity of Cambodia: Lycophytes and Ferns: 175 (2014),accepted,NA,2026-12-17,2026-12-17
 wfo-0001386250,Doodia caudata var. typica,Regel,variety,NA,invalid,Index Seminum [St.Petersburg (Petropolitanus)] 75 (1867),synonym,wfo-0001119874,2026-12-17,2026-12-17
 wfo-4000000685,Adianthum,Manetti,genus,NA,NA,Linnaei Regn. Veget. 97 (	756),synonym,wfo-4000000695,2026-12-16,2026-12-16
 wfo-1200149954,Lygodium palmatum subsp. palmatum,NA,subspecies,wfo-0001109622,valid,NA,accepted,NA,2026-12-16,2026-12-16
