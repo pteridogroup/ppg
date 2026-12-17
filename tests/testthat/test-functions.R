@@ -21,9 +21,13 @@ make_raw <- function() {
     NA, NA, "Pub 8", "Unchecked", NA, "Other reason", "Polypodiophyta",
     "wfo-0000000009", "Aus bus", "Smith", "species",
     "wfo-0000000001", "Valid", "Pub 5", "Accepted", NA,
-    "Duplicate of wfo-0000000005", "Polypodiophyta"
+    "Duplicate of wfo-0000000005", "Polypodiophyta",
+    "wfo-0000000010", "Aus fus", "Brown", "species",
+    NA, NA, "Pub 10", "Unchecked", NA, NA, "Polypodiophyta"
   ) |>
     dplyr::mutate(
+      # Only the last record is deprecated
+      deprecated = c(rep(NA, 6), 1),
       created = as.Date("2022-04-16"), modified = as.Date("2026-11-27")
     )
 }
@@ -55,6 +59,22 @@ test_that("tidy_ppg() drops duplicates and ranks above class", {
   expect_false("wfo-0000000100" %in% res$taxonID) # kingdom
   # Other reasons not to process are kept
   expect_true("wfo-0000000008" %in% res$taxonID)
+})
+
+test_that("tidy_ppg() drops deprecated names", {
+  res <- tidy_ppg(make_raw())
+  expect_false("wfo-0000000010" %in% res$taxonID)
+  # Names that aren't deprecated (deprecated is NA) are kept
+  expect_true(all(
+    c("wfo-0000000001", "wfo-0000000005", "wfo-0000000007") %in% res$taxonID
+  ))
+})
+
+test_that("tidy_ppg() fails if the export has no deprecated column", {
+  expect_error(
+    tidy_ppg(dplyr::select(make_raw(), -deprecated)),
+    "no 'deprecated' column"
+  )
 })
 
 test_that("tidy_ppg() keeps the PPG columns, in order", {

@@ -111,20 +111,29 @@ check_self_accepted <- function(ppg) {
 
 #' Tidy Raw PPG Data (No Validation)
 #'
-#' Removes duplicates, selects the PPG columns and standardizes values. Does not
-#' check the result, so it also works on an export that has errors (used by
-#' the Rhakhis patch skill to rebuild the table the pipeline would see).
+#' Removes duplicates and deprecated names, selects the PPG columns and
+#' standardizes values. Fails if the export has no `deprecated` column. Does
+#' not otherwise check the result, so it also works on an export that has
+#' errors (used by the Rhakhis patch skill to rebuild the table the pipeline
+#' would see).
 #'
 #' @param ppg_raw A data frame containing raw PPG taxonomic data, typically
 #'   produced by load_ppg_from_wfo().
 #'
 #' @return A tidied data frame with the PPG (Darwin Core) columns.
 tidy_ppg <- function(ppg_raw) {
+  # Deprecated names must never reach ppg.csv: fail if the export stops
+  # flagging them rather than let them through
+  if (!"deprecated" %in% names(ppg_raw)) {
+    stop("The export has no 'deprecated' column; can't drop deprecated names")
+  }
   ppg_raw |>
     mutate(
       keep = case_when(
         # Exclude duplicates
         str_detect(doNotProcess_reason, "Duplicate") ~ FALSE,
+        # Exclude deprecated names
+        !is.na(deprecated) & deprecated == 1 ~ FALSE,
         .default = TRUE
       )
     ) |>

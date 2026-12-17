@@ -376,10 +376,8 @@ wfo-0000145688,Crepidomanes majorae,taxonomicStatus,accepted,synonym
 wfo-0000145688,Crepidomanes majorae,acceptedNameUsageID,NA,wfo-0000157949
 wfo-0000145719,Crepidopteris australiensis,scientificNameAuthorship,(Domin) Wakef.,(Domin) N.A.Wakef.
 wfo-0000145720,Crepidopteris draytonianum,scientificNameAuthorship,(Brack.) Degener & I.Deg.,(Brack.) O.Deg. & I.Deg.
-wfo-0000145712,Crepidomanes walleri,(record),present,deprecated: dropped
 wfo-0000157965,Didymoglossum brevipes,(record),present,deprecated: dropped
 wfo-0000145670,Crepidomanes brevipes,scientificNameAuthorship,(Presl) Copel.,(C.Presl) Copel.
-wfo-0000145666,Crepidomanes barnardianum,(record),present,deprecated: dropped
 wfo-0000145667,Crepidomanes barnardianum,scientificNameAuthorship,(Bailey) Tindale,(F.M.Bailey) Tindale
 wfo-0000145753,Didymoglossum minutulum,scientificNameAuthorship,C.Presl,(Gaudich.) C.Presl
 wfo-0000145724,Crepidopteris wildii,scientificNameAuthorship,(Bailey) Wakef.,(F.M.Bailey) N.A.Wakef.
@@ -392,11 +390,9 @@ wfo-0000145684,Crepidomanes humile,scientificNameAuthorship,(Forst.) K.Iwats.,(G
 wfo-0001110836,Asplenium erectum var. usambarense,parentNameUsageID,NA,wfo-0001108072
 wfo-0001110836,Asplenium erectum var. usambarense,taxonomicStatus,synonym,accepted
 wfo-0001110836,Asplenium erectum var. usambarense,acceptedNameUsageID,wfo-0001110836,NA
-wfo-0001413702,Chamaefilix lunulata var. erecta,(record),present,deprecated: dropped
 wfo-0001108072,Asplenium erectum,parentNameUsageID,NA,wfo-4000003342
 wfo-0001108072,Asplenium erectum,taxonomicStatus,synonym,accepted
 wfo-0001108072,Asplenium erectum,acceptedNameUsageID,wfo-0001108072,NA
-wfo-0001110003,Asplenium flaccidum,(record),present,deprecated: dropped
 wfo-0001360374,Hypolepis rugosula subsp. villosoviscida,parentNameUsageID,NA,wfo-0001111451
 wfo-0001360374,Hypolepis rugosula subsp. villosoviscida,taxonomicStatus,synonym,accepted
 wfo-0001360374,Hypolepis rugosula subsp. villosoviscida,acceptedNameUsageID,wfo-0001360374,NA

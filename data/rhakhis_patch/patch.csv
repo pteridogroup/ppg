@@ -254,10 +254,8 @@ modify,wfo-0001116538,Vandenboschia titibuensis,H.Itô,species,NA,NA,"J. Jap. Bo
 modify,wfo-0000145688,Crepidomanes majorae,(Watts) N.A.Wakef.,species,NA,valid,Vict. Naturalist 66: 59 (1949),synonym,wfo-0000157949,2022-04-16,2026-12-05
 modify,wfo-0000145719,Crepidopteris australiensis,(Domin) N.A.Wakef.,species,NA,NA,Vict. Naturalist 66: 59 (1949),synonym,wfo-0001125318,2022-04-16,2026-12-05
 modify,wfo-0000145720,Crepidopteris draytonianum,(Brack.) O.Deg. & I.Deg.,species,NA,NA,Fl. Hawaiiensis [Degener] 6: (fam. 10) (1962),synonym,wfo-0000145676,2022-04-16,2026-12-05
-drop,wfo-0000145712,Crepidomanes walleri,Tindale,species,NA,NA,Contributions from the New South Wales National Herbarium Flora Series 201 1963,unchecked,NA,2022-04-16,2024-06-04
 drop,wfo-0000157965,Didymoglossum brevipes,C.Presl,species,wfo-4000011648,valid,1843,accepted,NA,2022-04-16,2026-07-15
 modify,wfo-0000145670,Crepidomanes brevipes,(C.Presl) Copel.,species,wfo-4100006929,valid,Philipp. J. Sci. 67: 60 (1938),accepted,NA,2022-04-16,2026-12-05
-drop,wfo-0000145666,Crepidomanes barnardianum,Tindale,species,NA,NA,Contributions from the New South Wales National Herbarium Flora Series 201 1963,unchecked,NA,2022-04-16,2024-06-04
 modify,wfo-0000145667,Crepidomanes barnardianum,(F.M.Bailey) Tindale,species,wfo-4100006929,valid,"Contr. New South Wales Natl. Herb., Fl. Ser. 201: 36 (1963)",accepted,NA,2022-04-16,2026-12-05
 modify,wfo-0000145753,Didymoglossum minutulum,(Gaudich.) C.Presl,species,NA,NA,Hymenophyllaceae [Presl] 23 (1843),synonym,wfo-0000145683,2022-04-16,2026-12-05
 modify,wfo-0000145724,Crepidopteris wildii,(F.M.Bailey) N.A.Wakef.,species,NA,NA,Vict. Naturalist 66: 59 (1949),synonym,wfo-0000145683,2022-04-16,2026-12-05
@@ -266,9 +264,7 @@ modify,wfo-0000146315,Reediella wildii,(F.M.Bailey) Pic.Serm.,species,NA,NA,Webb
 modify,wfo-0000146309,Reediella apicilaris,(E.Fourn.) Pic.Serm.,species,NA,NA,Webbia 24(2): 719 (1970),synonym,wfo-0000145683,2022-04-16,2026-12-05
 modify,wfo-0000145684,Crepidomanes humile,(G.Forst.) K.Iwats.,species,NA,NA,Acta Phytotax. Geobot. 35(4-6): 174. 1984 [29 Nov 1984],synonym,wfo-0000145683,2022-04-16,2026-12-05
 modify,wfo-0001110836,Asplenium erectum var. usambarense,(Hieron.) Schelpe,variety,wfo-0001108072,valid,"Bol. Soc. Brot., ser. 2, 41: 207 (1967)",accepted,NA,2022-04-16,2026-12-05
-drop,wfo-0001413702,Chamaefilix lunulata var. erecta,(Bory ex Willd.) Farw.,variety,NA,NA,NA,unchecked,NA,2022-04-16,2026-12-05
 modify,wfo-0001108072,Asplenium erectum,Bory ex Willd.,species,wfo-4000003342,valid,"Sp. Pl., ed. 4, 5: 328 (1810)",accepted,NA,2022-04-16,2026-12-05
-drop,wfo-0001110003,Asplenium flaccidum,Bonap.,species,NA,NA,Notes Pteridol. 16: 60 1925,unchecked,NA,2022-04-16,2026-12-05
 modify,wfo-0001360374,Hypolepis rugosula subsp. villosoviscida,(Thouars) Schwartsb. & J.Prado,subspecies,wfo-0001111451,valid,Acta Bot. Brasil. 28(2): 214 (2014),accepted,NA,2022-04-16,2026-12-05
 modify,wfo-0001360379,Hypolepis rugosula subsp. rufobarbata,(Colenso) Schwartsb.,subspecies,wfo-0001111451,valid,Acta Bot. Brasil. 28(2): 217 (2014),accepted,NA,2022-04-16,2026-12-05
 modify,wfo-0001360377,Hypolepis rugosula subsp. rudis,(Kunze) Schwartsb.,subspecies,wfo-0001111451,valid,Acta Bot. Brasil. 28(2): 216 (2014),accepted,NA,2022-04-16,2026-12-05
