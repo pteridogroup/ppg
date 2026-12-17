@@ -1,4 +1,40 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-0001386250,Doodia caudata var. typica,(record),absent,synonym Regel
+wfo-0001372081,Hymenophyllum cuneatum var. typicum,nomenclaturalStatus,NA,invalid
+wfo-0001372081,Hymenophyllum cuneatum var. typicum,taxonomicStatus,unchecked,synonym
+wfo-0001372081,Hymenophyllum cuneatum var. typicum,acceptedNameUsageID,NA,wfo-0001111463
+wfo-0000139834,Cyathea balakrishnanii,nomenclaturalStatus,NA,valid
+wfo-0000139724,Alsophila rheosora,(record),present,deprecated: dropped
+wfo-0000140170,Cyathea venulosa,nomenclaturalStatus,NA,invalid
+wfo-0000140187,Dichorexia gigantea,scientificNameAuthorship,C.Presl,(Wall. ex Hook.) C.Presl
+wfo-0000140187,Dichorexia gigantea,nomenclaturalStatus,NA,valid
+wfo-0001115244,Cyathea gigantea,nomenclaturalStatus,NA,valid
+wfo-0000139772,Alsophila umbrosa,nomenclaturalStatus,NA,invalid
+wfo-0000139773,Alsophila umbrosa,nomenclaturalStatus,NA,valid
+wfo-0000139773,Alsophila umbrosa,acceptedNameUsageID,wfo-0001115245,wfo-1200009156
+wfo-0001255940,Alsophila helferiana,nomenclaturalStatus,NA,valid
+wfo-0001255939,Alsophila polycampta,nomenclaturalStatus,NA,valid
+wfo-1000071675,Polypodium giganteum,nomenclaturalStatus,illegitimate,invalid
+wfo-1000067834,Alsophila balakrishnanii,scientificNameAuthorship,(R.D.Dixit & Tripathi) R.D.Dixit,(R.D.Dixit & A.K.Tripathi) R.D.Dixit
+wfo-1000071405,Alsophila gigantea,nomenclaturalStatus,NA,invalid
+wfo-0001115245,Alsophila gigantea,parentNameUsageID,wfo-4000001400,NA
+wfo-0001115245,Alsophila gigantea,taxonomicStatus,accepted,synonym
+wfo-0001115245,Alsophila gigantea,acceptedNameUsageID,NA,wfo-1200009156
+wfo-0001337502,Leptochilus leveillei,parentNameUsageID,NA,wfo-4000021236
+wfo-0001337502,Leptochilus leveillei,taxonomicStatus,synonym,accepted
+wfo-0001337502,Leptochilus leveillei,acceptedNameUsageID,wfo-0001335502,NA
+wfo-0001335502,Leptochilus leveillei,parentNameUsageID,wfo-4000021236,NA
+wfo-0001335502,Leptochilus leveillei,taxonomicStatus,accepted,synonym
+wfo-0001335502,Leptochilus leveillei,acceptedNameUsageID,NA,wfo-0001337502
+wfo-0001123400,Polypodium leveillei,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
+wfo-0001126637,Colysis leveillei,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
+wfo-0001230337,Selliguea leveillei,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
+wfo-0001231051,Colysis leveillei f. major,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
+wfo-0001231056,Polypodium leveillei f. major,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
+wfo-0001231058,Polypodium leveillei f. angusta,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
+wfo-0001231059,Colysis leveillei f. angusta,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
+wfo-4000000685,Adianthum,(record),absent,synonym Manetti
+wfo-1200107054,Lycopodium complanatum prol. zeilleri,scientificNameAuthorship,NA,Rouy
 wfo-0001125781,Pleopeltis hemionitidea,scientificNameAuthorship,T.Moore,(C.Presl) T.Moore
 wfo-0001125781,Pleopeltis hemionitidea,nomenclaturalStatus,NA,valid
 wfo-0001125781,Pleopeltis hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726

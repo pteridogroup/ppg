@@ -1,4 +1,30 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+add,wfo-0001386250,Doodia caudata var. typica,Regel,variety,NA,invalid,Index Seminum [St.Petersburg (Petropolitanus)] 75 (1867),synonym,wfo-0001119874,2026-12-17,2026-12-17
+modify,wfo-0001372081,Hymenophyllum cuneatum var. typicum,C.Chr. & Skottsb.,variety,NA,invalid,"Nat. Hist. Juan Fernandez 2: 8, fig. 3 (1920)",synonym,wfo-0001111463,2022-04-16,2026-12-17
+modify,wfo-0000139834,Cyathea balakrishnanii,R.D.Dixit & A.K.Tripathi,species,NA,valid,Bull. Bot. Surv. India 26(3-4): 170 (1986),synonym,wfo-1200009156,2022-04-16,2026-12-17
+drop,wfo-0000139724,Alsophila rheosora,Christ,species,NA,NA,Bull. Herb. Boissier 6. 972. 1898 (1898),synonym,wfo-1200009156,2022-04-16,2024-12-16
+modify,wfo-0000140170,Cyathea venulosa,Wall.,species,NA,invalid,Numer. List [Wallich] n. 180 (1829),synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-0000140187,Dichorexia gigantea,(Wall. ex Hook.) C.Presl,species,NA,valid,Abh. Bohm. Ges. Wiss. 5(5): 344 (1848),synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-0001115244,Cyathea gigantea,(Wall. ex Hook.) Holttum,species,NA,valid,Gard. Bull. Straits Settlem. 8: 318 (1935),synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-0000139772,Alsophila umbrosa,Wall.,species,NA,invalid,List pag. 64: n. 336 (1829),synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-0000139773,Alsophila umbrosa,Wall. ex Ridl.,species,NA,valid,Journ. Mal. Br. Roy. As. Soc. 4: 6. 1926,synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-0001255940,Alsophila helferiana,C.Presl,species,NA,valid,Abh. Königl. Böhm. Ges. Wiss. V(5): 341 (1848),synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-0001255939,Alsophila polycampta,Kunze,species,NA,valid,Bot. Zeitung (Berlin) 4: 475 (1846),synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-1000071675,Polypodium giganteum,Wall.,species,NA,invalid,List 64 n. 321 (1828),synonym,wfo-1200009156,2024-09-12,2026-12-17
+modify,wfo-1000067834,Alsophila balakrishnanii,(R.D.Dixit & A.K.Tripathi) R.D.Dixit,species,NA,NA,NA,synonym,wfo-1200009156,2024-08-13,2026-12-17
+modify,wfo-1000071405,Alsophila gigantea,Wall.,species,NA,invalid,List pag. 64: n. 321 (1829),synonym,wfo-1200009156,2024-09-10,2026-12-17
+modify,wfo-0001115245,Alsophila gigantea,Wall. ex Hook.,species,NA,valid,Sp. Fil. 1: 53 (1844),synonym,wfo-1200009156,2022-04-16,2026-12-17
+modify,wfo-0001337502,Leptochilus leveillei,(Christ) X.C.Zhang & Noot.,species,wfo-4000021236,valid,Fl. China 2-3: 835 (2013),accepted,NA,2022-04-16,2026-12-17
+modify,wfo-0001335502,Leptochilus leveillei,X.C.Zhang,species,NA,invalid,Lycophytes Ferns China : 654 (2012),synonym,wfo-0001337502,2022-04-16,2026-12-17
+modify,wfo-0001123400,Polypodium leveillei,(Christ) C.Chr.,species,NA,NA,"Index Filic., Suppl. (1906-1912) 60 (1913)",synonym,wfo-0001337502,2022-04-16,2026-12-17
+modify,wfo-0001126637,Colysis leveillei,(Christ) Ching,species,NA,NA,Bull. Fan Mem. Inst. Biol. 4: 323 (1933),synonym,wfo-0001337502,2022-04-16,2026-12-17
+modify,wfo-0001230337,Selliguea leveillei,Christ,species,NA,NA,"Bull. Acad. Int. Géogr. Bot. sér. 3, 16(203-204): 236 (1906)",synonym,wfo-0001337502,2022-04-16,2026-12-17
+modify,wfo-0001231051,Colysis leveillei f. major,(C.Chr.) Ching,form,NA,NA,Bull. Fan Mem. Inst. Biol. 4(10): 324 1933,synonym,wfo-0001337502,2022-04-16,2026-12-17
+modify,wfo-0001231056,Polypodium leveillei f. major,C.Chr.,form,NA,NA,"Bull. Dept. Biol. Sun Yatsen Univ. 3: 312, pl. 147 1932",synonym,wfo-0001337502,2022-04-16,2026-12-17
+modify,wfo-0001231058,Polypodium leveillei f. angusta,C.Chr.,form,NA,NA,"Bull. Dept. Biol. Sun Yatsen Univ. 3: 310, pl. 146 1932",synonym,wfo-0001337502,2022-04-16,2026-12-17
+modify,wfo-0001231059,Colysis leveillei f. angusta,(C.Chr.) Ching,form,NA,NA,Bull. Fan Mem. Inst. Biol. 4(10): 324 1933,synonym,wfo-0001337502,2022-04-16,2026-12-17
+add,wfo-4000000685,Adianthum,Manetti,genus,NA,NA,Linnaei Regn. Veget. 97 (	756),synonym,wfo-4000000695,2026-12-16,2026-12-16
+modify,wfo-1200107054,Lycopodium complanatum prol. zeilleri,Rouy,prole,NA,NA,Fl. France [Rouy & Foucaud] 14: 491 (1913),synonym,wfo-0001118452,2024-09-13,2026-12-16
 modify,wfo-0001125781,Pleopeltis hemionitidea,(C.Presl) T.Moore,species,NA,valid,Index Fil. (T.Moore) 17-18: 346 (1862),synonym,wfo-1000095726,2022-04-16,2026-12-16
 modify,wfo-0001260545,Microsorum hemionitideum,(C.Presl) Copel.,species,NA,valid,Univ. Calif. Publ. Bot. 16: 112 (1929),synonym,wfo-1000095726,2022-04-16,2026-12-16
 modify,wfo-0000148648,Microsorum ensato-sessilifrons,(Hayata) H.Ito,species,NA,NA,J. Jap. Bot. 11: 96 (1935),synonym,wfo-1000095726,2022-04-16,2026-12-16
