@@ -1,5 +1,11 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-1000095726,Leptochilus plantagineus,(Spreng.) Kovalchuk & Fraser-Jenk.,species,wfo-4000021236,valid,Phytotaxa 780(2): 199 (2026),accepted,NA,2026-11-10,2026-12-17
+modify,wfo-1200129858,Leptochilus plantagineus subsp. decurrens,(Blume) Fraser-Jenk.,subspecies,NA,valid,Phytotaxa 780(2): 200 (2026),synonym,wfo-0001115283,2026-11-10,2026-12-17
 add,wfo-1000090896,Vietiglossa banaensis,"(C.Chr.) Li Bing Zhang, Liang Zhang & N.T.Lu",species,NA,valid,J. Syst. Evol. 64[early view]: [21 of 23] (2026),synonym,wfo-1000097527,2026-12-17,2026-12-17
+modify,wfo-1000089033,Cystopteris axalpensis,S.Jess.,species,NA,valid,Kochia 19: 90 (2026),unchecked,NA,2026-04-13,2026-12-17
+modify,wfo-1000089034,Cystopteris pertusionensis,S.Jess.,species,NA,valid,Kochia 19: 91 (2026),unchecked,NA,2026-04-13,2026-12-17
+modify,wfo-1000088997,Cystopteris heptaploidea,S.Jess.,species,NA,valid,Kochia 19: 92 (2026),unchecked,NA,2026-04-13,2026-12-17
+modify,wfo-1000087996,Pleopeltis × haitiensis,Z.H.Feng,species,wfo-4000030272,valid,Plant 14(1): 9 (2026),accepted,NA,2026-02-02,2026-12-17
 add,wfo-1000097528,Pteris caudatipinna,Y.S.Chao,species,wfo-4000031909,valid,Taiwania 71(4): 706 (2026),accepted,NA,2026-12-17,2026-12-17
 modify,wfo-0001115871,Polypodium banaense,C.Chr.,species,NA,valid,Bull. Mus. Natl. Hist. Nat. II(6): 105 (1934),synonym,wfo-1000097527,2022-04-16,2026-12-17
 modify,wfo-0001255342,Phymatodes banaensis,(C.Chr.) C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Paris) 8: 190 (1939),synonym,wfo-1000097527,2022-04-16,2026-12-17
@@ -51,13 +57,7 @@ modify,wfo-0001126810,Polypodium ensato-sessilifrons,Hayata,species,NA,NA,"Icon.
 modify,wfo-0001245586,Selliguea hemionitidea,C.Presl,species,NA,NA,Tent. Pterid. 216 (1836),synonym,wfo-1000095726,2022-04-16,2026-12-16
 modify,wfo-1000071695,Polypodium hemionitideum,Wall.,species,NA,invalid,Numer. List [Wallich] n. 284 (1829),synonym,wfo-1000095726,2024-09-12,2026-12-16
 modify,wfo-0001247910,Drynaria hemionitidea,J.Sm.,species,NA,NA,J. Bot. (Hooker) 4: 61 (1841),synonym,wfo-1000095726,2022-04-16,2026-12-16
-modify,wfo-1200129858,Leptochilus plantagineus subsp. decurrens,(Blume) Fraser-Jenk.,subspecies,NA,valid,Phytotaxa 780(2): 200 (2026),synonym,wfo-0001115283,2026-11-10,2026-12-16
-modify,wfo-1000095726,Leptochilus plantagineus,(Spreng.) Kovalchuk & Fraser-Jenk.,species,wfo-4000021236,valid,Phytotaxa 780(2): 199 (2026),accepted,NA,2026-11-10,2026-12-16
-modify,wfo-1000087996,Pleopeltis × haitiensis,Z.H.Feng,species,wfo-4000030272,valid,Plant 14(1): 9 (2026),accepted,NA,2026-02-02,2026-12-16
-modify,wfo-1000089034,Cystopteris pertusionensis,S.Jess.,species,NA,valid,Kochia 19: 91 (2026),unchecked,NA,2026-04-13,2026-12-16
-modify,wfo-1000088997,Cystopteris heptaploidea,S.Jess.,species,NA,valid,Kochia 19: 92 (2026),unchecked,NA,2026-04-13,2026-12-16
 modify,wfo-0001399847,Cystopteris bulbifera var. flagelliformis,G.Lawson,variety,NA,NA,NA,synonym,wfo-0001109558,2022-04-16,2026-12-16
-modify,wfo-1000089033,Cystopteris axalpensis,S.Jess.,species,NA,valid,Kochia 19: 90 (2026),unchecked,NA,2026-04-13,2026-12-16
 modify,wfo-0000151115,Pteris rangiferina,C.Presl ex Miq.,species,wfo-4000031909,valid,Ann. Mus. Bot. Lugduno-Batavi 4: 95 (1868),accepted,NA,2022-04-16,2026-12-16
 add,wfo-1200149954,Lygodium palmatum subsp. palmatum,NA,subspecies,wfo-0001109622,valid,NA,accepted,NA,2026-12-16,2026-12-16
 modify,wfo-0001277285,Selaginella diminutifolia,Jenman,species,NA,NA,"Gard. Chron. ser. 3, 2: 99 (1887)",synonym,wfo-0001119246,2022-04-16,2026-12-16
@@ -276,3 +276,4 @@ modify,wfo-0000140240,Adiantum arborescens,Poir.,species,NA,valid,Encycl. [J. La
 modify,wfo-0001274385,Hypolepis rigescens,(Kunze) T.Moore,species,wfo-4000018857,valid,Index Fil. (T.Moore) 252 (1861),accepted,NA,2022-04-16,2026-12-05
 modify,wfo-0001120864,Hypolepis ambigua,(A.Rich.) Brownsey & Chinnock,species,wfo-4000018857,valid,New Zealand J. Bot. 22(1): 59 (1984),accepted,NA,2022-04-16,2026-12-05
 modify,wfo-0001427658,Asplenium alternifolium subsp. alternifolium,NA,subspecies,wfo-0001115839,valid,Unknown,accepted,NA,2022-04-16,2024-12-16
+modify,wfo-1200024939,Equisetum moorei subsp. nipponicum,Lubienski,subspecies,wfo-0001117161,valid,Fern Gaz. 21(8): 474. 2022 [21 Oct 2022],accepted,NA,2022-12-01,2024-12-16

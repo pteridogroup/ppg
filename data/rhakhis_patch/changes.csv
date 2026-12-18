@@ -1,5 +1,25 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-1000097657,Serpocaulon nordestinense,(record),absent,"unchecked R.Y.Hirai, Schwartsb., Labiak & J.Prado"
+wfo-1000097658,Cyathea insulae-melliferae,(record),absent,unchecked Schwartsb. & B.A.S.M.Carvalho
+wfo-1000097667,Diplazium furfuraceum,(record),absent,unchecked A.Reis & Mynssen
+wfo-1000097559,Menisciopsis cordata,(record),absent,"unchecked Zhong Y.Li, H.Shang & Z.L.Liang"
+wfo-1200149976,Hymenophyllum paniculiflorum var. siamensis,(record),absent,unchecked Vasques
+wfo-1000097553,Scleroglossum stellatum,(record),absent,unchecked T.C.Hsu & Z.X.Chang
+wfo-1000097554,Scleroglossum thailandicum,(record),absent,unchecked T.C.Hsu & Limpan.
+wfo-1000095726,Leptochilus plantagineus,parentNameUsageID,NA,wfo-4000021236
+wfo-1000095726,Leptochilus plantagineus,taxonomicStatus,unchecked,accepted
+wfo-1200129858,Leptochilus plantagineus subsp. decurrens,taxonomicStatus,unchecked,synonym
+wfo-1200129858,Leptochilus plantagineus subsp. decurrens,acceptedNameUsageID,NA,wfo-0001115283
+wfo-1000097797,Ophioglossum chaturbhujii,(record),absent,unchecked B.L.Yadav
+wfo-1000097798,Sceptridium laterifolium,(record),absent,unchecked S.Ishii & Sahashi
+wfo-1000097799,Asplenium yishuiensis,(record),absent,unchecked Jue Wang
 wfo-1000090896,Vietiglossa banaensis,(record),absent,"synonym (C.Chr.) Li Bing Zhang, Liang Zhang & N.T.Lu"
+wfo-1000089877,Hoffmannia espejoana,(record),absent,accepted Zamudio
+wfo-1000097706,Selaginella pseudorepanda,(record),absent,unchecked Shalimov
+wfo-1000089033,Cystopteris axalpensis,nomenclaturalStatus,NA,valid
+wfo-1000089034,Cystopteris pertusionensis,nomenclaturalStatus,NA,valid
+wfo-1000088997,Cystopteris heptaploidea,nomenclaturalStatus,NA,valid
+wfo-1000087996,Pleopeltis × haitiensis,scientificNameAuthorship,(Urb.) Z.H.Feng,Z.H.Feng
 wfo-1000097528,Pteris caudatipinna,(record),absent,accepted Y.S.Chao
 wfo-0001115871,Polypodium banaense,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
 wfo-0001255342,Phymatodes banaensis,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
@@ -77,16 +97,8 @@ wfo-0001126810,Polypodium ensato-sessilifrons,acceptedNameUsageID,wfo-0001260546
 wfo-0001245586,Selliguea hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
 wfo-1000071695,Polypodium hemionitideum,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
 wfo-0001247910,Drynaria hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-1200129858,Leptochilus plantagineus subsp. decurrens,taxonomicStatus,unchecked,synonym
-wfo-1200129858,Leptochilus plantagineus subsp. decurrens,acceptedNameUsageID,NA,wfo-0001115283
-wfo-1000095726,Leptochilus plantagineus,parentNameUsageID,NA,wfo-4000021236
-wfo-1000095726,Leptochilus plantagineus,taxonomicStatus,unchecked,accepted
-wfo-1000087996,Pleopeltis × haitiensis,scientificNameAuthorship,(Urb.) Z.H.Feng,Z.H.Feng
-wfo-1000089034,Cystopteris pertusionensis,nomenclaturalStatus,NA,valid
-wfo-1000088997,Cystopteris heptaploidea,nomenclaturalStatus,NA,valid
 wfo-0001399847,Cystopteris bulbifera var. flagelliformis,taxonomicStatus,unchecked,synonym
 wfo-0001399847,Cystopteris bulbifera var. flagelliformis,acceptedNameUsageID,NA,wfo-0001109558
-wfo-1000089033,Cystopteris axalpensis,nomenclaturalStatus,NA,valid
 wfo-0000151115,Pteris rangiferina,scientificNameAuthorship,Pr.; Miq.,C.Presl ex Miq.
 wfo-1200149954,Lygodium palmatum subsp. palmatum,(record),absent,accepted NA
 wfo-0001277285,Selaginella diminutifolia,acceptedNameUsageID,wfo-0001119245,wfo-0001119246
@@ -419,3 +431,4 @@ wfo-0001120864,Hypolepis ambigua,parentNameUsageID,NA,wfo-4000018857
 wfo-0001120864,Hypolepis ambigua,taxonomicStatus,synonym,accepted
 wfo-0001120864,Hypolepis ambigua,acceptedNameUsageID,wfo-0001120864,NA
 wfo-0001427658,Asplenium × alternifolium nothosubsp. alternifolium,scientificName,Asplenium × alternifolium nothosubsp. alternifolium,Asplenium alternifolium subsp. alternifolium
+wfo-1200024939,Equisetum × moorei nothosubsp. nipponicum,scientificName,Equisetum × moorei nothosubsp. nipponicum,Equisetum moorei subsp. nipponicum
