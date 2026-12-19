@@ -47,7 +47,7 @@ test_that("the window starts at the export's latest modified date", {
   )
   args <- fake$calls()[[1]]
   expect_equal(arg_value(args, "--recent-since"), "2026-11-27T00:00:00Z")
-  expect_equal(arg_value(args, "--max-pages"), "200")
+  expect_equal(arg_value(args, "--max-pages"), "400")
   expect_equal(arg_value(args, "--server"), "live")
 })
 

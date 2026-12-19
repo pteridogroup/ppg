@@ -346,7 +346,7 @@ apply_ppg_patch <- function(ppg, patch) {
 #'
 #' @return Tibble: wfo, genus, lastModified, acceptedWfo, parentWfo.
 list_recent_rhakhis_changes <- function(
-  ppg_export, margin_days = 0, lookback_days = NULL, max_pages = 200,
+  ppg_export, margin_days = 0, lookback_days = NULL, max_pages = 400,
   server = "live", users_file = NULL, cache_file = NULL
 ) {
   export_date <- max(as.Date(ppg_export$modified), na.rm = TRUE)

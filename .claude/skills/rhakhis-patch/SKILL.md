@@ -71,9 +71,9 @@ Details worth knowing:
   why the window is no wider. The list covers all of WFO, about 150
   changes a day at 50 per request (measured 2026-11-29), so each day of
   window costs about 3 requests. Hitting `max_pages` stops the run with an
-  error, by design. The cap is 200 (raised from 20 to 40, then to 200,
-  with the user's OK, in early December 2026); don't raise it without the
-  user's OK.
+  error, by design. The cap is 400 (raised from 20 to 40, to 200,
+  then to 400, with the user's OK, in December 2026); don't raise it
+  without the user's OK.
 - **Cache of the change list:** `list_recent_rhakhis_changes(cache_file =)`
   keeps the unfiltered list in `.cache/rhakhis/recent_changes.rds`
   (gitignored; CI restores and saves it with actions/cache), with
