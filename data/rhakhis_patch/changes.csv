@@ -1,434 +1,49 @@
 taxonID,scientificName,field,export,rhakhis
-wfo-1000097657,Serpocaulon nordestinense,(record),absent,"unchecked R.Y.Hirai, Schwartsb., Labiak & J.Prado"
-wfo-1000097658,Cyathea insulae-melliferae,(record),absent,unchecked Schwartsb. & B.A.S.M.Carvalho
-wfo-1000097667,Diplazium furfuraceum,(record),absent,unchecked A.Reis & Mynssen
-wfo-1000097559,Menisciopsis cordata,(record),absent,"unchecked Zhong Y.Li, H.Shang & Z.L.Liang"
-wfo-1200149976,Hymenophyllum paniculiflorum var. siamensis,(record),absent,unchecked Vasques
-wfo-1000097553,Scleroglossum stellatum,(record),absent,unchecked T.C.Hsu & Z.X.Chang
-wfo-1000097554,Scleroglossum thailandicum,(record),absent,unchecked T.C.Hsu & Limpan.
-wfo-1000095726,Leptochilus plantagineus,parentNameUsageID,NA,wfo-4000021236
-wfo-1000095726,Leptochilus plantagineus,taxonomicStatus,unchecked,accepted
-wfo-1200129858,Leptochilus plantagineus subsp. decurrens,taxonomicStatus,unchecked,synonym
-wfo-1200129858,Leptochilus plantagineus subsp. decurrens,acceptedNameUsageID,NA,wfo-0001115283
-wfo-1000097797,Ophioglossum chaturbhujii,(record),absent,unchecked B.L.Yadav
-wfo-1000097798,Sceptridium laterifolium,(record),absent,unchecked S.Ishii & Sahashi
-wfo-1000097799,Asplenium yishuiensis,(record),absent,unchecked Jue Wang
-wfo-1000090896,Vietiglossa banaensis,(record),absent,"synonym (C.Chr.) Li Bing Zhang, Liang Zhang & N.T.Lu"
-wfo-1000089877,Hoffmannia espejoana,(record),absent,accepted Zamudio
-wfo-1000097706,Selaginella pseudorepanda,(record),absent,unchecked Shalimov
-wfo-1000089033,Cystopteris axalpensis,nomenclaturalStatus,NA,valid
-wfo-1000089034,Cystopteris pertusionensis,nomenclaturalStatus,NA,valid
-wfo-1000088997,Cystopteris heptaploidea,nomenclaturalStatus,NA,valid
-wfo-1000087996,Pleopeltis × haitiensis,scientificNameAuthorship,(Urb.) Z.H.Feng,Z.H.Feng
-wfo-1000097528,Pteris caudatipinna,(record),absent,accepted Y.S.Chao
-wfo-0001115871,Polypodium banaense,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
-wfo-0001255342,Phymatodes banaensis,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
-wfo-0001255341,Paragramma banaensis,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
-wfo-0001115870,Crypsinus banaensis,acceptedNameUsageID,wfo-0001035158,wfo-1000097527
-wfo-1000097527,Selliguea banaensis,(record),absent,accepted (C.Chr.) B.Y.Sun & I.C.Hwang
-wfo-0000145761,Didymoglossum pumilum,nomenclaturalStatus,NA,valid
-wfo-1000080939,Asplenium latipinnulum,parentNameUsageID,NA,wfo-4000003342
-wfo-1000080939,Asplenium latipinnulum,taxonomicStatus,unchecked,accepted
-wfo-1000096906,Polystichum multispinulosum,parentNameUsageID,NA,wfo-4000030832
-wfo-1000096906,Polystichum multispinulosum,taxonomicStatus,unchecked,accepted
-wfo-0001224979,Didymoglossum alatum,taxonomicStatus,unchecked,synonym
-wfo-0001224979,Didymoglossum alatum,acceptedNameUsageID,NA,wfo-0000146720
-wfo-0001114001,Hemiphlebium kraussii,taxonomicStatus,unchecked,synonym
-wfo-0001114001,Hemiphlebium kraussii,acceptedNameUsageID,NA,wfo-0001114000
-wfo-1000068635,Hymneophyllum halconense,(record),present,deprecated: dropped
-wfo-0000145906,Hymenophyllum halconeuse,scientificName,Hymenophyllum halconeuse,Hymenophyllum halconense
-wfo-0000145906,Hymenophyllum halconeuse,nomenclaturalStatus,NA,valid
-wfo-0000145906,Hymenophyllum halconeuse,taxonomicStatus,unchecked,synonym
-wfo-0000145906,Hymenophyllum halconeuse,acceptedNameUsageID,NA,wfo-0000145985
-wfo-0001386250,Doodia caudata var. typica,(record),absent,synonym Regel
-wfo-0001372081,Hymenophyllum cuneatum var. typicum,nomenclaturalStatus,NA,invalid
-wfo-0001372081,Hymenophyllum cuneatum var. typicum,taxonomicStatus,unchecked,synonym
-wfo-0001372081,Hymenophyllum cuneatum var. typicum,acceptedNameUsageID,NA,wfo-0001111463
-wfo-0000139834,Cyathea balakrishnanii,nomenclaturalStatus,NA,valid
-wfo-0000139724,Alsophila rheosora,(record),present,deprecated: dropped
-wfo-0000140170,Cyathea venulosa,nomenclaturalStatus,NA,invalid
-wfo-0000140187,Dichorexia gigantea,scientificNameAuthorship,C.Presl,(Wall. ex Hook.) C.Presl
-wfo-0000140187,Dichorexia gigantea,nomenclaturalStatus,NA,valid
-wfo-0001115244,Cyathea gigantea,nomenclaturalStatus,NA,valid
-wfo-0000139772,Alsophila umbrosa,nomenclaturalStatus,NA,invalid
-wfo-0000139773,Alsophila umbrosa,nomenclaturalStatus,NA,valid
-wfo-0000139773,Alsophila umbrosa,acceptedNameUsageID,wfo-0001115245,wfo-1200009156
-wfo-0001255940,Alsophila helferiana,nomenclaturalStatus,NA,valid
-wfo-0001255939,Alsophila polycampta,nomenclaturalStatus,NA,valid
-wfo-1000071675,Polypodium giganteum,nomenclaturalStatus,illegitimate,invalid
-wfo-1000067834,Alsophila balakrishnanii,scientificNameAuthorship,(R.D.Dixit & Tripathi) R.D.Dixit,(R.D.Dixit & A.K.Tripathi) R.D.Dixit
-wfo-1000071405,Alsophila gigantea,nomenclaturalStatus,NA,invalid
-wfo-0001115245,Alsophila gigantea,parentNameUsageID,wfo-4000001400,NA
-wfo-0001115245,Alsophila gigantea,taxonomicStatus,accepted,synonym
-wfo-0001115245,Alsophila gigantea,acceptedNameUsageID,NA,wfo-1200009156
-wfo-0001337502,Leptochilus leveillei,parentNameUsageID,NA,wfo-4000021236
-wfo-0001337502,Leptochilus leveillei,taxonomicStatus,synonym,accepted
-wfo-0001337502,Leptochilus leveillei,acceptedNameUsageID,wfo-0001335502,NA
-wfo-0001335502,Leptochilus leveillei,parentNameUsageID,wfo-4000021236,NA
-wfo-0001335502,Leptochilus leveillei,taxonomicStatus,accepted,synonym
-wfo-0001335502,Leptochilus leveillei,acceptedNameUsageID,NA,wfo-0001337502
-wfo-0001123400,Polypodium leveillei,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
-wfo-0001126637,Colysis leveillei,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
-wfo-0001230337,Selliguea leveillei,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
-wfo-0001231051,Colysis leveillei f. major,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
-wfo-0001231056,Polypodium leveillei f. major,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
-wfo-0001231058,Polypodium leveillei f. angusta,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
-wfo-0001231059,Colysis leveillei f. angusta,acceptedNameUsageID,wfo-0001335502,wfo-0001337502
-wfo-4000000685,Adianthum,(record),absent,synonym Manetti
-wfo-1200107054,Lycopodium complanatum prol. zeilleri,scientificNameAuthorship,NA,Rouy
-wfo-0001125781,Pleopeltis hemionitidea,scientificNameAuthorship,T.Moore,(C.Presl) T.Moore
-wfo-0001125781,Pleopeltis hemionitidea,nomenclaturalStatus,NA,valid
-wfo-0001125781,Pleopeltis hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0001260545,Microsorum hemionitideum,scientificNameAuthorship,Copel.,(C.Presl) Copel.
-wfo-0001260545,Microsorum hemionitideum,nomenclaturalStatus,NA,valid
-wfo-0001260545,Microsorum hemionitideum,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0000148648,Microsorum ensato-sessilifrons,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0001361607,Leptochilus decurrens subsp. hemionitideus,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0001117223,Colysis hemionitidea,nomenclaturalStatus,NA,valid
-wfo-0001117223,Colysis hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-1000074234,Colysis hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0000145949,Gymnogramma plantaginea,nomenclaturalStatus,NA,valid
-wfo-0000145949,Gymnogramma plantaginea,taxonomicStatus,unchecked,synonym
-wfo-0000145949,Gymnogramma plantaginea,acceptedNameUsageID,NA,wfo-1000095726
-wfo-0001260546,Leptochilus hemionitideus,parentNameUsageID,wfo-4000021236,NA
-wfo-0001260546,Leptochilus hemionitideus,taxonomicStatus,accepted,synonym
-wfo-0001260546,Leptochilus hemionitideus,acceptedNameUsageID,NA,wfo-1000095726
-wfo-0001126810,Polypodium ensato-sessilifrons,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0001245586,Selliguea hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-1000071695,Polypodium hemionitideum,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0001247910,Drynaria hemionitidea,acceptedNameUsageID,wfo-0001260546,wfo-1000095726
-wfo-0001399847,Cystopteris bulbifera var. flagelliformis,taxonomicStatus,unchecked,synonym
-wfo-0001399847,Cystopteris bulbifera var. flagelliformis,acceptedNameUsageID,NA,wfo-0001109558
-wfo-0000151115,Pteris rangiferina,scientificNameAuthorship,Pr.; Miq.,C.Presl ex Miq.
-wfo-1200149954,Lygodium palmatum subsp. palmatum,(record),absent,accepted NA
-wfo-0001277285,Selaginella diminutifolia,acceptedNameUsageID,wfo-0001119245,wfo-0001119246
-wfo-0001328154,Lycopodioides brachycladum,scientificNameAuthorship,Kuntze,(Baker) Kuntze
-wfo-0001328154,Lycopodioides brachycladum,acceptedNameUsageID,wfo-0001119245,wfo-0001119246
-wfo-1000068809,Lycopodioides brachyclada,nomenclaturalStatus,NA,valid
-wfo-1000068809,Lycopodioides brachyclada,acceptedNameUsageID,wfo-0001119245,wfo-0001119246
-wfo-0001119246,Selaginella brachyclada,parentNameUsageID,NA,wfo-4000034966
-wfo-0001119246,Selaginella brachyclada,nomenclaturalStatus,NA,valid
-wfo-0001119246,Selaginella brachyclada,taxonomicStatus,synonym,accepted
-wfo-0001119246,Selaginella brachyclada,acceptedNameUsageID,wfo-0001119245,NA
-wfo-1000068921,Lycopodioides rhodostachya,nomenclaturalStatus,NA,valid
-wfo-0001328251,Lycopodioides rhodostachyum,scientificNameAuthorship,Kuntze,(Baker) Kuntze
-wfo-1200101627,Selaginella flabellata var. latifrons,parentNameUsageID,wfo-0001109646,NA
-wfo-1200101627,Selaginella flabellata var. latifrons,taxonomicStatus,accepted,synonym
-wfo-1200101627,Selaginella flabellata var. latifrons,acceptedNameUsageID,NA,wfo-1000090773
-wfo-0001421976,Selaginella gracillima,scientificNameAuthorship,(Kuntze) Alston,(Kunze) Alston
-wfo-0001421976,Selaginella gracillima,parentNameUsageID,wfo-4000034966,NA
-wfo-0001421976,Selaginella gracillima,nomenclaturalStatus,valid,NA
-wfo-0001421976,Selaginella gracillima,taxonomicStatus,accepted,synonym
-wfo-0001421976,Selaginella gracillima,acceptedNameUsageID,NA,wfo-1000072222
-wfo-1000070084,Selaginella cumingiana,parentNameUsageID,wfo-4000034966,NA
-wfo-1000070084,Selaginella cumingiana,nomenclaturalStatus,valid,invalid
-wfo-1000070084,Selaginella cumingiana,taxonomicStatus,accepted,synonym
-wfo-1000070084,Selaginella cumingiana,acceptedNameUsageID,NA,wfo-0001127696
-wfo-0001231592,Selaginella hombronii,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
-wfo-0001231609,Selaginella moseleyi,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
-wfo-1000040079,Selaginella vidalii,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
-wfo-1000069583,Selaginella lagunensis,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
-wfo-1200104720,Selaginella philippsiana var. longiciliata,scientificName,Selaginella philippsiana var. longiciliata,Selaginella philippina var. longiciliata
-wfo-1200104720,Selaginella philippsiana var. longiciliata,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
-wfo-1000069652,Selaginella polyblepharis,acceptedNameUsageID,wfo-1000070084,wfo-0001127696
-wfo-0001128621,Selaginella conferta,parentNameUsageID,wfo-4000034966,NA
-wfo-0001128621,Selaginella conferta,nomenclaturalStatus,valid,NA
-wfo-0001128621,Selaginella conferta,taxonomicStatus,accepted,synonym
-wfo-0001128621,Selaginella conferta,acceptedNameUsageID,NA,wfo-1000072208
-wfo-1000062731,Hypopterygiopsis busuensis,taxonomicStatus,unchecked,synonym
-wfo-1000062731,Hypopterygiopsis busuensis,acceptedNameUsageID,NA,wfo-1000064194
-wfo-1200096971,Selaginella darmandvillei var. busuensis,taxonomicStatus,unchecked,synonym
-wfo-1200096971,Selaginella darmandvillei var. busuensis,acceptedNameUsageID,NA,wfo-1000064194
-wfo-0001268836,Selaginella bradeorum,parentNameUsageID,wfo-4000034966,NA
-wfo-0001268836,Selaginella bradeorum,nomenclaturalStatus,valid,invalid
-wfo-0001268836,Selaginella bradeorum,taxonomicStatus,accepted,synonym
-wfo-0001268836,Selaginella bradeorum,acceptedNameUsageID,NA,wfo-0001119515
-wfo-0000593587,Celtis lactea,(record),absent,unchecked Sim
-wfo-1200149558,Nephrodium filix-mas lus. crenatum,taxonomicStatus,unchecked,synonym
-wfo-1200149558,Nephrodium filix-mas lus. crenatum,acceptedNameUsageID,NA,wfo-0001425773
-wfo-1200149562,Nephrodium filix-mas lus. affine,taxonomicStatus,unchecked,synonym
-wfo-1200149562,Nephrodium filix-mas lus. affine,acceptedNameUsageID,NA,wfo-0001407500
-wfo-0000143774,Nephrodium evolutum,taxonomicStatus,unchecked,synonym
-wfo-0000143774,Nephrodium evolutum,acceptedNameUsageID,NA,wfo-0001252898
-wfo-0001107264,Ctenitis eatonii,scientificNameAuthorship,(Bak.Hook. & Baker) Ching,(Baker) Ching
-wfo-1200136753,Nephrodium eatonii var. formosanum,taxonomicStatus,unchecked,synonym
-wfo-1200136753,Nephrodium eatonii var. formosanum,acceptedNameUsageID,NA,wfo-0001107264
-wfo-0001232315,Nephrodium decurrenti-alatum,taxonomicStatus,unchecked,synonym
-wfo-0001232315,Nephrodium decurrenti-alatum,acceptedNameUsageID,NA,wfo-1000068124
-wfo-0000143749,Nephrodium decorum,taxonomicStatus,unchecked,synonym
-wfo-0000143749,Nephrodium decorum,acceptedNameUsageID,NA,wfo-1000025438
-wfo-1200136735,Nephrodium catopteron var. glabrum,taxonomicStatus,unchecked,synonym
-wfo-1200136735,Nephrodium catopteron var. glabrum,acceptedNameUsageID,NA,wfo-0001425772
-wfo-0001394987,Nephrodium cicutarium var. dubia,taxonomicStatus,unchecked,synonym
-wfo-0001394987,Nephrodium cicutarium var. dubia,acceptedNameUsageID,NA,wfo-0001275622
-wfo-0000143705,Nephrodium caespitosa,taxonomicStatus,unchecked,synonym
-wfo-0000143705,Nephrodium caespitosa,acceptedNameUsageID,NA,wfo-0001344188
-wfo-0000143690,Nephrodium benoitianum,taxonomicStatus,unchecked,synonym
-wfo-0000143690,Nephrodium benoitianum,acceptedNameUsageID,NA,wfo-0000152930
-wfo-0001247351,Nephrodium basilaris,taxonomicStatus,unchecked,synonym
-wfo-0001247351,Nephrodium basilaris,acceptedNameUsageID,NA,wfo-0001231182
-wfo-0001116480,Nephrodium banksiaefolium,taxonomicStatus,unchecked,synonym
-wfo-0001116480,Nephrodium banksiaefolium,acceptedNameUsageID,NA,wfo-0001116481
-wfo-0000732610,Isoloma seemannii,(record),absent,synonym (Hook.) Benth. & Hook.f.
-wfo-0001234902,Isoloma bogotense var. giganteum,(record),absent,synonym (Planch.) Voss
-wfo-0001234918,Isoloma bogotense var. hansteinii,(record),absent,synonym (Ortgies) Voss
-wfo-0001215065,Mertensia paniculata,(record),absent,accepted (Aiton) G.Don
-wfo-0001120392,Lastrea aspidioides,taxonomicStatus,unchecked,synonym
-wfo-0001120392,Lastrea aspidioides,acceptedNameUsageID,NA,wfo-0000151444
-wfo-0000152029,Lastrea arborea,taxonomicStatus,unchecked,synonym
-wfo-0000152029,Lastrea arborea,acceptedNameUsageID,NA,wfo-0001344228
-wfo-0001107304,Dryopteris goldieana,(record),present,deprecated: dropped
-wfo-0000163112,Blechnum banisterianum,scientificNameAuthorship,Poir.,(Michx.) Poir.
-wfo-0001122449,Lorinseria harlandii,scientificNameAuthorship,J.Sm.,(Hook.) J.Sm.
-wfo-0001235513,Chieniopteris martinezii,scientificNameAuthorship,(Weath.) Pic.Serm.,(Maxon ex Weath.) Pic.Serm.
-wfo-0001111862,Onoclea sensibilis f. sensibilis,nomenclaturalStatus,NA,valid
-wfo-0001111862,Onoclea sensibilis f. sensibilis,acceptedNameUsageID,wfo-0001109206,wfo-0001426046
-wfo-0001375058,Onoclea sensibilis var. genuina,nomenclaturalStatus,NA,invalid
-wfo-0001375058,Onoclea sensibilis var. genuina,acceptedNameUsageID,wfo-0001109206,wfo-0001426046
-wfo-0001350262,Struthiopteris pennsylvanica,taxonomicStatus,unchecked,synonym
-wfo-0001350262,Struthiopteris pennsylvanica,acceptedNameUsageID,NA,wfo-0001128840
-wfo-1200116761,Matteuccia struthiopteris subsp. struthiopteris,scientificNameAuthorship,(L.) Tod.,NA
-wfo-1200146616,Osmunda lancea f. intermedia,taxonomicStatus,unchecked,synonym
-wfo-1200146616,Osmunda lancea f. intermedia,acceptedNameUsageID,NA,wfo-1000038124
-wfo-1200148608,Osmunda biformis f. divisa,taxonomicStatus,unchecked,synonym
-wfo-1200148608,Osmunda biformis f. divisa,acceptedNameUsageID,NA,wfo-0000750727
-wfo-0001391901,Dryopteris parasitica var. violascens,taxonomicStatus,unchecked,synonym
-wfo-0001391901,Dryopteris parasitica var. violascens,acceptedNameUsageID,NA,wfo-0001107250
-wfo-0001390907,Dryopteris parasitica var. glabrindusiatum,taxonomicStatus,unchecked,synonym
-wfo-0001390907,Dryopteris parasitica var. glabrindusiatum,acceptedNameUsageID,NA,wfo-0001107250
-wfo-0001110096,Dryopteris parasitica,taxonomicStatus,unchecked,synonym
-wfo-0001110096,Dryopteris parasitica,acceptedNameUsageID,NA,wfo-0000151532
-wfo-0001380311,Dryopteris parasiticum var. decurtata,scientificName,Dryopteris parasiticum var. decurtata,Dryopteris parasitica var. decurtata
-wfo-0001380311,Dryopteris parasiticum var. decurtata,scientificNameAuthorship,(Bailey) Domin,(F.M.Bailey) Domin
-wfo-0001380311,Dryopteris parasiticum var. decurtata,taxonomicStatus,unchecked,synonym
-wfo-0001380311,Dryopteris parasiticum var. decurtata,acceptedNameUsageID,NA,wfo-0001107250
-wfo-0001373526,Lygodium volubile var. lucens,scientificNameAuthorship,Farw.,(Kaulf.) Farw.
-wfo-0001373523,Lygodium volubile var. acuminatum,scientificNameAuthorship,(Sturm) Farw.,(J.W.Sturm) Farw.
-wfo-0000145896,Hymenophyllum gardnerianum,scientificNameAuthorship,Sturm.,J.W.Sturm
-wfo-1200106641,Hemianemia tomentosa var. oblonga,scientificNameAuthorship,(Sturm) C.F. Reed,(J.W.Sturm) C.F. Reed
-wfo-0001371558,Hemianemia tomentosa var. oblonga,scientificNameAuthorship,(Sturm) C.F.Reed,(J.W.Sturm) C.F.Reed
-wfo-0001409733,Anemia tomentosa var. oblonga,scientificNameAuthorship,(Sturm) Farw.,(J.W.Sturm) Farw.
-wfo-1000072359,Trichomanes eximium,scientificNameAuthorship,Kunze ex Sturm,Kunze ex J.W.Sturm
-wfo-0001112192,Hymenophyllum karstenianum,scientificNameAuthorship,Sturm,J.W.Sturm
-wfo-0000145849,Hymenophyllum chrysothrix,scientificNameAuthorship,Sturm,J.W.Sturm
-wfo-0000145857,Hymenophyllum cubense,scientificNameAuthorship,Sturm,J.W.Sturm
-wfo-0000145822,Hymenophyllum bibraianum,scientificNameAuthorship,Sturm,J.W.Sturm
-wfo-0000147449,Notholaena albidula,(record),present,deprecated: dropped
-wfo-0000147445,Notholaena albida,nomenclaturalStatus,NA,invalid
-wfo-0000146279,Neuromanes affine,nomenclaturalStatus,NA,invalid
-wfo-0001116512,Trichomanes acuto-obtusum,acceptedNameUsageID,wfo-0001117514,wfo-0001117769
-wfo-0000146577,Trichomanes obtusum,acceptedNameUsageID,wfo-0001108943,wfo-0001117514
-wfo-1000071608,Polypodium decurrens,nomenclaturalStatus,illegitimate,NA
-wfo-1000071757,Polypodium longifolium,nomenclaturalStatus,illegitimate,NA
-wfo-0000148193,Drynaria revoluta,nomenclaturalStatus,NA,invalid
-wfo-1200067814,Gleichenia excelsa,nomenclaturalStatus,NA,valid
-wfo-0001127161,Gleichenia excelsa,nomenclaturalStatus,NA,invalid
-wfo-0000144827,Gleichenia mucronata,scientificNameAuthorship,Reinw.; J.Sm.,Reinw. ex J.Sm.
-wfo-0000144827,Gleichenia mucronata,nomenclaturalStatus,NA,invalid
-wfo-0001116689,Alsophila lepifera,nomenclaturalStatus,valid,invalid
-wfo-0001255330,Alsophila caudata,nomenclaturalStatus,NA,invalid
-wfo-1000073597,Cyathea petiolata,nomenclaturalStatus,NA,invalid
-wfo-0001117571,Trichomanes aculeatum,nomenclaturalStatus,NA,invalid
-wfo-1000072362,Trichomanes gemmatum,nomenclaturalStatus,NA,valid
-wfo-0000146492,Trichomanes gemmatum,nomenclaturalStatus,valid,invalid
-wfo-0000146451,Trichomanes curvatum,nomenclaturalStatus,NA,invalid
-wfo-1200102454,Cephalomanes atrovirens subsp. atrovirens,scientificName,Cephalomanes atrovirens subsp. atrovirens,Cephalomanes atrovirens f. atrovirens
-wfo-1200102454,Cephalomanes atrovirens subsp. atrovirens,scientificNameAuthorship,C.Presl,NA
-wfo-1200102454,Cephalomanes atrovirens subsp. atrovirens,taxonRank,subspecies,form
-wfo-1200009677,Trichomanes javanicum var. boryanum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-1200104930,Trichomanes javanicum var. wilkesii,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-1200104927,Trichomanes javanicum var. australicum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0000157964,Cephalomanes alatum,scientificNameAuthorship,Pr.,C.Presl
-wfo-0000157964,Cephalomanes alatum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0001359211,Cephalomanes atrovirens subsp. boryanum,parentNameUsageID,wfo-0001035049,NA
-wfo-0001359211,Cephalomanes atrovirens subsp. boryanum,taxonomicStatus,accepted,synonym
-wfo-0001359211,Cephalomanes atrovirens subsp. boryanum,acceptedNameUsageID,NA,wfo-0001118541
-wfo-0000145636,Cephalomanes alatum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0000146107,Lacostea boryana,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0000146409,Trichomanes australicum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0001226260,Trichomanes boryanum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0001231966,Cephalomanes australicum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0001231969,Cephalomanes wilkesii,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-1000072343,Trichomanes alatum,acceptedNameUsageID,wfo-0001359211,wfo-0001118541
-wfo-0000157959,Trichomanes atrovirens,scientificNameAuthorship,Kunze,(C.Presl) Kunze
-wfo-0000157959,Trichomanes atrovirens,acceptedNameUsageID,wfo-1200102454,wfo-0001035049
-wfo-1200104926,Trichomanes javanicum var. atrovirens,acceptedNameUsageID,wfo-1200102454,wfo-0001035049
-wfo-0000146618,Trichomanes rhomboideum,nomenclaturalStatus,NA,invalid
-wfo-0000140433,Davallia alata,nomenclaturalStatus,NA,valid
-wfo-0000140435,Davallia alata,nomenclaturalStatus,illegitimate,invalid
-wfo-0000141204,Microlepia cristata,nomenclaturalStatus,NA,invalid
-wfo-0000140757,Leucostegia affinis,nomenclaturalStatus,NA,invalid
-wfo-0001265524,Leucostegia hirsuta,nomenclaturalStatus,NA,invalid
-wfo-0001256996,Odontoloma pulchellum,nomenclaturalStatus,NA,invalid
-wfo-0001122055,Lindsaea adiantoides,nomenclaturalStatus,valid,invalid
-wfo-0001124855,Nephrolepis trichomanoides,nomenclaturalStatus,NA,invalid
-wfo-0000144426,Polystichum obtusum,nomenclaturalStatus,valid,invalid
-wfo-0001117851,Lastrea propinqua,nomenclaturalStatus,NA,invalid
-wfo-0000152128,Lastrea exigua,nomenclaturalStatus,NA,invalid
-wfo-0000152406,Lastrea viscosa,scientificNameAuthorship,(Baker) J.Sm. ex Bedd.,J.Sm.
-wfo-0000152406,Lastrea viscosa,nomenclaturalStatus,NA,invalid
-wfo-0000152403,Lastrea verrucosa,nomenclaturalStatus,NA,invalid
-wfo-0000152358,Lastrea similis,nomenclaturalStatus,NA,invalid
-wfo-0000152202,Lastrea lata,nomenclaturalStatus,NA,invalid
-wfo-0000143908,Nephrodium mucronatum,nomenclaturalStatus,NA,invalid
-wfo-1000073592,Nephrodium hirsutum,nomenclaturalStatus,NA,invalid
-wfo-0000144016,Nephrodium simplicifolium,nomenclaturalStatus,NA,invalid
-wfo-1000073591,Nephrodium abruptum,scientificNameAuthorship,(Blume) J.Sm.,J.Sm.
-wfo-1000073591,Nephrodium abruptum,nomenclaturalStatus,NA,invalid
-wfo-1000073591,Nephrodium abruptum,taxonomicStatus,synonym,unchecked
-wfo-1000073591,Nephrodium abruptum,acceptedNameUsageID,wfo-1000028750,NA
-wfo-1000074433,Nephrodium acrostichoides,scientificNameAuthorship,(Desv.) J.Sm.,J.Sm.
-wfo-1000074433,Nephrodium acrostichoides,nomenclaturalStatus,NA,invalid
-wfo-1000074433,Nephrodium acrostichoides,acceptedNameUsageID,wfo-0000152909,wfo-0001118430
-wfo-0000144588,Sagenia platyphylla,nomenclaturalStatus,NA,invalid
-wfo-0000157746,Sagenia martinicense,taxonomicStatus,unchecked,synonym
-wfo-0000157746,Sagenia martinicense,acceptedNameUsageID,NA,wfo-0001109387
-wfo-0000144577,Sagenia intermedia,nomenclaturalStatus,NA,invalid
-wfo-0000154273,Callipteris vittiformis,nomenclaturalStatus,NA,invalid
-wfo-0000162930,Neottopteris stipitata,nomenclaturalStatus,NA,invalid
-wfo-0000163046,Thamnopteris musifolia,scientificNameAuthorship,(Mett.) C.Presl,(J.Sm.) C.Presl
-wfo-0000163046,Thamnopteris musifolia,nomenclaturalStatus,NA,invalid
-wfo-0000162923,Neottopteris musifolia,nomenclaturalStatus,NA,invalid
-wfo-1000072686,Asplenium spathulinum,nomenclaturalStatus,NA,valid
-wfo-1000072693,Asplenium oxyphyllum,nomenclaturalStatus,illegitimate,invalid
-wfo-1200024425,Asplenium oxyphyllum,taxonomicStatus,unchecked,synonym
-wfo-1200024425,Asplenium oxyphyllum,acceptedNameUsageID,NA,wfo-0001118523
-wfo-0001122611,Asplenium platyphyllum,nomenclaturalStatus,illegitimate,valid
-wfo-1000072889,Asplenium platyphyllum,nomenclaturalStatus,NA,invalid
-wfo-0000158895,Asplenium scandens,scientificNameAuthorship,Houlston & T.Moore,J.Sm. ex Houlston & T.Moore
-wfo-0000158884,Asplenium scandens,nomenclaturalStatus,valid,invalid
-wfo-0000153482,Asplenium calophyllum,nomenclaturalStatus,NA,invalid
-wfo-0000158247,Asplenium persicifolium,nomenclaturalStatus,valid,invalid
-wfo-0000158661,Asplenium salicinum,nomenclaturalStatus,NA,invalid
-wfo-0000158362,Asplenium prionurus,nomenclaturalStatus,NA,invalid
-wfo-0000158362,Asplenium prionurus,taxonomicStatus,unchecked,synonym
-wfo-0000158362,Asplenium prionurus,acceptedNameUsageID,NA,wfo-0001122598
-wfo-0001128291,Diplazium brevisorum,nomenclaturalStatus,NA,invalid
-wfo-0001128291,Diplazium brevisorum,taxonomicStatus,unchecked,synonym
-wfo-0001128291,Diplazium brevisorum,acceptedNameUsageID,NA,wfo-0000154758
-wfo-0000154477,Diplazium ebenum,nomenclaturalStatus,NA,invalid
-wfo-1000072539,Asplenium tomentosum,nomenclaturalStatus,illegitimate,NA
-wfo-1000073030,Asplenium tomentosum,nomenclaturalStatus,illegitimate,NA
-wfo-0001112297,Asplenium tomentosum,nomenclaturalStatus,NA,valid
-wfo-0000154465,Diplazium deflexum,nomenclaturalStatus,NA,invalid
-wfo-0000154375,Diplazium affine,nomenclaturalStatus,NA,invalid
-wfo-0000150835,Pteris connexa,nomenclaturalStatus,NA,invalid
-wfo-0000150859,Pteris decussata,nomenclaturalStatus,NA,invalid
-wfo-0000150775,Pteris asperiuscula,scientificNameAuthorship,Willd.; Pr.,Willd. ex C.Presl.
-wfo-0000150775,Pteris asperiuscula,nomenclaturalStatus,NA,invalid
-wfo-1000074972,Pteris asperula,nomenclaturalStatus,NA,valid
-wfo-0000150776,Pteris asperula,nomenclaturalStatus,NA,invalid
-wfo-0000150880,Pteris distans,nomenclaturalStatus,valid,invalid
-wfo-0001236530,Pteris luschnathiana,scientificNameAuthorship,(Kl.) Baker,(Klotzsch) Baker
-wfo-1000072125,Pteris propinqua,nomenclaturalStatus,NA,invalid
-wfo-0000150937,Pteris heterodactyla,scientificNameAuthorship,Reinw.; J.Sm.,Reinw. ex J.Sm.
-wfo-0000150937,Pteris heterodactyla,nomenclaturalStatus,NA,invalid
-wfo-0000151045,Pteris opaca,nomenclaturalStatus,valid,invalid
-wfo-0000148355,Gymnopteris subrepanda,nomenclaturalStatus,NA,invalid
-wfo-0001266994,Gymnopteris trilobata,nomenclaturalStatus,NA,invalid
-wfo-0000162800,Gymnopteris turckheimii,taxonomicStatus,unchecked,synonym
-wfo-0000162800,Gymnopteris turckheimii,acceptedNameUsageID,NA,wfo-0001036069
-wfo-0000148337,Gymnopteris normalis,nomenclaturalStatus,NA,invalid
-wfo-0001260644,Photinopteris simplex,nomenclaturalStatus,NA,invalid
-wfo-0001117810,Photinopteris speciosa,scientificNameAuthorship,Bl.; Pr.,Blume ex C.Presl
-wfo-0001260646,Photinopteris horsfieldii,nomenclaturalStatus,NA,invalid
-wfo-0000142538,Cyrtogonium sinuosum,nomenclaturalStatus,NA,invalid
-wfo-0000142531,Cyrtogonium laciniatum,nomenclaturalStatus,NA,invalid
-wfo-0000157877,Polybotrya hamiltoniana,scientificNameAuthorship,Pr.,C.Presl
-wfo-0000157877,Polybotrya hamiltoniana,taxonomicStatus,unchecked,synonym
-wfo-0000157877,Polybotrya hamiltoniana,acceptedNameUsageID,NA,wfo-0000146778
-wfo-0001114888,Polybotrya articulata,nomenclaturalStatus,NA,invalid
-wfo-1200117784,Polybotrya articulata,taxonomicStatus,unchecked,synonym
-wfo-1200117784,Polybotrya articulata,acceptedNameUsageID,NA,wfo-0001114889
-wfo-0000144185,Polybotrya aspidioides,taxonomicStatus,unchecked,synonym
-wfo-0000144185,Polybotrya aspidioides,acceptedNameUsageID,NA,wfo-1000079331
-wfo-0000157876,Polybotrya aspleniifolia,scientificNameAuthorship,Pr.,C.Presl
-wfo-0000157876,Polybotrya aspleniifolia,taxonomicStatus,unchecked,synonym
-wfo-0000157876,Polybotrya aspleniifolia,acceptedNameUsageID,NA,wfo-0000146739
-wfo-1200144393,Polybotrya appendiculata var. marginata,taxonomicStatus,unchecked,synonym
-wfo-1200144393,Polybotrya appendiculata var. marginata,acceptedNameUsageID,NA,wfo-0001114885
-wfo-0001265550,Polybotrya apiifolia,nomenclaturalStatus,NA,invalid
-wfo-0001125293,Egenolfia serrulata,scientificNameAuthorship,(J.Sm.) Fée,(J.Sm. ex Fée) Fée
-wfo-0001125293,Egenolfia serrulata,taxonomicStatus,unchecked,synonym
-wfo-0001125293,Egenolfia serrulata,acceptedNameUsageID,NA,wfo-0001257605
-wfo-0001125292,Polybotrya serrulata,nomenclaturalStatus,NA,invalid
-wfo-0000148141,Drynaria dubia,nomenclaturalStatus,NA,invalid
-wfo-0000148203,Drynaria subfalcata,nomenclaturalStatus,NA,invalid
-wfo-0000148166,Drynaria longissima,nomenclaturalStatus,NA,invalid
-wfo-0000148208,Drynaria undulata,nomenclaturalStatus,NA,invalid
-wfo-0000150137,Polypodium tenuilore,scientificNameAuthorship,(J.Sm.) Kze.; Mett.,Kunze ex Mett.
-wfo-0000148205,Drynaria tenuiloris,nomenclaturalStatus,NA,invalid
-wfo-0000148146,Drynaria glauca,nomenclaturalStatus,NA,invalid
-wfo-0000150261,Pyrrosia splendens,scientificNameAuthorship,(Presl) Ching,(C.Presl) Ching
-wfo-0000148777,Niphobolus splendens,nomenclaturalStatus,NA,invalid
-wfo-0001118378,Goniopteris aspera,scientificNameAuthorship,C.Presl,(C.Presl) C.Presl
-wfo-0001118378,Goniopteris aspera,nomenclaturalStatus,NA,valid
-wfo-1000073586,Goniopteris aspera,nomenclaturalStatus,NA,invalid
-wfo-0000147675,Notholaena densa,nomenclaturalStatus,NA,invalid
-wfo-0000150154,Polypodium trichodes,(record),present,deprecated: dropped
-wfo-0000150153,Polypodium trichodes,scientificNameAuthorship,Reinw.; J.Sm.,Reinw. ex J.Sm.
-wfo-0000150153,Polypodium trichodes,nomenclaturalStatus,NA,invalid
-wfo-0000149217,Polypodium asperulum,nomenclaturalStatus,NA,invalid
-wfo-0000149925,Polypodium recedens,nomenclaturalStatus,NA,invalid
-wfo-0001124330,Hemiphlebium hymenoides,taxonomicStatus,unchecked,synonym
-wfo-0001124330,Hemiphlebium hymenoides,acceptedNameUsageID,NA,wfo-0001112259
-wfo-0001118500,Feea osmundoides,taxonomicStatus,unchecked,synonym
-wfo-0001118500,Feea osmundoides,acceptedNameUsageID,NA,wfo-0000146580
-wfo-1200107018,Trichomanes proliferum f. minutum,nomenclaturalStatus,invalid,NA
-wfo-0001117497,Gonocormus saxifragoides,taxonomicStatus,unchecked,synonym
-wfo-0001117497,Gonocormus saxifragoides,acceptedNameUsageID,NA,wfo-0000145702
-wfo-0001117493,Trichomanes viridans,scientificNameAuthorship,Mett.; Kuhn,Mett. ex Kuhn
-wfo-0000146662,Trichomanes titibuense,scientificNameAuthorship,(H.Ito) S.K.Wu,(H.Itô) S.K.Wu
-wfo-0001336226,Crepidomanes titibuense,scientificNameAuthorship,(H.Ito) Nakaike,(H.Itô) Nakaike
-wfo-0001116539,Lacosteopsis titibuensis,scientificNameAuthorship,(H.Ito) Nakaike,(H.Itô) Nakaike
-wfo-0001116538,Vandenboschia titibuensis,scientificNameAuthorship,H.Ito,H.Itô
-wfo-0000145688,Crepidomanes majorae,scientificNameAuthorship,(Watts) Wakef.,(Watts) N.A.Wakef.
-wfo-0000145688,Crepidomanes majorae,parentNameUsageID,wfo-4100006929,NA
-wfo-0000145688,Crepidomanes majorae,taxonomicStatus,accepted,synonym
-wfo-0000145688,Crepidomanes majorae,acceptedNameUsageID,NA,wfo-0000157949
-wfo-0000145719,Crepidopteris australiensis,scientificNameAuthorship,(Domin) Wakef.,(Domin) N.A.Wakef.
-wfo-0000145720,Crepidopteris draytonianum,scientificNameAuthorship,(Brack.) Degener & I.Deg.,(Brack.) O.Deg. & I.Deg.
-wfo-0000157965,Didymoglossum brevipes,(record),present,deprecated: dropped
-wfo-0000145670,Crepidomanes brevipes,scientificNameAuthorship,(Presl) Copel.,(C.Presl) Copel.
-wfo-0000145667,Crepidomanes barnardianum,scientificNameAuthorship,(Bailey) Tindale,(F.M.Bailey) Tindale
-wfo-0000145753,Didymoglossum minutulum,scientificNameAuthorship,C.Presl,(Gaudich.) C.Presl
-wfo-0000145724,Crepidopteris wildii,scientificNameAuthorship,(Bailey) Wakef.,(F.M.Bailey) N.A.Wakef.
-wfo-0000157952,Crepidopteris wildii,scientificNameAuthorship,(Bailey) N.A.Wakef.,(F.M.Bailey) N.A.Wakef.
-wfo-0000157952,Crepidopteris wildii,taxonomicStatus,unchecked,synonym
-wfo-0000157952,Crepidopteris wildii,acceptedNameUsageID,NA,wfo-0000145683
-wfo-0000146315,Reediella wildii,scientificNameAuthorship,(Bailey) Pic.Serm.,(F.M.Bailey) Pic.Serm.
-wfo-0000146309,Reediella apicilaris,scientificNameAuthorship,(Fourn.) Pic.Serm.,(E.Fourn.) Pic.Serm.
-wfo-0000145684,Crepidomanes humile,scientificNameAuthorship,(Forst.) K.Iwats.,(G.Forst.) K.Iwats.
-wfo-0001110836,Asplenium erectum var. usambarense,parentNameUsageID,NA,wfo-0001108072
-wfo-0001110836,Asplenium erectum var. usambarense,taxonomicStatus,synonym,accepted
-wfo-0001110836,Asplenium erectum var. usambarense,acceptedNameUsageID,wfo-0001110836,NA
-wfo-0001108072,Asplenium erectum,parentNameUsageID,NA,wfo-4000003342
-wfo-0001108072,Asplenium erectum,taxonomicStatus,synonym,accepted
-wfo-0001108072,Asplenium erectum,acceptedNameUsageID,wfo-0001108072,NA
-wfo-0001360374,Hypolepis rugosula subsp. villosoviscida,parentNameUsageID,NA,wfo-0001111451
-wfo-0001360374,Hypolepis rugosula subsp. villosoviscida,taxonomicStatus,synonym,accepted
-wfo-0001360374,Hypolepis rugosula subsp. villosoviscida,acceptedNameUsageID,wfo-0001360374,NA
-wfo-0001360379,Hypolepis rugosula subsp. rufobarbata,parentNameUsageID,NA,wfo-0001111451
-wfo-0001360379,Hypolepis rugosula subsp. rufobarbata,taxonomicStatus,synonym,accepted
-wfo-0001360379,Hypolepis rugosula subsp. rufobarbata,acceptedNameUsageID,wfo-0001360379,NA
-wfo-0001360377,Hypolepis rugosula subsp. rudis,parentNameUsageID,NA,wfo-0001111451
-wfo-0001360377,Hypolepis rugosula subsp. rudis,taxonomicStatus,synonym,accepted
-wfo-0001360377,Hypolepis rugosula subsp. rudis,acceptedNameUsageID,wfo-0001360377,NA
-wfo-0001360378,Hypolepis rugosula subsp. lactea,parentNameUsageID,NA,wfo-0001111451
-wfo-0001360378,Hypolepis rugosula subsp. lactea,taxonomicStatus,synonym,accepted
-wfo-0001360378,Hypolepis rugosula subsp. lactea,acceptedNameUsageID,wfo-0001360378,NA
-wfo-1200103413,Hypolepis rugosula subsp. archboldii,parentNameUsageID,NA,wfo-0001111451
-wfo-1200103413,Hypolepis rugosula subsp. archboldii,taxonomicStatus,synonym,accepted
-wfo-1200103413,Hypolepis rugosula subsp. archboldii,acceptedNameUsageID,wfo-1200103413,NA
-wfo-0000140989,Hypolepis tenuifolia,parentNameUsageID,wfo-4000018857,NA
-wfo-0000140989,Hypolepis tenuifolia,taxonomicStatus,accepted,unchecked
-wfo-0000140928,Hypolepis boryana,acceptedNameUsageID,wfo-0000140989,wfo-0001116633
-wfo-0000140240,Adiantum arborescens,acceptedNameUsageID,wfo-0000140989,wfo-0001116633
-wfo-0001274385,Hypolepis rigescens,parentNameUsageID,NA,wfo-4000018857
-wfo-0001274385,Hypolepis rigescens,taxonomicStatus,synonym,accepted
-wfo-0001274385,Hypolepis rigescens,acceptedNameUsageID,wfo-0001274385,NA
-wfo-0001120864,Hypolepis ambigua,parentNameUsageID,NA,wfo-4000018857
-wfo-0001120864,Hypolepis ambigua,taxonomicStatus,synonym,accepted
-wfo-0001120864,Hypolepis ambigua,acceptedNameUsageID,wfo-0001120864,NA
-wfo-0001427658,Asplenium × alternifolium nothosubsp. alternifolium,scientificName,Asplenium × alternifolium nothosubsp. alternifolium,Asplenium alternifolium subsp. alternifolium
-wfo-1200024939,Equisetum × moorei nothosubsp. nipponicum,scientificName,Equisetum × moorei nothosubsp. nipponicum,Equisetum moorei subsp. nipponicum
+wfo-0001117579,Trichomanes yandinense,scientificNameAuthorship,Bail.,F.M.Bailey
+wfo-0000151120,Pteris regularis,scientificNameAuthorship,Bail.,E.Bailey
+wfo-0001120379,Polypodium aspidioides,scientificNameAuthorship,Bail.,F.M.Bailey
+wfo-0001120379,Polypodium aspidioides,nomenclaturalStatus,illegitimate,NA
+wfo-0001423140,Grammitis wooroonooran,scientificNameAuthorship,(Bail.) Christenh.,(F.M.Bailey) Christenh.
+wfo-1000005030,Hymenasplenium wildii,scientificNameAuthorship,(Bail.) D.J.Ohlsen,(F.M.Bailey) D.J.Ohlsen
+wfo-0000161423,Asplenium wildii,scientificNameAuthorship,Bail.,F.M.Bailey
+wfo-0000161423,Asplenium wildii,parentNameUsageID,wfo-4000003342,NA
+wfo-0000161423,Asplenium wildii,taxonomicStatus,accepted,synonym
+wfo-0000161423,Asplenium wildii,acceptedNameUsageID,NA,wfo-1000005030
+wfo-0000158353,Asplenium prescottianum,taxonomicStatus,unchecked,synonym
+wfo-0000158353,Asplenium prescottianum,acceptedNameUsageID,NA,wfo-0000154582
+wfo-0000158349,Asplenium prenticei,scientificNameAuthorship,Bail.,F.M.Bailey
+wfo-0000158347,Asplenium prenticei,taxonomicStatus,unchecked,synonym
+wfo-0000158347,Asplenium prenticei,acceptedNameUsageID,NA,wfo-0000154612
+wfo-0000148530,Leptochilus taylorii,scientificNameAuthorship,(Bailey) C.Chr.,(F.M.Bailey) C.Chr.
+wfo-0001261803,Acrostichum taylorii,scientificNameAuthorship,Bail.,F.M.Bailey
+wfo-0000146708,Vandenboschia johnstonensis,scientificNameAuthorship,(Bailey) Copel.,(F.M.Bailey) Copel.
+wfo-0001120343,Vittaria wooroonooran,scientificNameAuthorship,Bail.,F.M.Bailey
+wfo-0001120342,Scleroglossum wooroonooran,scientificNameAuthorship,(Bailey) C.Chr.,(F.M.Bailey) C.Chr.
+wfo-0001326974,Polypodium punctatum f. lobatum,scientificNameAuthorship,(Bailey) Domin,(F.M.Bailey) Domin
+wfo-0001326974,Polypodium punctatum f. lobatum,taxonomicStatus,unchecked,synonym
+wfo-0001326974,Polypodium punctatum f. lobatum,acceptedNameUsageID,NA,wfo-0001286849
+wfo-0001348539,Lycopodioides brisbanensis,scientificNameAuthorship,(Bailey) Kuntze,(F.M.Bailey) Kuntze
+wfo-0001348538,Lycopodioides bakeriana,scientificNameAuthorship,(Bailey) Kuntze,(F.M.Bailey) Kuntze
+wfo-0000140962,Hypolepis papuana,scientificNameAuthorship,Bailey,F.M.Bailey
+wfo-0000157903,Dryopteris tropica,scientificNameAuthorship,(Bailey) Domin,(F.M.Bailey) Domin
+wfo-0001343284,Parapolystichum rufescens,parentNameUsageID,NA,wfo-4000028126
+wfo-0001343284,Parapolystichum rufescens,taxonomicStatus,synonym,accepted
+wfo-0001343284,Parapolystichum rufescens,acceptedNameUsageID,wfo-0001343284,NA
+wfo-0001227459,Microsorum sessile,scientificNameAuthorship,(Kaulf. ex Kuntze) Fée,(Kaulf. ex Kunze) Fée
+wfo-0001118013,Pyrrosia confluens var. confluens,parentNameUsageID,NA,wfo-0001118012
+wfo-0001118013,Pyrrosia confluens var. confluens,nomenclaturalStatus,NA,valid
+wfo-0001118013,Pyrrosia confluens var. confluens,taxonomicStatus,synonym,accepted
+wfo-0001118013,Pyrrosia confluens var. confluens,acceptedNameUsageID,wfo-0001118012,NA
+wfo-0000143219,Cheilanthes tenuissima,scientificNameAuthorship,Bailey,F.M.Bailey
+wfo-0000146775,Bolbitis neglecta,scientificNameAuthorship,(Bailey) C.V.Morton,(F.M.Bailey) C.V.Morton
+wfo-0000146775,Bolbitis neglecta,nomenclaturalStatus,NA,valid
+wfo-0000154943,Cheilanthes tenuissima,taxonomicStatus,unchecked,synonym
+wfo-0000154943,Cheilanthes tenuissima,acceptedNameUsageID,NA,wfo-0001286833
+wfo-0000148336,Gymnopteris neglecta,scientificNameAuthorship,Diels,(F.M.Bailey) Diels
+wfo-0000148492,Leptochilus neglectus,scientificNameAuthorship,(Bailey) C.Chr.,(F.M.Bailey) C.Chr.
+wfo-0001346731,Diploblechnum neglectum,parentNameUsageID,NA,wfo-4000011953
+wfo-0001346731,Diploblechnum neglectum,taxonomicStatus,synonym,accepted
+wfo-0001346731,Diploblechnum neglectum,acceptedNameUsageID,wfo-0001346731,NA
+wfo-0001409641,Adiantum hispidulum var. whitei,parentNameUsageID,NA,wfo-0001107915
+wfo-0001409641,Adiantum hispidulum var. whitei,taxonomicStatus,synonym,accepted
+wfo-0001409641,Adiantum hispidulum var. whitei,acceptedNameUsageID,wfo-0001409641,NA
