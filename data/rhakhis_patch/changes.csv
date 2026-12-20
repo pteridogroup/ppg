@@ -1,4 +1,765 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-1000075087,Drynaria robertsii,scientificName,Drynaria robertsii,Drynaria × robertsii
+wfo-1000070049,Xaglaomorpha robertsii,(record),present,deprecated: dropped
+wfo-0000147861,Aglaonaria robertsii,nomenclaturalStatus,NA,valid
+wfo-0000147861,Aglaonaria robertsii,taxonomicStatus,unchecked,synonym
+wfo-0000147861,Aglaonaria robertsii,acceptedNameUsageID,NA,wfo-1000075087
+wfo-1000079898,Drynaria deuansavanhii,parentNameUsageID,NA,wfo-4000012640
+wfo-1000079898,Drynaria deuansavanhii,taxonomicStatus,unchecked,accepted
+wfo-1000095796,Drynaria lineatisora,parentNameUsageID,NA,wfo-4000012640
+wfo-1000095796,Drynaria lineatisora,taxonomicStatus,unchecked,accepted
+wfo-0001230311,Drynaria coronans,parentNameUsageID,wfo-4000012640,NA
+wfo-0001230311,Drynaria coronans,nomenclaturalStatus,valid,invalid
+wfo-0001230311,Drynaria coronans,taxonomicStatus,accepted,synonym
+wfo-0001230311,Drynaria coronans,acceptedNameUsageID,NA,wfo-1200073486
+wfo-0000141608,Phymatodes coronans,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-0001117279,Polypodium coronans,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-0001117280,Pseudodrynaria coronans,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-0001230310,Pleopeltis coronans,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-1200073485,Polypodium coronans,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-1000071577,Polypodium conjugatum,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-0001122948,Drynaria esquirolii,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-0001125793,Aglaomorpha coronans,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-0001125794,Drynaria conjugata,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-1000073550,Drynaria conjugata,acceptedNameUsageID,wfo-0001230311,wfo-1200073486
+wfo-1200073486,Drynaria coronans,parentNameUsageID,NA,wfo-4000012640
+wfo-1200073486,Drynaria coronans,taxonomicStatus,unchecked,accepted
+wfo-1200146113,Cyrtomium macrophyllum f. minor,nomenclaturalStatus,valid,NA
+wfo-1200146113,Cyrtomium macrophyllum f. minor,taxonomicStatus,unchecked,synonym
+wfo-1200146113,Cyrtomium macrophyllum f. minor,acceptedNameUsageID,NA,wfo-0001115249
+wfo-1000090633,Cyrtomium lacrimipinnum,parentNameUsageID,NA,wfo-4000010535
+wfo-1000090633,Cyrtomium lacrimipinnum,taxonomicStatus,unchecked,accepted
+wfo-1000097016,Cyrtomium anomophyllum,taxonomicStatus,unchecked,synonym
+wfo-1000097016,Cyrtomium anomophyllum,acceptedNameUsageID,NA,wfo-0001035920
+wfo-1000090906,Arthropteris samoensis,parentNameUsageID,NA,wfo-4000003177
+wfo-1000090906,Arthropteris samoensis,taxonomicStatus,unchecked,accepted
+wfo-0000149061,Pleopeltis selligueoides,acceptedNameUsageID,wfo-0001269517,wfo-0001423237
+wfo-0000148910,Pleopeltis campyloneuroides,scientificNameAuthorship,Alderw.,(Baker) Alderw.
+wfo-0000148986,Pleopeltis linealifolia,scientificNameAuthorship,Alderw.,(Rosenst.) Alderw.
+wfo-0000149073,Pleopeltis spuria,scientificNameAuthorship,Alderw.,(Mett.) Alderw.
+wfo-0000149044,Pleopeltis regularis,scientificNameAuthorship,Alderw.,(Mett.) Alderw.
+wfo-0000147939,Colysis campyloneuroides,taxonomicStatus,synonym,unchecked
+wfo-0000147939,Colysis campyloneuroides,acceptedNameUsageID,wfo-0001269517,NA
+wfo-0001271660,Pleopeltis sarawakense,taxonomicStatus,unchecked,synonym
+wfo-0001271660,Pleopeltis sarawakense,acceptedNameUsageID,NA,wfo-0001228845
+wfo-0000149052,Pleopeltis sarawakensis,scientificNameAuthorship,Alderw.,(Baker) Alderw.
+wfo-0001271659,Neocheiropteris sarawakense,nomenclaturalStatus,valid,NA
+wfo-0001271659,Neocheiropteris sarawakense,taxonomicStatus,unchecked,synonym
+wfo-0001271659,Neocheiropteris sarawakense,acceptedNameUsageID,NA,wfo-0001228845
+wfo-0000150489,Syngramma campyloneuroides,scientificNameAuthorship,Baker Ridley,(Baker) Ridl.
+wfo-0000150489,Syngramma campyloneuroides,nomenclaturalStatus,NA,valid
+wfo-0000148993,Pleopeltis macrophylla,scientificNameAuthorship,Alderw.,(Blume) Alderw.
+wfo-0000145020,Gymnogramma campyloneuroides,taxonomicStatus,unchecked,synonym
+wfo-0000145020,Gymnogramma campyloneuroides,acceptedNameUsageID,NA,wfo-0001269517
+wfo-0001320258,Gymnogramma calomelanos f. albo-farinosa,taxonomicStatus,unchecked,synonym
+wfo-0001320258,Gymnogramma calomelanos f. albo-farinosa,acceptedNameUsageID,NA,wfo-0001107385
+wfo-0000141117,Ceropteris sulfurea,taxonomicStatus,unchecked,synonym
+wfo-0000141117,Ceropteris sulfurea,acceptedNameUsageID,NA,wfo-0001109230
+wfo-0000141031,Ceropteris austroamericana,taxonomicStatus,unchecked,synonym
+wfo-0000141031,Ceropteris austroamericana,acceptedNameUsageID,NA,wfo-0001112249
+wfo-0000145746,Gymnogramma martensii,taxonomicStatus,unchecked,synonym
+wfo-0000145746,Gymnogramma martensii,acceptedNameUsageID,NA,wfo-0001107385
+wfo-1000074599,Gymnogramma martensii,scientificNameAuthorship,Bory; Kze.,Bory ex Kunze
+wfo-0001376572,Pityrogramma calomelanos var. distans,scientificNameAuthorship,Urb.,(Link) Urb.
+wfo-0001124113,Gymnogramma calomelas,nomenclaturalStatus,NA,superfluous
+wfo-0000141047,Ceropteris decomposita,scientificNameAuthorship,Underw. & Benedict,(Baker) Underw. & Benedict
+wfo-0001112283,Pityrogramma chrysoconia,scientificNameAuthorship,Maxon ex Domin,(Desv.) Maxon ex Domin
+wfo-0000141108,Ceropteris pulchella,scientificNameAuthorship,Underw. & Benedict,(Linden ex T.Moore) Link ex Underw. & Benedict
+wfo-0001391141,Ceropteris tartarea var. ornithopteris,taxonomicStatus,unchecked,synonym
+wfo-0001391141,Ceropteris tartarea var. ornithopteris,acceptedNameUsageID,NA,wfo-0001112283
+wfo-0000150339,Psilogramme pulchella,scientificNameAuthorship,(Linden ex Moore) Pitt.,(Linden ex T.Moore) Pittier
+wfo-0000150339,Psilogramme pulchella,taxonomicStatus,unchecked,synonym
+wfo-0000150339,Psilogramme pulchella,acceptedNameUsageID,NA,wfo-0001284200
+wfo-0001279344,Gymnogramma pulchella,scientificNameAuthorship,Linden,Linden ex T.Moore
+wfo-0001284200,Pityrogramma pulchella,scientificNameAuthorship,Domin,(Linden ex T.Moore) Domin
+wfo-0000150238,Psilogramme domingensis,scientificNameAuthorship,Underw.,(Baker) Underw.
+wfo-0000150220,Psilogramme caracasana,scientificNameAuthorship,(Baker) Pitt.,(Baker) Pittier
+wfo-0000150220,Psilogramme caracasana,taxonomicStatus,unchecked,synonym
+wfo-0000150220,Psilogramme caracasana,acceptedNameUsageID,NA,wfo-0001042254
+wfo-0001119123,Asplenium asplenioides,scientificNameAuthorship,(A.C.Sm.) Pitt.,(A.C.Sm.) Pittier
+wfo-0000150259,Psilogramme hookeri,scientificNameAuthorship,(J.Sm. ex Bak.) Pitt.,(J.Sm. ex Baker) Pittier
+wfo-0000150259,Psilogramme hookeri,taxonomicStatus,unchecked,synonym
+wfo-0000150259,Psilogramme hookeri,acceptedNameUsageID,NA,wfo-0001112262
+wfo-0000154903,Gymnogramma regnelliana,scientificNameAuthorship,Christ,(Mett. ex Baker) Christ
+wfo-0000154903,Gymnogramma regnelliana,taxonomicStatus,unchecked,synonym
+wfo-0000154903,Gymnogramma regnelliana,acceptedNameUsageID,NA,wfo-1000079621
+wfo-1000074120,Gymnogramma regnelliana,scientificNameAuthorship,(Mett.) Christ,(Mett. ex Baker) Christ
+wfo-0000149366,Pellaea regnelliana,scientificNameAuthorship,Prantl,(Mett. ex Baker) Prantl
+wfo-0001422391,Hemionitis regnelliana,scientificNameAuthorship,(Mett.; Bak.) Christenh.,(Mett. ex Baker) Christenh.
+wfo-0001422637,Hemionitis ornithopus,scientificNameAuthorship,(Mett.; Bak.) Christenh.,(Mett. ex Hook. & Baker) Christenh.
+wfo-1000074768,Ctenopteris subsessilis,scientificNameAuthorship,(Bak.) Copel.,(Baker) Copel.
+wfo-0001119049,Ctenopteris subsessilis,taxonomicStatus,unchecked,synonym
+wfo-0001119049,Ctenopteris subsessilis,acceptedNameUsageID,NA,wfo-0001119639
+wfo-0000145078,Ctenopteris subsecundo-dissecta,taxonomicStatus,unchecked,synonym
+wfo-0000145078,Ctenopteris subsecundo-dissecta,acceptedNameUsageID,NA,wfo-0001036051
+wfo-1000074764,Ctenopteris kalbreyeri,scientificNameAuthorship,(Bak.) Copel.,(Baker) Copel.
+wfo-0001118983,Ctenopteris kalbreyeri,taxonomicStatus,unchecked,synonym
+wfo-0001118983,Ctenopteris kalbreyeri,acceptedNameUsageID,NA,wfo-0001115519
+wfo-0001120589,Thelypteris sprucei,scientificNameAuthorship,(Bak.) Ching,(Baker) Ching
+wfo-0001119582,Thelypteris microbasis,scientificNameAuthorship,(Bak.Hook. & Baker) Tardieu,(Baker) Tardieu
+wfo-0001227677,Thelypteris elwesii,scientificNameAuthorship,(Bak.Hook. & Baker) Ching,(Baker) Ching
+wfo-0001227643,Polypodium beddomei,scientificNameAuthorship,Baker ex Hook. & Baker,Baker
+wfo-0001227643,Polypodium beddomei,acceptedNameUsageID,wfo-1000020417,wfo-0001115948
+wfo-0001107435,Thelypteris beddomei,scientificNameAuthorship,(Bak.Hook. & Baker) Ching,(Baker) Ching
+wfo-0001254541,Sticherus milnei,scientificNameAuthorship,(Bak.Hook. & Baker) Ching,(Baker) Ching
+wfo-0001118629,Selaginella rossii,scientificNameAuthorship,(Bak.) Warb.,(Baker) Warb.
+wfo-0001421978,Selaginella miniatospora,scientificNameAuthorship,(Dalzell) Bak.,(Dalzell) Baker
+wfo-0001269954,Phymatodes powellii,scientificNameAuthorship,(Bak.Hook. & Baker) Ching,(Baker) Ching
+wfo-0001269953,Phymatodes melleri,scientificNameAuthorship,(Bak.Hook. & Baker) Ching,(Baker) Ching
+wfo-0001276405,Ophioglossum lusoafricanum,scientificNameAuthorship,Welw.; Prantl,Welw. ex Prantl
+wfo-0001276403,Ophioglossum gracillimum,scientificNameAuthorship,Welw.; Bak.,Welw. ex Baker
+wfo-0000151383,Microschizaea robusta,scientificNameAuthorship,(Bak.Hook. & Baker) C.F.Reed,(Baker) C.F.Reed
+wfo-0000151381,Microschizaea malaccana,scientificNameAuthorship,(Bak.Hook. & Baker) C.F.Reed,(Baker) C.F.Reed
+wfo-0001219147,Meringium triangulare,scientificNameAuthorship,(Bak.Hook. & Baker) Copel.,(Baker) Copel.
+wfo-0000146178,Mecodium mnioides,scientificNameAuthorship,(Bak.Hook. & Baker) Copel.,(Baker) Copel.
+wfo-0000146132,Macroglena gemmata,scientificNameAuthorship,(J.Sm. ex Bak.Hook. & Baker) Copel.,(J.Sm. ex Baker) Copel.
+wfo-0000146264,Microtrichomanes armstrongii,scientificNameAuthorship,(Bak.Hook. & Baker) Copel.,(Baker) Copel.
+wfo-0000145658,Craspedophyllum armstrongii,scientificNameAuthorship,(Bak.Hook. & Baker) Rae ex Copel.,(Baker) Rae ex Copel.
+wfo-0000148994,Pleopeltis maingayi,scientificNameAuthorship,Alderw.,(Baker) Alderw.
+wfo-0000147952,Colysis maingayi,scientificNameAuthorship,(Bak.Hook. & Baker) H.Ito,(Baker) H.Ito
+wfo-0001231031,Afropteris barklyae,scientificNameAuthorship,(Bak.Hook. & Baker) Alston,(Baker) Alston
+wfo-0000157975,Didymoglossum melanopus,scientificNameAuthorship,(Bak.Hook. & Baker) Copel.,(Baker) Copel.
+wfo-0000158980,Asplenium schweinfurthii,scientificNameAuthorship,Bak.,Baker
+wfo-0000163374,Lomaria aggregata,scientificNameAuthorship,Col.,Colenso
+wfo-0000150253,Adiantum heteromorphum,scientificNameAuthorship,Col.,Col.; Field
+wfo-0000146435,Trichomanes cartilagineum,scientificNameAuthorship,Vieill. & Pansch.; v.d.B.,Vieill. & Pancher ex Bosch
+wfo-0001124332,Trichomanes setiferum,scientificNameAuthorship,Bak.; Jenm.,Baker ex Jenman
+wfo-0000149823,Polypodium percivalii,scientificNameAuthorship,Jenm.; Bak.,Jenman ex Baker
+wfo-0000149823,Polypodium percivalii,taxonomicStatus,unchecked,synonym
+wfo-0000149823,Polypodium percivalii,acceptedNameUsageID,NA,wfo-0001344282
+wfo-0000157828,Dryopteris percivalii,scientificNameAuthorship,C.Chr.,(Jenman ex Baker) C.Chr.
+wfo-0001120832,Lastrea decussata,taxonomicStatus,unchecked,synonym
+wfo-0001120832,Lastrea decussata,acceptedNameUsageID,NA,wfo-0001344282
+wfo-0000149825,Polypodium percivalii,scientificNameAuthorship,Jenman,Jenman ex Baker
+wfo-0001113616,Polypodium heterotrichum,scientificNameAuthorship,Bak.; Jenm.,Baker ex Jenman
+wfo-1000074763,Ctenopteris graveolens,scientificNameAuthorship,(Baker) Copel.,(Baker ex Jenman) Copel.
+wfo-0001118977,Ctenopteris graveolens,taxonomicStatus,unchecked,synonym
+wfo-0001118977,Ctenopteris graveolens,acceptedNameUsageID,NA,wfo-0001115504
+wfo-0001118976,Polypodium graveolens,scientificNameAuthorship,Bak.; Jenm.,Baker ex Jenman
+wfo-1000071501,Polypodium albopunctatum,scientificNameAuthorship,Baker ex Jenm.,Baker ex Jenman
+wfo-1000071501,Polypodium albopunctatum,nomenclaturalStatus,illegitimate,NA
+wfo-0001125051,Cyathea dissoluta,scientificNameAuthorship,Bak.; Jenm.,Baker ex Jenman
+wfo-0001128141,Asplenium diminutum,scientificNameAuthorship,Bak.; Jenm.,Baker ex Jenman
+wfo-0001128523,Acrostichum chartaceum,scientificNameAuthorship,Bak.; Jenm.,Baker ex Jenman
+wfo-0000150825,Pteris cervantesii,scientificNameAuthorship,Loud.; Kze.,Loudon ex Kunze
+wfo-0000150825,Pteris cervantesii,nomenclaturalStatus,NA,invalid
+wfo-0000145764,Gymnogramma massonii,scientificNameAuthorship,Loud. & Kunze,Loudon ex Kunze
+wfo-0000145764,Gymnogramma massonii,nomenclaturalStatus,NA,invalid
+wfo-0000145764,Gymnogramma massonii,taxonomicStatus,unchecked,synonym
+wfo-0000145764,Gymnogramma massonii,acceptedNameUsageID,NA,wfo-0001107385
+wfo-0000145762,Gymnogramma massonii,scientificNameAuthorship,Loud.,Loudon ex Kunze
+wfo-0000145762,Gymnogramma massonii,nomenclaturalStatus,NA,invalid
+wfo-0000162835,Darea thalictroides,scientificNameAuthorship,Fée,(Loudon) Fée
+wfo-0000160417,Asplenium thalictroides,scientificNameAuthorship,(Loud.) Kunze,(Loudon) Kunze
+wfo-0000157570,Asplenium maderense,scientificNameAuthorship,Penny; Loud.,Penny
+wfo-0000157570,Asplenium maderense,taxonomicStatus,unchecked,synonym
+wfo-0000157570,Asplenium maderense,acceptedNameUsageID,NA,wfo-1000025598
+wfo-0000154609,Asplenium depressum,scientificNameAuthorship,Loud.; Kze.,Loudon ex Kunze
+wfo-0000154609,Asplenium depressum,nomenclaturalStatus,NA,invalid
+wfo-0000157868,Aspidium boydiae,scientificNameAuthorship,Eat.,D.C.Eaton
+wfo-0000157868,Aspidium boydiae,taxonomicStatus,unchecked,synonym
+wfo-0000157868,Aspidium boydiae,acceptedNameUsageID,NA,wfo-1000027857
+wfo-0001233787,Lomariopsis wrightii,scientificNameAuthorship,Mett.; Eat.,Mett. ex D.C.Eaton
+wfo-0000150616,Acrostichum xanthoneuron,scientificNameAuthorship,Kze.; Eat.,Kunze ex D.C.Eaton
+wfo-0000150616,Acrostichum xanthoneuron,nomenclaturalStatus,NA,invalid
+wfo-0001119390,Acrostichum sporadolepis,scientificNameAuthorship,Kze.; Eat.,Kunze ex D.C.Eaton
+wfo-0001119390,Acrostichum sporadolepis,nomenclaturalStatus,NA,invalid
+wfo-0001269358,Acrostichum procurrens,scientificNameAuthorship,Mett.; Eat.,Mett. ex D.C.Eaton
+wfo-0001269491,Acrostichum wrightii,scientificNameAuthorship,Mett.; Eat.,Mett. ex D.C.Eaton
+wfo-0000146633,Trichomanes schlechteri,scientificNameAuthorship,Brause; Ros.,Brause ex Rosenst.
+wfo-0001128314,Pteris brausei,scientificNameAuthorship,Ros.,(Rosenst.) Rosenst.
+wfo-1000071727,Polypodium koningsbergeri,nomenclaturalStatus,illegitimate,NA
+wfo-0000149182,Polypodium alderwereltii,scientificNameAuthorship,Ros.,Rosenst.
+wfo-0000149182,Polypodium alderwereltii,nomenclaturalStatus,NA,valid
+wfo-0000163248,Blechnum flocculosum,scientificNameAuthorship,Ros.,Rosenst. ex C.Chr.
+wfo-0001120882,Asplenium kunzeanum var. crenulata,taxonomicStatus,unchecked,synonym
+wfo-0001120882,Asplenium kunzeanum var. crenulata,acceptedNameUsageID,NA,wfo-0001120329
+wfo-0001226213,Hemianemia trichorhiza,scientificNameAuthorship,(Gardn.Hook.) C.F.Reed,(Gardner ex Hook.f.) C.F.Reed
+wfo-0001226213,Hemianemia trichorhiza,acceptedNameUsageID,wfo-0001226204,wfo-0000151292
+wfo-0000151291,Anemia trichorhiza,parentNameUsageID,wfo-4000002042,NA
+wfo-0000151291,Anemia trichorhiza,nomenclaturalStatus,valid,invalid
+wfo-0000151291,Anemia trichorhiza,taxonomicStatus,accepted,synonym
+wfo-0000151291,Anemia trichorhiza,acceptedNameUsageID,NA,wfo-0000151292
+wfo-0001372693,Anemia trichorhiza var. paraguariensis,parentNameUsageID,wfo-0000151291,wfo-0000151292
+wfo-0001226204,Anemia trichorrhiza,parentNameUsageID,wfo-4000002042,NA
+wfo-0001226204,Anemia trichorrhiza,taxonomicStatus,accepted,synonym
+wfo-0001226204,Anemia trichorrhiza,acceptedNameUsageID,NA,wfo-0000151292
+wfo-0001226205,Anemia nana,acceptedNameUsageID,wfo-0000151291,wfo-0000151292
+wfo-0001226211,Anemia tomentosa var. trichorhiza,acceptedNameUsageID,wfo-0000151291,wfo-0000151292
+wfo-0001226214,Hemianemia nana,acceptedNameUsageID,wfo-0000151291,wfo-0000151292
+wfo-0001327908,Hemianemia trichorhiza,acceptedNameUsageID,wfo-0000151291,wfo-0000151292
+wfo-0000151292,Anemia trichorhiza,parentNameUsageID,NA,wfo-4000002042
+wfo-0000151292,Anemia trichorhiza,nomenclaturalStatus,NA,valid
+wfo-0000151292,Anemia trichorhiza,taxonomicStatus,unchecked,accepted
+wfo-0000151293,Anemia triniifolia,scientificNameAuthorship,Gardn.; Fee,Gardner ex Fée
+wfo-0000151264,Anemia glomerata,scientificNameAuthorship,Gardn.; Moore,Gardner ex T.Moore
+wfo-0000151264,Anemia glomerata,nomenclaturalStatus,NA,invalid
+wfo-1200149993,Goniopteris venusta var. venusta,(record),absent,accepted NA
+wfo-0001128069,Dryopteris usitata,scientificNameAuthorship,C.Chr.,(Jenman) C.Chr.
+wfo-0000152402,Lastrea venusta,scientificNameAuthorship,J.Sm.,(Heward) J.Sm.
+wfo-0001128065,Dryopteris venusta,taxonomicStatus,unchecked,synonym
+wfo-0001128065,Dryopteris venusta,acceptedNameUsageID,NA,wfo-0001128066
+wfo-1000074843,Dryopteris venusta,scientificNameAuthorship,Kuntze,(Heward) Kuntze
+wfo-0001128064,Nephrodium venustum,scientificNameAuthorship,Hew.,(Heward) Heward ex T.Moore
+wfo-0000163428,Lomaria glandulifera,scientificNameAuthorship,Hew. ex Houlston & T.Moore,Heward ex Houlston & T.Moore
+wfo-0000163375,Lomaria alata,scientificNameAuthorship,Kuntze,Kunze
+wfo-0000163375,Lomaria alata,nomenclaturalStatus,NA,invalid
+wfo-0000163376,Lomaria alta,scientificNameAuthorship,Hew.,Heward
+wfo-0000163377,Lomaria alta,scientificNameAuthorship,Hew; Houlst. & Moore Gard.,Heward ex Houlston & T.Moore
+wfo-0000163377,Lomaria alta,taxonomicStatus,unchecked,synonym
+wfo-0000163377,Lomaria alta,acceptedNameUsageID,NA,wfo-1000067499
+wfo-0001257709,Gleichenia cunninghamii,scientificNameAuthorship,Hew.; Hk.,Heward ex Hook.
+wfo-1200134676,Gleichenia cunninghamii var. montanum,nomenclaturalStatus,valid,NA
+wfo-1200134676,Gleichenia cunninghamii var. montanum,taxonomicStatus,unchecked,synonym
+wfo-1200134676,Gleichenia cunninghamii var. montanum,acceptedNameUsageID,NA,wfo-0000497527
+wfo-0000146700,Vandenboschia colensoi,scientificNameAuthorship,(Hook.f. ex Hook.) Copel.,(Hook.f.) Copel.
+wfo-0000146439,Trichomanes colensoi,scientificNameAuthorship,Hk.fil.,Hook.f.
+wfo-0001115457,Polypodium pleiosoros,scientificNameAuthorship,Hk.fil.,Hook.f.
+wfo-0001115457,Polypodium pleiosoros,nomenclaturalStatus,NA,valid
+wfo-0000139668,Alsophila milnei,scientificNameAuthorship,(Hook.f.) R.M.Tryon,(Hook ex Hook.f.) R.M.Tryon
+wfo-0000140029,Cyathea milnei,scientificNameAuthorship,Hk.; Hk.fil.,Hook. ex Hook.f.
+wfo-0001111634,Asplenium crenato-serratum,scientificNameAuthorship,Bomm. ex Christ,J.Bommer ex Christ
+wfo-0001111623,Asplenium laurentii,scientificNameAuthorship,Bomm.; Christ,J.Bommer ex Christ
+wfo-0000146171,Mecodium intricatum,scientificNameAuthorship,(v.d.Bosh) Copel.,(Bosch) Copel.
+wfo-0000143383,Dryopteris subcuspidata,scientificNameAuthorship,Ros.Med.,Rosenst.
+wfo-0000142791,Dryopteris de,scientificName,Dryopteris de,Dryopteris devriesei
+wfo-0000142791,Dryopteris de,scientificNameAuthorship,Vriesei Ros.,Rosenst.
+wfo-1200103889,Nephrodium dilatatum subsp. tanacetifolium,scientificNameAuthorship,(Hoffm.) P.E.Fourn.,(Hoffm.) P.Fourn.
+wfo-1200106416,Dryopteris austriaca subsp. spinulosa,scientificNameAuthorship,(O.f. Müll.) Schinz & Thell.,(O.F.Müll.) Schinz & Thell.
+wfo-1200104396,Polystichum spinulosum var. tanacetifolium,scientificNameAuthorship,P.E.Fourn.,P.Fourn.
+wfo-1200106925,Polystichum spinulosum subsp. dilatatum,scientificNameAuthorship,(Hoffm.) P.E.Fourn.,(Hoffm.) P.Fourn.
+wfo-1200104390,Polystichum rigidum var. australe,scientificNameAuthorship,(Ten.) P.E.Fourn.,(Ten.) P.Fourn.
+wfo-1200106913,Polystichum filix-mas var. paleaceum,scientificNameAuthorship,(T.Moore) P.E.Fourn.,(T.Moore) P.Fourn.
+wfo-1200106912,Polystichum filix-mas var. abbreviatum,scientificNameAuthorship,P.E.Fourn.,P.Fourn.
+wfo-1200104023,Osmunda regalis var. plumieri,scientificNameAuthorship,(Tausch) P.E.Fourn.,(Tausch) P.Fourn.
+wfo-1200103935,Nephrodium spinulosum subsp. jordanii,scientificNameAuthorship,(Rouy) P.E.Fourn.,(Rouy) P.Fourn.
+wfo-1200103900,Nephrodium filix-mas subsp. borreri,scientificNameAuthorship,(Newman) P.E.Fourn.,(Newman) P.Fourn.
+wfo-1200103899,Nephrodium filix-mas subsp. abbreviatum,scientificNameAuthorship,P.E.Fourn.,P.Fourn.
+wfo-1200106749,Lycopodium complanatum var. anceps,scientificNameAuthorship,(Wallr.) P.E.Fourn.,(Wallr.) P.Fourn.
+wfo-1200106730,Lycopodium alpinum var. issleri,scientificNameAuthorship,(Rouy) P.E.Fourn.,(Rouy) P.Fourn.
+wfo-1200103555,Isoetes variabilis var. viollaei,scientificNameAuthorship,(Hy) P.E.Fourn.,(Hy) P.Fourn.
+wfo-1200106691,Isoetes variabilis var. tenuissima,scientificNameAuthorship,(Boreau) P.E.Fourn.,(Boreau) P.Fourn.
+wfo-1200103554,Isoetes variabilis var. chaboissaei,scientificNameAuthorship,(Hy) P.E.Fourn.,(Hy) P.Fourn.
+wfo-1200103552,Isoetes variabilis subsp. boryana,scientificNameAuthorship,(Durieu) P.E.Fourn.,(Durieu) P.Fourn.
+wfo-1200103461,Isoetes histrix subsp. sicula,scientificNameAuthorship,(Tod.) P.E.Fourn.,(Tod.) P.Fourn.
+wfo-1200103460,Isoetes histrix subsp. delalandei,scientificNameAuthorship,(J.Lloyd) P.E.Fourn.,(J.Lloyd) P.Fourn.
+wfo-1200106568,Equisetum ramosissimum var. paleaceum,scientificNameAuthorship,(Vaucher) P.E.Fourn.,(Vaucher) P.Fourn.
+wfo-1200106573,Equisetum ramosissimum var. virgatum,scientificNameAuthorship,(A.Braun) P.E.Fourn.,(A.Braun) P.Fourn.
+wfo-1200102201,Asplenium ruta-muraria var. multicaule,scientificNameAuthorship,(C.Presl) P.E.Fourn.,(C.Presl) P.Fourn.
+wfo-0001107222,Asplenium pseudofontanum,scientificNameAuthorship,Koss.,Kossinsky
+wfo-0000163002,Tarachia fontana,acceptedNameUsageID,wfo-0001407521,wfo-0001107218
+wfo-0000162555,Chamaefilix fontana,scientificNameAuthorship,Farw.,(L.) Farw.
+wfo-0000162555,Chamaefilix fontana,acceptedNameUsageID,wfo-0001407521,wfo-0001107218
+wfo-0001227081,Polypodium fontanum,acceptedNameUsageID,wfo-0001407521,wfo-0001107218
+wfo-1200106204,Asplenium lanceolatum subsp. fontanum,acceptedNameUsageID,wfo-0001407521,wfo-0001107218
+wfo-1200102093,Asplenium lanceolatum subsp. fontanum,scientificNameAuthorship,(L.) P.E.Fourn.,(L.) P.Fourn.
+wfo-1200102093,Asplenium lanceolatum subsp. fontanum,nomenclaturalStatus,NA,illegitimate
+wfo-1200102093,Asplenium lanceolatum subsp. fontanum,acceptedNameUsageID,wfo-0001407521,wfo-0001107218
+wfo-1200102076,Asplenium halleri var. fontanum,acceptedNameUsageID,wfo-0001407521,wfo-0001107218
+wfo-0001227082,Aspidium fontanum,acceptedNameUsageID,wfo-0001407521,wfo-0001107218
+wfo-0000144466,Polystichum remotum,scientificNameAuthorship,(A.Braun ex Döll) P.E.Fourn.,(A.Braun ex Döll) P.Fourn.
+wfo-1200101875,Aspidium filix-mas subsp. remotum,scientificNameAuthorship,(A.Braun ex Döll) P.E.Fourn.,(A.Braun ex Döll) P.Fourn.
+wfo-0000144708,Tectaria seemannii,scientificNameAuthorship,(Fourn.) Copel.,(E.Fourn.) Copel.
+wfo-0000144671,Tectaria lifuensis,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0000497585,Sticherus brackenridgii,scientificNameAuthorship,(Fourn.) H.St.John,(E.Fourn.) H.St.John
+wfo-0000163585,Stenochlaena balansae,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0000141477,Tapeinidium flavicans,scientificNameAuthorship,(Fourn.) Hieron.,(Mett. ex E.Fourn.) Hieron.
+wfo-0001116001,Lindsaea moorei,scientificNameAuthorship,E.Fourn.,(Hook.) E.Fourn.
+wfo-0000141438,Sphenomeris campylophylla,scientificNameAuthorship,(Fourn.) Tardieu,(E.Fourn.) Tardieu
+wfo-0000150317,Selliguea peltatisquama,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000141403,Schizoloma prolongatum,nomenclaturalStatus,NA,valid
+wfo-0000141377,Schizolegnia prolongata,scientificNameAuthorship,(Fourn.) Alston,(E.Fourn.) Alston
+wfo-0001113139,Polystichum drepanoides,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113138,Polystichum distans,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113844,Polystichum confluens,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001122179,Polypodium revertens,scientificNameAuthorship,(Fée) Fourn.,(Fée) E.Fourn.
+wfo-0001122159,Polypodium longepinnulatum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113829,Polypodium subpetiolatum,scientificNameAuthorship,Hk.,Hook.
+wfo-0001264015,Polypodium hahnii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001264014,Polypodium guilleminianum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000148952,Pleopeltis glabra,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000148907,Pleopeltis brownii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001114010,Plagiogyria aequidentata,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001263998,Phegopteris martinicensis,scientificNameAuthorship,Fourn.,(Spreng.) E.Fourn.
+wfo-0000152583,Phegopteris glanduligera,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113906,Phegopteris caespitosa,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113076,Phanerophlebia lindenii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001116103,Myriopteris fendleri,scientificNameAuthorship,Fourn.,(Hook.) E.Fourn.
+wfo-4000043386,Muelleria,scientificNameAuthorship,Schaffner ex Fourn.,W.Schaffn. ex E.Fourn.
+wfo-0001263825,Microlepia boryana,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001263826,Microlepia arcuata,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001035130,Lophosoria schaffneriana,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113680,Lomariopsis vestita,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000163500,Lomaria vittata,scientificNameAuthorship,Ad.Br. ex Fourn.,(Brack.) A.Br. ex E.Fourn.
+wfo-0001112821,Lomaria varians,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001112819,Lomaria stolonifera,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000140768,Leucostegia mac,scientificName,Leucostegia mac,Leucostegia macgillivrayi
+wfo-0000140768,Leucostegia mac,scientificNameAuthorship,Gillivrayi Fourn.,E.Fourn.
+wfo-0000140768,Leucostegia mac,taxonomicStatus,unchecked,synonym
+wfo-0000140768,Leucostegia mac,acceptedNameUsageID,NA,wfo-1000044494
+wfo-0001112060,Leptocionium pedicellatum,scientificNameAuthorship,Fourn.,(Kunze ex Klotzsch) E.Fourn.
+wfo-0001253195,Leptochilus varians,scientificNameAuthorship,(Mett.) Fourn.,(Mett.) E.Fourn.
+wfo-0001113740,Hypoderris marginalis,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113741,Hypoderris adnata,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000145893,Hymenophyllum fraseri,scientificNameAuthorship,Mett. ex Fourn.,Mett. ex E.Fourn.
+wfo-0001263799,Hymenophyllum fraseri,taxonomicStatus,unchecked,synonym
+wfo-0001263799,Hymenophyllum fraseri,acceptedNameUsageID,NA,wfo-0001108937
+wfo-0001121427,Hemistegia decurrens,scientificNameAuthorship,Fourn.,(Liebm.) E.Fourn.
+wfo-0001116320,Hemionitis levyi,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001260447,Grammitis pseudaustralis,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000140776,Austrogramme deplanchei,scientificNameAuthorship,E.Fourn.,(Baker) E.Fourn.
+wfo-0000145121,Grammitis athroosperma,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001264012,Goniopteris faucia,scientificNameAuthorship,Fourn.,(Liebm.) E.Fourn.
+wfo-0001120741,Dryopteris francoana,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-1000074048,Macrothelypteris torresiana,scientificName,Macrothelypteris torresiana,Macrothelypteris torresiana lus. lophaea
+wfo-1000074048,Macrothelypteris torresiana,scientificNameAuthorship,monstr.lophaea (Ogata) Nakaike,(Ogata) Nakaike
+wfo-1000074048,Macrothelypteris torresiana,taxonRank,species,lusus
+wfo-0000142608,Dryopteris alsophiloides,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0001252733,Oenotrichia maxima,scientificNameAuthorship,(Fourn.) Copel.,(E.Fourn.) Copel.
+wfo-0001252735,Leptolepia maxima,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0001252734,Davallia maxima,scientificNameAuthorship,(Fourn.) Baker,(E.Fourn.) Baker
+wfo-0001252737,Oenotrichia macgillivrayi,scientificNameAuthorship,(Fourn.) Brownlie,(E.Fourn.) Brownlie
+wfo-0001252738,Davallia macgillivrayi,scientificNameAuthorship,(Fourn.) Baker,(E.Fourn.) Baker
+wfo-0001230852,Danaea oligosora,scientificNameAuthorship,Fourn.; Bak.,E.Fourn. ex Baker
+wfo-0001225045,Cyathea nigra,scientificNameAuthorship,Linden; Fourn.,Linden ex E.Fourn.
+wfo-0001124878,Cyathea jurgensenii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001114043,Cyathea bourgaei,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000140308,Sphaeropteris albifrons,scientificNameAuthorship,(Fourn.) R.M.Tryon,(Vieill. ex E.Fourn.) R.M.Tryon
+wfo-0001119717,Cyathea albifrons,scientificNameAuthorship,Vieill.; Fourn.,Vieill. ex E.Fourn.
+wfo-0001230556,Trichomanes lindigii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000146564,Trichomanes molle,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000146598,Trichomanes platyderon,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000146478,Trichomanes ferrugineum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-1200140942,Trichomanes rigidum var. ferrugineum,scientificNameAuthorship,(Fourn.) Jeanp.,(E.Fourn.) Jeanp.
+wfo-0001108625,Xiphopteris orientalis,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000147978,Craspedaria cardiophylla,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000142852,Dryopteris fasciculata,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0001267213,Thelypteris fasciculata,scientificNameAuthorship,(Fourn.) Ching,(E.Fourn.) Ching
+wfo-0001118229,Coryphopteris fasciculata,scientificNameAuthorship,(Fourn.) Holttum,(E.Fourn.) Holttum
+wfo-0001121237,Phlebodium areolatum,scientificNameAuthorship,(Willd.) J.Sm.,(Humb. & Bonpl. ex Willd.) J.Sm.
+wfo-0000148953,Pleopeltis glaucina,scientificNameAuthorship,T.Moore,(M.Martens & Galeotti) T.Moore
+wfo-0000148148,Drynaria glaucina,scientificNameAuthorship,Fée,(M.Martens & Galeotti) Fée
+wfo-0001264009,Chrysopteris glaucina,scientificNameAuthorship,Fourn.,(M.Martens & Galeotti) E.Fourn.
+wfo-0001264007,Drynaria araneosa,scientificNameAuthorship,Fée,(M.Martens & Galeotti) Fée
+wfo-0001264006,Chrysopteris araneosa,scientificNameAuthorship,Fourn.,(M.Martens & Galeotti) E.Fourn.
+wfo-0001125486,Asplenium moupinense var. daraeiformis,taxonomicStatus,unchecked,synonym
+wfo-0001125486,Asplenium moupinense var. daraeiformis,acceptedNameUsageID,NA,wfo-0001113351
+wfo-1200105099,Asplenium gracile,scientificNameAuthorship,(E. Fourn.) Hemsl.,(E.Fourn.) Hemsl.
+wfo-1200105099,Asplenium gracile,parentNameUsageID,wfo-4000003342,NA
+wfo-1200105099,Asplenium gracile,nomenclaturalStatus,valid,NA
+wfo-1200105099,Asplenium gracile,taxonomicStatus,accepted,synonym
+wfo-1200105099,Asplenium gracile,acceptedNameUsageID,NA,wfo-0001113351
+wfo-0000162579,Chamaefilix gracilis,scientificNameAuthorship,(Fourn.) Farw.,(E.Fourn.) Farw.
+wfo-0000162579,Chamaefilix gracilis,acceptedNameUsageID,wfo-1200105099,wfo-0001113351
+wfo-0001113350,Athyrium gracile,acceptedNameUsageID,wfo-1200105099,wfo-0001113351
+wfo-0001264002,Campyloneurum dimorphum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001118823,Bommeria schaffneri,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001125235,Bommeria podophylla,scientificNameAuthorship,(Hook.) Fourn.,(Hook.) E.Fourn.
+wfo-0001112830,Bommeria pedata,scientificNameAuthorship,(Sw.) Fourn.,(Sw.) E.Fourn.
+wfo-0001260435,Blechnum subcordatum,scientificNameAuthorship,(Fourn.) Brownlie,(E.Fourn.) Brownlie
+wfo-0000163254,Blechnum gibbum,scientificNameAuthorship,(Lab.) Mett.,(Labill.) Mett.
+wfo-0000163301,Blechnum neocaledonicum,scientificNameAuthorship,(Lind. & Fourn.) Salomon,(Linden & E.Fourn.) Salomon
+wfo-0000163453,Lomaria neocaledonica,scientificNameAuthorship,Lind. & Fourn.,Linden & E.Fourn.
+wfo-0000163132,Blechnum confusum,scientificNameAuthorship,(Fourn.) Brownlie,(E.Fourn.) Brownlie
+wfo-0001226436,Bathmium poeppigii,scientificNameAuthorship,Fourn.,(C.Presl) E.Fourn.
+wfo-0000140189,Fourniera funebris,scientificNameAuthorship,Fourn.,(Linden) E.Fourn.
+wfo-0000141501,Balantium thyrsopteroides,scientificNameAuthorship,Fourn.,(Mett.) E.Fourn.
+wfo-0001263922,Asplenium moritzianum,scientificNameAuthorship,Kl.; Hemsl.,Klotzsch
+wfo-0001263923,Athyrium moritzianum,scientificNameAuthorship,(Klotzsch) Fourn.,(Klotzsch) E.Fourn.
+wfo-0001121900,Athyrium bourgaeui,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001263926,Asplenium schaffneri,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001116175,Asplenium macilentum,scientificNameAuthorship,Kze.; Kl.,Kunze ex Klotzsch
+wfo-0001121359,Asplenium levyi,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001263918,Asplenium hahnii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001125267,Asplenium ghiesbreghtii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113346,Asplenium cuspidatum var. tenerrimum,scientificNameAuthorship,(Mett.) C.V.Morton & Lellinger,(Mett. ex Kuhn) C.V.Morton & Lellinger
+wfo-0001112784,Asplenium fournieri,scientificNameAuthorship,Kuhn; Fourn.,Kuhn ex E.Fourn.
+wfo-0000151857,Asplenium amplum,scientificNameAuthorship,Fourn.,(Liebm.) E.Fourn.
+wfo-0001120622,Aspidium exsudans,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001126448,Aspidium bourgaei,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000141776,Aspidium antarcticum,scientificNameAuthorship,(Baker) Fourn.,(Baker) E.Fourn.
+wfo-0001263834,Amphiblestra simplex,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000140192,Fourniera novae-caledoniae,scientificNameAuthorship,Bomm.; Fourn.,(Mett.) J.Bommer ex E.Fourn.
+wfo-0000139638,Alsophila lepidotricha,scientificNameAuthorship,(Fourn.) Diels,(E.Fourn.) Diels
+wfo-0001114045,Alsophila bicrenata,scientificNameAuthorship,(Liebm.) Fourn.,(Liebm.) E.Fourn.
+wfo-0001263854,Aleuritopteris preslii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001411320,Notholaena sulphurea var. californica,acceptedNameUsageID,wfo-0001114291,wfo-0001109183
+wfo-0001114292,Notholaena californica subsp. accessita,taxonomicStatus,unchecked,synonym
+wfo-0001114292,Notholaena californica subsp. accessita,acceptedNameUsageID,NA,wfo-0001114291
+wfo-0001235560,Chrysochosma californica,acceptedNameUsageID,wfo-0001114291,wfo-0001109183
+wfo-0001111840,Aleuritopteris cretacea,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001121497,Adiantum convolutum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000151247,Actinostachys tenuis,scientificNameAuthorship,(Fourn.) C.F.Reed,(E.Fourn.) C.F.Reed
+wfo-0000151244,Actinostachys plana,scientificNameAuthorship,(Fourn.) C.F.Reed,(E.Fourn.) C.F.Reed
+wfo-0000151237,Actinostachys balansae,scientificNameAuthorship,(Fourn.) C.F.Reed,(E.Fourn.) C.F.Reed
+wfo-0001127315,Acrostichum viride,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001264099,Acrostichum schaffneri,scientificNameAuthorship,Fee; Fourn.,Fée ex E.Fourn.
+wfo-0000150554,Acrostichum recognitum,scientificNameAuthorship,Kze.; Fourn.,Kunze ex E.Fourn.
+wfo-0001264104,Acrostichum obscurum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001113575,Acrostichum muelleri,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001121979,Acrostichum mexicanum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0000150439,Acrostichum fasciculatum,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0000150391,Acrostichum bourgaeanum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001253268,Aspidium pallidum,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001253268,Aspidium pallidum,taxonomicStatus,unchecked,synonym
+wfo-0001253268,Aspidium pallidum,acceptedNameUsageID,NA,wfo-1000028325
+wfo-0001119890,Tectaria nicaraguensis,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0001121748,Bathmium nicaraguense,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-0001121750,Aspidium nicaraguense,scientificNameAuthorship,(Fourn.) Baker,(E.Fourn.) Baker
+wfo-0000142081,Aspidium lifuense,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0000144667,Tectaria kanakorum,scientificNameAuthorship,(Fourn.) Maxon,(E.Fourn.) Maxon
+wfo-0000142044,Aspidium kanakorum,scientificNameAuthorship,(Fourn.) C.Chr.,(E.Fourn.) C.Chr.
+wfo-0001263988,Aspidium indecorum,scientificNameAuthorship,Fourn.,(Liebm.) E.Fourn.
+wfo-1000073049,Aspidium imbricatum,nomenclaturalStatus,illegitimate,NA
+wfo-0001263976,Aspidium imbricatum,scientificNameAuthorship,Fourn.,(Liebm.) E.Fourn.
+wfo-0001263976,Aspidium imbricatum,taxonomicStatus,unchecked,synonym
+wfo-0001263976,Aspidium imbricatum,acceptedNameUsageID,NA,wfo-0001128828
+wfo-0001120621,Aspidium ghiesbreghtii,scientificNameAuthorship,Fourn.,E.Fourn.
+wfo-1000097092,Selaginella trachyphylla,taxonomicStatus,unchecked,synonym
+wfo-1000097092,Selaginella trachyphylla,acceptedNameUsageID,NA,wfo-0001125307
+wfo-0001125307,Selaginella trachyphylla,scientificNameAuthorship,A.Br.,(Warb.) A.Braun ex Hieron.
+wfo-1000069825,Stachygynandrum tenerrimum,scientificNameAuthorship,(A.Braun) Carruth.,(A.Braun ex Kuhn) Carruth.
+wfo-1000068943,Lycopodioides tenerrima,scientificNameAuthorship,(A.Braun) Kuntze,(A.Braun ex Kuhn) Kuntze
+wfo-0001111786,Selaginella tenerrima,scientificNameAuthorship,A.Br. ex Kuhn,A.Braun ex Kuhn
+wfo-0001119825,Selaginella speciosa,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001119863,Selaginella sericea,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001113299,Selaginella schiedeana,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001328240,Lycopodioides portoricensis,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001269378,Selaginella portoricensis,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001113296,Selaginella porphyrospora,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001418278,Lycopodioides pringlei,(record),absent,synonym (Baker) Kuntze
+wfo-0001417833,Lycopodioides pringlei,scientificNameAuthorship,Kuntze,(Baker) Kuntze
+wfo-0001109660,Selaginella pilifera,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001111805,Selaginella pilifera var. pilifera,taxonomicStatus,unchecked,synonym
+wfo-0001111805,Selaginella pilifera var. pilifera,acceptedNameUsageID,NA,wfo-0001109660
+wfo-0001226442,Selaginella picta,scientificNameAuthorship,(Griff.) A.Br. ex Baker,(Griff.) A.Braun ex Baker
+wfo-1000072241,Selaginella mollis,nomenclaturalStatus,illegitimate,NA
+wfo-0001113290,Selaginella mollis,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001221436,Selaginella microtus,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001226723,Lycopodioides lindigii,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001328202,Lycopodioides intacta,scientificNameAuthorship,Kuntze,(Baker) Kuntze
+wfo-0001122346,Selaginella lindigii,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001328207,Lycopodioides kunzeana,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001116247,Selaginella kunzeana,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001119234,Selaginella humboldtiana,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001328200,Lycopodioides homaliae,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001121629,Selaginella homaliae,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001119233,Selaginella fragilis,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001113282,Selaginella eurynota,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001034985,Lycopodioides saccharata,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001114159,Selaginella saccharata,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001034984,Lycopodioides delicatissima,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001114158,Selaginella delicatissima,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001328163,Lycopodioides cavifolia,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001232282,Selaginella cavifolia,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001421972,Selaginella balansae,scientificNameAuthorship,(A.Br.) Hieron.,(A.Braun) Hieron.
+wfo-0001397061,Selaginella apus var. macrostachya,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001119223,Selaginella applanata,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001328143,Lycopodioides ambigua,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001117638,Selaginella ambigua,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001111771,Salvinia nigropunctata,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0000149560,Polypodium karwinskianum,scientificNameAuthorship,A.Br.,A.Braun ex Kunze
+wfo-0000147382,Calamistrum minutum,scientificNameAuthorship,Kuntze,(Durieu ex A.Braun) Kuntze
+wfo-1200104079,Pilularia globulifera subsp. minuta,scientificNameAuthorship,(Durieu) Bonnier & Layens,(Durieu ex A.Braun) Bonnier & Layens
+wfo-0001115153,Pilularia minuta,scientificNameAuthorship,Durieu; A.Br.,Durieu ex A.Braun
+wfo-0001110222,Calamistrum americanum,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0000147381,Calamistrum mandonii,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001225103,Pilularia mandonii,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001109032,Pilularia americana,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0000147737,Ophioglossum rabellum,scientificNameAuthorship,Welw.; A.Br.,Welw. ex A.Braun
+wfo-0001110733,Ophioglossum gomezianum,scientificNameAuthorship,Welw.; A.Br.apud Kuhn,Welw. ex A.Braun
+wfo-0001374842,Ophioglossum lusitanicum var. gracillimum,scientificNameAuthorship,A.Br.apud Kuhn,A.Braun
+wfo-1200103937,Nephrodium spinulosum var. elevatum,scientificNameAuthorship,(A.Br.) Rouy,(A.Braun ex Döll) Rouy
+wfo-0001107505,Marsilea trichopoda,scientificNameAuthorship,Leprieur; A.Br.,Lepr. ex A.Braun
+wfo-0000147434,Marsilea rotundata,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0000147422,Marsilea muscosa,scientificNameAuthorship,Leprieur; A.Br.,Lepr. ex A.Braun
+wfo-0000147421,Marsilea muscoides,scientificNameAuthorship,Lepr.; A.Br.,Lepr. ex A.Braun
+wfo-0001276422,Marsilea gymnocarpa,scientificNameAuthorship,Leprieur; A.Br.,Lepr. ex A.Braun
+wfo-0001107500,Marsilea diffusa,scientificNameAuthorship,Lepr. ex A.Br.,Lepr. ex A.Braun
+wfo-0000147395,Marsilea brevipes,scientificNameAuthorship,Nutt.; A.Br.,Nutt. ex A.Braun
+wfo-0000147388,Marsilea ancyclopoda,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0000147388,Marsilea ancyclopoda,parentNameUsageID,wfo-4000023208,NA
+wfo-0000147388,Marsilea ancyclopoda,nomenclaturalStatus,valid,NA
+wfo-0000147388,Marsilea ancyclopoda,taxonomicStatus,accepted,synonym
+wfo-0000147388,Marsilea ancyclopoda,acceptedNameUsageID,NA,wfo-0001113701
+wfo-0001110728,Isoetes welwitschii,scientificNameAuthorship,A.Br. ex Kuhn,A.Braun ex Kuhn
+wfo-0001110722,Isoetes schweinfurthii,scientificNameAuthorship,A.Br.,A.Braun
+wfo-1000068042,Calamaria olympica,scientificNameAuthorship,(A.Br.) Kuntze,(A.Braun) Kuntze
+wfo-0001276413,Isoetes olympica,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001123856,Isoetes nigritiana,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001268487,Isoetes kirkii,scientificNameAuthorship,A.Br.,A.Braun
+wfo-0001110716,Isoetes aequinoctialis,scientificNameAuthorship,Welw. ex A.Br.,Welw. ex A.Braun
+wfo-0001125237,Pteris siliquosa,scientificNameAuthorship,Pal.,P.Beauv.
+wfo-0001107457,Pteris cornuta,scientificNameAuthorship,Pal.,P.Beauv.
+wfo-0001111618,Asplenium emarginatum,scientificNameAuthorship,Pal.,P.Beauv.
+wfo-0001111751,Acrostichum stemaria,scientificNameAuthorship,Pal.,P.Beauv.
+wfo-0000147869,Alcicornium stemaria,scientificNameAuthorship,Underw.,(P.Beauv.) Underw.
+wfo-0001108661,Platycerium stemaria,scientificNameAuthorship,(Beauv.) Desv.,(P.Beauv.) Desv.
+wfo-0000140958,Hypolepis mitis,scientificNameAuthorship,Kze.; Kuhn,Kunze ex Kuhn
+wfo-0001117372,Diplazium caracasanum,scientificNameAuthorship,(Willd.) Kze.; Moore,(Willd.) Kunze ex T.Moore
+wfo-0000156032,Asplenium hindusthanensis,acceptedNameUsageID,wfo-0000154937,wfo-0001337528
+wfo-0001128673,Asplenium rivale,nomenclaturalStatus,NA,valid
+wfo-1000073126,Asplenium rivale,nomenclaturalStatus,valid,NA
+wfo-0000154937,Asplenium emarginato-dentatum,scientificNameAuthorship,Zenker; Kze.,Zenker ex Kunze
+wfo-0000154937,Asplenium emarginato-dentatum,parentNameUsageID,wfo-4000003342,NA
+wfo-0000154937,Asplenium emarginato-dentatum,taxonomicStatus,accepted,synonym
+wfo-0000154937,Asplenium emarginato-dentatum,acceptedNameUsageID,NA,wfo-0001337528
+wfo-0000156708,Asplenium labillardierei,scientificNameAuthorship,Kze.; Mett.,Kunze ex Mett.
+wfo-0001344323,Amauropelta decurtata,scientificNameAuthorship,(Kze.; Link) Salino & T.E.Almeida,(Link) Salino & T.E.Almeida
+wfo-0001277652,Athyrium decurtatum,scientificNameAuthorship,(Kunze) C.Presl,(Link) C.Presl
+wfo-0001277650,Asplenium decurtatum,scientificNameAuthorship,Kze.; Link,Link
+wfo-0001120329,Asplenium kunzeanum,scientificNameAuthorship,Kl.; Ros.,Klotzsch ex Rosenst.
+wfo-0001263916,Asplenium caripense,scientificNameAuthorship,(Kl.) Fourn.,(Klotzsch) E.Fourn.
+wfo-0001263916,Asplenium caripense,parentNameUsageID,wfo-4000003342,NA
+wfo-0001263916,Asplenium caripense,taxonomicStatus,accepted,synonym
+wfo-0001263916,Asplenium caripense,acceptedNameUsageID,NA,wfo-0001108092
+wfo-0001124959,Cyathea squamipes,scientificNameAuthorship,Kl.; Karst.,H.Karst.
+wfo-0001116286,Polystichum nepalense,scientificNameAuthorship,(Spr.) C.Chr.,(Spreng.) C.Chr.
+wfo-0000150138,Polypodium terminale,scientificNameAuthorship,Spr.; Link,Spreng. ex Link
+wfo-0000155001,Lomaria rufa,scientificNameAuthorship,Spr.,Spreng.
+wfo-0000154999,Lomaria martinicensis,scientificNameAuthorship,Spr.,Spreng.
+wfo-0000154999,Lomaria martinicensis,acceptedNameUsageID,wfo-0001265549,wfo-0001346783
+wfo-1200107116,Vittaria pumila,scientificNameAuthorship,(Spreng.) Goebel,(A.Spreng.) Goebel
+wfo-0001109142,Hecistopteris pumila,scientificNameAuthorship,(Spr.) J.Sm.,(A.Spreng.) J.Sm.
+wfo-0001113101,Grammitis revoluta,scientificNameAuthorship,Spr.,Spreng. ex Willd.
+wfo-0001113515,Diplazium shepherdii,scientificNameAuthorship,(Spr.) Link,(Spreng.) Link
+wfo-0000154560,Diplazium manilense,scientificNameAuthorship,(Spr.) C.Chr.,(Spreng.) C.Chr.
+wfo-0001114714,Dryopteris sclerophylla,scientificNameAuthorship,(Kunze) C.Chr.,(Poepp. ex Spreng.) C.Chr.
+wfo-0001114713,Aspidium sclerophyllum,taxonomicStatus,unchecked,synonym
+wfo-0001114713,Aspidium sclerophyllum,acceptedNameUsageID,NA,wfo-0001114715
+wfo-1000073209,Aspidium sclerophyllum,scientificNameAuthorship,Kze.; Spr.,Poepp. ex Spreng.
+wfo-0001126892,Antrophyum sessilifolium,scientificNameAuthorship,(Cav.) Spr.,(Cav.) Spreng.
+wfo-0000150394,Acrostichum brasiliense,scientificNameAuthorship,Spr.; Kuhn,Spreng. ex Kuhn
+wfo-0001236462,Pteris lata,scientificNameAuthorship,Klf.; Link,Kaulf. ex Link
+wfo-1000072081,Pteris intermedia,scientificNameAuthorship,(C.Presl) Kaulf.,(J.Sm.) Kaulf. ex Ettingsh.
+wfo-1000072081,Pteris intermedia,taxonomicStatus,unchecked,synonym
+wfo-1000072081,Pteris intermedia,acceptedNameUsageID,NA,wfo-0001109284
+wfo-0000150952,Pteris intermedia,scientificNameAuthorship,Klf.; Ettingsh.,(J.Sm.) Kaulf. ex Ettingsh.
+wfo-0000149640,Polypodium loreum,scientificNameAuthorship,Klf.; Kze.,Kaulf.
+wfo-0000149640,Polypodium loreum,nomenclaturalStatus,NA,invalid
+wfo-0001108017,Gymnogramma capensis,scientificNameAuthorship,Spr.; Klf.,Spreng. ex Kaulf.
+wfo-0000162794,Darea intermedia,scientificNameAuthorship,Klf.; Bory,Kaulf. ex Bory
+wfo-1200106218,Asplenium obovatum var. billotii,scientificNameAuthorship,(f. W.Schultz) Bech.,(F.W.Schultz) Bech.
+wfo-1200106208,Asplenium lanceolatum var. obovatum,acceptedNameUsageID,wfo-0001359203,wfo-0001225452
+wfo-1200106206,Asplenium lanceolatum var. billotii,scientificNameAuthorship,(f. W.Schultz) Rouy,(F.W.Schultz) Rouy
+wfo-0001114938,Asplenium billotii,scientificNameAuthorship,F.Schultz,F.W.Schultz
+wfo-0000158605,Asplenium rotundatum,scientificNameAuthorship,Klf.; Holl,Kaulf. ex Willd.
+wfo-1200002516,Dicksonia karsteniana var. spruceana,scientificNameAuthorship,(Mett.; Kuhn) Lehnert,(Mett. ex Kuhn) Lehnert
+wfo-0001112349,Dicksonia spruceana,scientificNameAuthorship,Mett.,Mett. ex Kuhn
+wfo-0000139504,Alsophila adspersa,scientificNameAuthorship,Klf.; Kze.,Kaulf. ex Kunze
+wfo-1000071769,Polypodium lycopodioides,scientificName,Polypodium lycopodioides,Polypodium lycopodioides lus. geminatum
+wfo-1000071769,Polypodium lycopodioides,taxonRank,species,lusus
+wfo-1000071768,Polypodium lycopodioides,scientificName,Polypodium lycopodioides,Polypodium lagopodioides
+wfo-1000071768,Polypodium lycopodioides,acceptedNameUsageID,wfo-0001109167,wfo-0001108679
+wfo-0001124537,Polypodium pellitum,scientificNameAuthorship,Willd.; Klf.,Willd. ex Kaulf.
+wfo-0000162819,Darea polypodioides,scientificNameAuthorship,Willd.; Klf.,Willd. ex Kaulf.
+wfo-0000140039,Cyathea munita,scientificNameAuthorship,Willd.; Klf.,Willd. ex Kaulf.
+wfo-0000140039,Cyathea munita,nomenclaturalStatus,NA,invalid
+wfo-0001225889,Alsophila marattioides,scientificNameAuthorship,(Kaulf.) R.M.Tryon,(Willd. ex Kaulf.) R.M.Tryon
+wfo-0001107585,Cyathea marattioides,scientificNameAuthorship,Willd.; Klf.,Willd. ex Kaulf.
+wfo-0000140301,Schizocaena laevigata,scientificNameAuthorship,J.Sm.,(Willd. ex Kaulf.) J.Sm.
+wfo-0000140301,Schizocaena laevigata,nomenclaturalStatus,NA,valid
+wfo-0001109786,Cyathea laevigata,scientificNameAuthorship,Willd.; Klf.,Willd. ex Kaulf.
+wfo-1000068600,Heteroneuron serratifolium,scientificNameAuthorship,(Mert.) Fée,(Mert. ex Kaulf.) Fée
+wfo-0001274111,Leptochilus serratifolius,scientificNameAuthorship,C.Chr.,(Mert. ex Kaulf.) C.Chr.
+wfo-0001112828,Bolbitis serratifolia,scientificNameAuthorship,(Mertens) Schott,(Mert. ex Kaulf.) Schott
+wfo-0001112829,Acrostichum serratifolium,scientificNameAuthorship,Mertens; Klf.,Mert. ex Kaulf.
+wfo-0000144128,Olfersia salicifolia,scientificNameAuthorship,C.Presl,(Willd. ex Kaulf.) C.Presl
+wfo-1200101684,Acrostichum tomentosum var. obductum,scientificNameAuthorship,(Kaulf. ex Spreng.) Baker,(Kaulf.) Baker
+wfo-0001108524,Acrostichum salicifolium,scientificNameAuthorship,Willd.; Klf.,Willd. ex Kaulf.
+wfo-0001117421,Nephrodium microsorum,acceptedNameUsageID,wfo-0001425786,wfo-0001343279
+wfo-0001120372,Lastreopsis microsora,acceptedNameUsageID,wfo-0001425786,wfo-0001343279
+wfo-0000152239,Lastrea microsora,acceptedNameUsageID,wfo-0001425786,wfo-0001343279
+wfo-1000072814,Aspidium microsorum,(record),present,deprecated: dropped
+wfo-0000142126,Aspidium microsorum,scientificNameAuthorship,Klf.,Kaulf.
+wfo-0000142126,Aspidium microsorum,nomenclaturalStatus,NA,invalid
+wfo-0000142126,Aspidium microsorum,taxonomicStatus,unchecked,synonym
+wfo-0000142126,Aspidium microsorum,acceptedNameUsageID,NA,wfo-0001425786
+wfo-0000150843,Pteris cruciata,scientificNameAuthorship,Klf.; Sieb.,Kaulf.
+wfo-0000150843,Pteris cruciata,nomenclaturalStatus,NA,invalid
+wfo-0000146407,Trichomanes astylum,scientificNameAuthorship,Klf.,Kaulf.
+wfo-0000146407,Trichomanes astylum,nomenclaturalStatus,NA,invalid
+wfo-0001107974,Pteris articulata,scientificNameAuthorship,Klf.; Spr.,Kaulf.
+wfo-0001114681,Mertensia muricata,scientificNameAuthorship,Klf.,Kaulf.
+wfo-0001114681,Mertensia muricata,nomenclaturalStatus,NA,invalid
+wfo-0001110230,Mertensia flagellaris,acceptedNameUsageID,wfo-0001425724,wfo-0001107471
+wfo-0001107472,Gleichenia flagellaris,acceptedNameUsageID,wfo-0001425724,wfo-0001107471
+wfo-0001110231,Gleichenia muricata,scientificNameAuthorship,Klf.; Spr.,Kaulf.
+wfo-0001110051,Asplenium nodulosum,scientificNameAuthorship,Klf.; Spr.,Kaulf.
+wfo-0000142107,Aspidium mascarenense,scientificNameAuthorship,Klf.; Spr.,Kaulf.
+wfo-0000142107,Aspidium mascarenense,taxonomicStatus,unchecked,synonym
+wfo-0000142107,Aspidium mascarenense,acceptedNameUsageID,NA,wfo-0000152842
+wfo-0000142108,Aspidium mascarenense,taxonomicStatus,unchecked,synonym
+wfo-0000142108,Aspidium mascarenense,acceptedNameUsageID,NA,wfo-0001127422
+wfo-0000150513,Acrostichum obductum,scientificNameAuthorship,Klf.; Spr.,Kaulf.
+wfo-1000070044,Zaluzianskia subterranea,scientificNameAuthorship,(Lepr.) Kuntze,(Lepr. ex A.Braun) Kuntze
+wfo-0001276421,Marsilea subterranea,scientificNameAuthorship,Leprieur; A.Br.,Lepr. ex A.Braun
+wfo-0001128262,Zaluzianskia marsiloides,scientificNameAuthorship,Necker.,Neck.
+wfo-0001113699,Zaluzianskia deflexa,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001113702,Zaluzianskia ancyclopoda,scientificNameAuthorship,Kuntze,(A.Braun) Kuntze
+wfo-0001113702,Zaluzianskia ancyclopoda,taxonomicStatus,unchecked,synonym
+wfo-0001113702,Zaluzianskia ancyclopoda,acceptedNameUsageID,NA,wfo-0001113701
+wfo-0000146468,Trichomanes eriophorum,scientificNameAuthorship,(Pr.) Bosch,(C.Presl) Bosch
+wfo-0001266920,Tectaria menyanthidis,scientificNameAuthorship,(Pr.) Copel.,(C.Presl) Copel.
+wfo-0000155002,Stenochlaena spondiaefolia,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000155002,Stenochlaena spondiaefolia,taxonomicStatus,unchecked,synonym
+wfo-0000155002,Stenochlaena spondiaefolia,acceptedNameUsageID,NA,wfo-0001257028
+wfo-0001112078,Sphaerocionium nigricans,scientificNameAuthorship,Pr.; Kl.,C.Presl ex Klotzsch
+wfo-0001112078,Sphaerocionium nigricans,nomenclaturalStatus,NA,valid
+wfo-0000150309,Selliguea marginata,scientificNameAuthorship,Meyen; Pr.,Meyen; C.Presl
+wfo-0000151158,Pteris smithiana,scientificNameAuthorship,Pr.; Ettingsh.,Ettingsh.
+wfo-0000151158,Pteris smithiana,nomenclaturalStatus,NA,invalid
+wfo-0000151087,Pteris polyphylla,scientificNameAuthorship,(Pr.) Ettingsh.,Ettingsh.
+wfo-0001121214,Pteris blanchetiana,scientificNameAuthorship,Pr.; Ettingsh.,Ettingsh.
+wfo-0001121214,Pteris blanchetiana,parentNameUsageID,wfo-4000031909,NA
+wfo-0001121214,Pteris blanchetiana,nomenclaturalStatus,valid,invalid
+wfo-0001121214,Pteris blanchetiana,taxonomicStatus,accepted,unchecked
+wfo-0001040426,Cystopteris brasiliana,scientificNameAuthorship,C.Presl,(C.Presl) C.Presl
+wfo-0001321702,Pteridium aquilinum f. arachnoidea,scientificNameAuthorship,Hieron.,(Kaulf.) Hieron.
+wfo-0001321702,Pteridium aquilinum f. arachnoidea,nomenclaturalStatus,NA,valid
+wfo-0001370748,Filix-foemina aquilina var. arachnoidea,scientificNameAuthorship,Farw.,(Kaulf.) Farw.
+wfo-0000140850,Cincinalis arachnoidea,scientificNameAuthorship,Trevis.,(Kaulf.) Trevis.
+wfo-0001040428,Allosorus psittacinus,scientificNameAuthorship,C.Presl,(C.Presl) C.Presl
+wfo-0001040427,Hypolepis brasiliana,scientificNameAuthorship,(Pr.) Kuhn,(C.Presl) Kuhn
+wfo-0000141351,Pteridium psittacinum,scientificNameAuthorship,(Pr.) Maxon,(C.Presl) Maxon
+wfo-0000157938,Prosaptia pinnatifida,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000157938,Prosaptia pinnatifida,taxonomicStatus,unchecked,synonym
+wfo-0000157938,Prosaptia pinnatifida,acceptedNameUsageID,NA,wfo-0000145505
+wfo-0000163139,Pronephrium acrostichoides,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000163139,Pronephrium acrostichoides,taxonomicStatus,unchecked,synonym
+wfo-0000163139,Pronephrium acrostichoides,acceptedNameUsageID,NA,wfo-0000152951
+wfo-0000150181,Polypodium velatum,scientificNameAuthorship,(Pr.) Ettingsh.,Ettingsh.
+wfo-1200104215,Polypodium membranaceum var. carinatum,acceptedNameUsageID,wfo-1000020684,wfo-1200115226
+wfo-0000148639,Microsorum carinatum,acceptedNameUsageID,wfo-1000020684,wfo-1200115226
+wfo-0001375445,Microsorum membranaceum var. carinatum,acceptedNameUsageID,wfo-1000020684,wfo-1200115226
+wfo-0001227443,Polypodium transparens,scientificNameAuthorship,(Pr.) Ettingsh.,Ettingsh.
+wfo-0000162827,Polypodium pohlianum,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000162827,Polypodium pohlianum,taxonomicStatus,unchecked,synonym
+wfo-0000162827,Polypodium pohlianum,acceptedNameUsageID,NA,wfo-0001115433
+wfo-0000149728,Polypodium munitum,scientificNameAuthorship,Klf.; Pr.,Kaulf.
+wfo-0000149728,Polypodium munitum,nomenclaturalStatus,NA,invalid
+wfo-0000149728,Polypodium munitum,acceptedNameUsageID,wfo-0000144549,wfo-0001343280
+wfo-0001320934,Polystichum munitum f. nudatum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001111054,Polystichum munitum var. incisoserratum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-1200106919,Polystichum munitum f. incisoserratum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001320223,Polystichum munitum f. inciso-serratum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001111051,Dryopteris munita,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001111052,Aetopteron munitum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0000144549,Polystichum munitum,(record),present,deprecated: dropped
+wfo-0000144445,Polystichum plumula,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0000144492,Polystichum solitarium,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001111841,Polystichum munitum subsp. nudatum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001114474,Aspidium munitum var. nudatum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001229180,Nephrodium plumula,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001274308,Polystichum munitum subsp. solitarium,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001320933,Polystichum munitum f. flabellatum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-1200101905,Aspidium munitum var. incisoserratum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001111050,Aspidium munitum,acceptedNameUsageID,wfo-0000144549,wfo-0001109274
+wfo-0001126183,Polypodium cartilagineum,scientificNameAuthorship,Pr.; Ettingsh.,C.Presl ex Ettingsh.
+wfo-0000149248,Polypodium bivestitum,nomenclaturalStatus,NA,invalid
+wfo-0000149284,Polypodium canariense,scientificNameAuthorship,Willd.; Pr.,Willd. ex C.Presl
+wfo-0000149284,Polypodium canariense,nomenclaturalStatus,NA,invalid
+wfo-0000149493,Polypodium haenkeanum,nomenclaturalStatus,NA,invalid
+wfo-0000149157,Polypodium acutilobum,scientificNameAuthorship,(Pr.) Ettingsh.,Ettingsh.
+wfo-0000158014,Poecilopteris subrepanda,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000158014,Poecilopteris subrepanda,taxonomicStatus,unchecked,synonym
+wfo-0000158014,Poecilopteris subrepanda,acceptedNameUsageID,NA,wfo-0000146794
+wfo-0000149063,Pleopeltis serpens,scientificNameAuthorship,Kze.; Pr.,Kunze
+wfo-0000149063,Pleopeltis serpens,nomenclaturalStatus,NA,invalid
+wfo-0000162756,Plenasium bromeliifolium,scientificNameAuthorship,Pr.,(C.Presl) C.Presl
+wfo-0001107374,Osmunda banksiifolia,scientificNameAuthorship,(Pr.) Kuhn,(C.Presl) Kuhn
+wfo-0000157873,Nephrodium latifolium,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000157873,Nephrodium latifolium,taxonomicStatus,unchecked,synonym
+wfo-0000157873,Nephrodium latifolium,acceptedNameUsageID,NA,wfo-0001118376
+wfo-0001117141,Microlepia hirsuta,scientificNameAuthorship,(J.Sm.) Pr.,(J.Sm.) C.Presl
+wfo-0001117141,Microlepia hirsuta,taxonomicStatus,unchecked,synonym
+wfo-0001117141,Microlepia hirsuta,acceptedNameUsageID,NA,wfo-1000074485
+wfo-0000141205,Microlepia cystopteroides,scientificNameAuthorship,Pr.; Ettingsh.,C.Presl ex Ettingsh.
+wfo-1000074439,Gleichenia gigantea,nomenclaturalStatus,NA,invalid
+wfo-0000144885,Mertensia gigantea,scientificNameAuthorship,Wall.; Pr.,(Wall.) C.Presl
+wfo-0000144885,Mertensia gigantea,nomenclaturalStatus,NA,invalid
+wfo-0001109018,Marattia douglasii,scientificNameAuthorship,(Pr.) Baker,(C.Presl) Baker
+wfo-0000141142,Lindsaea securidifolia,(record),present,deprecated: dropped
+wfo-0000147076,Heteronevron heteroclitum,scientificName,Heteronevron heteroclitum,Heteroneuron heteroclitum
+wfo-0001125346,Leptochilus heteroclitus,scientificNameAuthorship,(Pr.) C.Chr.,(C.Presl) C.Chr.
+wfo-0001117296,Bolbitis heteroclita,scientificNameAuthorship,(Pr.) Ching,(C.Presl) Ching
+wfo-0001126638,Leptochilus cuspidatus,scientificNameAuthorship,(Pr.) C.Chr.,(C.Presl) C.Chr.
+wfo-0001109731,Hymenophyllum thunbergii,scientificNameAuthorship,Eckl. ex Pr.,Eckl. ex C.Presl
+wfo-0000145866,Hymenophyllum diversilobum,scientificNameAuthorship,(Pr.) Fée,(C.Presl) Fée
+wfo-0000157701,Hemitelia australis,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000157701,Hemitelia australis,taxonomicStatus,unchecked,synonym
+wfo-0000157701,Hemitelia australis,acceptedNameUsageID,NA,wfo-0000140319
+wfo-0001422512,Hemionitis breweri,scientificNameAuthorship,(Eat.Pr.) Christenh.,(D.C.Eaton) Christenh.
+wfo-0000144800,Gleichenia crassifolia,scientificNameAuthorship,(Pr.) Copel.,(C.Presl) Copel.
+wfo-0001110485,Dryopteris panamensis,scientificNameAuthorship,(Pr.) C.Chr.,(C.Presl) C.Chr.
+wfo-0001110485,Dryopteris panamensis,nomenclaturalStatus,NA,valid
+wfo-0000142748,Dryopteris cognata,scientificNameAuthorship,(Pr.) Kuntze,(C.Presl) Kuntze
+wfo-0000148186,Drynaria pleuridioides,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000148129,Drynaria angustiloba,scientificNameAuthorship,(Pr.) T.Moore,(C.Presl) T.Moore
+wfo-0000148129,Drynaria angustiloba,nomenclaturalStatus,NA,invalid
+wfo-0001122945,Drymoglossum microphyllum,scientificNameAuthorship,(Pr.) C.Chr.,(C.Presl) C.Chr.
+wfo-0000163070,Triphlebia longifolia,scientificNameAuthorship,(Pr.) Baker,(C.Presl) Baker
+wfo-0000162902,Diplora longifolia,scientificNameAuthorship,(Pr.) C.Chr.,(C.Presl) C.Chr.
+wfo-0000162940,Phyllitis longifolia,scientificNameAuthorship,(Pr.) Kuntze,(C.Presl) Kuntze
+wfo-0001112090,Dennstaedtia tenera,scientificNameAuthorship,(Pr.) Mett.,(C.Presl) Mett.
+wfo-0000162806,Dendroglossa normalis,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000162806,Dendroglossa normalis,taxonomicStatus,unchecked,synonym
+wfo-0000162806,Dendroglossa normalis,acceptedNameUsageID,NA,wfo-0000148489
+wfo-0001269471,Cyclophorus samarensis,scientificNameAuthorship,(Pr.) C.Chr.,(C.Presl) C.Chr.
+wfo-0000140055,Cyathea obtusa,scientificNameAuthorship,Domin,(Kaulf.) Domin
+wfo-0000157694,Cnemidaria obtusa,scientificNameAuthorship,Pr.,(Kaulf.) C.Presl
+wfo-0000157694,Cnemidaria obtusa,taxonomicStatus,unchecked,synonym
+wfo-0000157694,Cnemidaria obtusa,acceptedNameUsageID,NA,wfo-0000140055
+wfo-0001371566,Hemitelia grandifolia var. obtusa,scientificNameAuthorship,Kuntze,(Kaulf.) Kuntze
+wfo-0000139806,Cnemidaria obtusa,scientificNameAuthorship,C.Presl,(Kaulf.) C.Presl
+wfo-0001118475,Botrychium charcoviense,scientificNameAuthorship,Portenschl.; Pr.,Portenschl.
+wfo-0001118475,Botrychium charcoviense,nomenclaturalStatus,NA,invalid
+wfo-0001372944,Leptochilus crenatus var. genuinus,nomenclaturalStatus,NA,invalid
+wfo-0001372944,Leptochilus crenatus var. genuinus,taxonomicStatus,unchecked,synonym
+wfo-0001372944,Leptochilus crenatus var. genuinus,acceptedNameUsageID,NA,wfo-0001112828
+wfo-0001220751,Bolbitis crenata,scientificNameAuthorship,(Pr.) C.Chr.,(C.Presl) C.Chr.
+wfo-0000153934,Athyrium augustum,(record),present,deprecated: dropped
+wfo-0000160949,Asplenium truncatilobum,scientificNameAuthorship,(Pr.) Fée,(C.Presl) Fée
+wfo-0000158748,Asplenium sandwichense,scientificNameAuthorship,(Pr.) Milde,(C.Presl) Milde
+wfo-0000158748,Asplenium sandwichense,nomenclaturalStatus,NA,valid
+wfo-0000158609,Asplenium rotundifolium,scientificNameAuthorship,(Pr.) Ettingsh.,Ettingsh.
+wfo-0000158461,Asplenium pulchrum,scientificNameAuthorship,Thouars; Pr.,Thouars
+wfo-0000158461,Asplenium pulchrum,nomenclaturalStatus,NA,invalid
+wfo-0000154642,Asplenium dichroum,scientificNameAuthorship,Kze.; Pr.,Kunze
+wfo-0000154642,Asplenium dichroum,nomenclaturalStatus,NA,invalid
+wfo-0000147269,Angiopteris similis,scientificNameAuthorship,Pr.; de Vriese,C.Presl ex de Vriese
+wfo-0000147267,Angiopteris salicifolia,scientificNameAuthorship,(Pr.) de Vriese,(C.Presl) de Vriese
+wfo-0000147247,Angiopteris muricata,scientificNameAuthorship,Pr.; de Vriese,C.Presl ex de Vriese
+wfo-0000151268,Anemia karwinskyanum,scientificName,Anemia karwinskyanum,Anemia karwinskyana
+wfo-0000151268,Anemia karwinskyanum,scientificNameAuthorship,Prantl,(C.Presl) Prantl
+wfo-0000151268,Anemia karwinskyanum,taxonomicStatus,unchecked,synonym
+wfo-0000151268,Anemia karwinskyanum,acceptedNameUsageID,NA,wfo-0001107197
+wfo-0001226216,Anemia dichotoma,scientificNameAuthorship,Gardn.; Pr.,Gardner
+wfo-0001035391,Alsophila weigeltii,scientificNameAuthorship,Roem.; Pr.,Roem. ex C.Presl
+wfo-0001035391,Alsophila weigeltii,nomenclaturalStatus,NA,invalid
+wfo-0000139677,Alsophila munita,scientificNameAuthorship,Klf.; Pr.,Kaulf. ex C.Presl
+wfo-0001118796,Alsophila pungens,scientificNameAuthorship,(Willd.) C.Presl,(Willd.) Kaulf. ex C.Presl
+wfo-0001118796,Alsophila pungens,nomenclaturalStatus,NA,valid
+wfo-0001110374,Allosorus atropurpureus,scientificNameAuthorship,Kuntze,(L.) Kunze ex C.Presl
+wfo-0001110374,Allosorus atropurpureus,nomenclaturalStatus,NA,valid
+wfo-1000071418,Adiantum argutum,nomenclaturalStatus,illegitimate,NA
+wfo-1000072720,Acrostichum crassifolium,nomenclaturalStatus,NA,invalid
+wfo-0000157693,Actinophlebia obtusa,scientificNameAuthorship,Pr.,C.Presl
+wfo-0000157693,Actinophlebia obtusa,taxonomicStatus,unchecked,synonym
+wfo-0000157693,Actinophlebia obtusa,acceptedNameUsageID,NA,wfo-0001116163
+wfo-0001262096,Riedlea crenata,(record),absent,synonym DC.
+wfo-0000771029,Najas marina var. angustifolia,(record),absent,synonym A.Braun
+wfo-0001033595,Najas marina var. gracilis,(record),absent,synonym (Morong) Morong
+wfo-0001240411,Mertensia bakeri var. lateriflora,(record),absent,synonym A.Nelson
+wfo-0000362446,Lunaria clypeata,(record),absent,synonym (L.) All.
+wfo-0001271070,Lepinema verticillata,(record),absent,synonym Raf.
+wfo-0001235188,Isoloma warszewiczii,(record),absent,synonym (Regel) Focke
+wfo-0001252270,Isoloma costaricensis,(record),absent,synonym (Klotzsch ex Oerst.) Hemsl.
+wfo-0000120582,Hymenolepis canariensis,(record),absent,synonym (DC.) Sch.Bip.
+wfo-0000693567,Furcaria diversifolia,(record),absent,synonym (Jacq.) Ulbr.
+wfo-0000926817,Crepidium bilobum,(record),absent,synonym (Lindl.) Szlach.
+wfo-0001375273,Polystichum tsussimense var. parvipinnulum,scientificName,Polystichum tsussimense var. parvipinnulum,Polystichum tsus-simense var. parvipinnulum
+wfo-0001375273,Polystichum tsussimense var. parvipinnulum,acceptedNameUsageID,wfo-0001108311,wfo-0001116291
 wfo-0001117579,Trichomanes yandinense,scientificNameAuthorship,Bail.,F.M.Bailey
 wfo-0000151120,Pteris regularis,scientificNameAuthorship,Bail.,E.Bailey
 wfo-0001120379,Polypodium aspidioides,scientificNameAuthorship,Bail.,F.M.Bailey
@@ -47,3 +808,4 @@ wfo-0001346731,Diploblechnum neglectum,acceptedNameUsageID,wfo-0001346731,NA
 wfo-0001409641,Adiantum hispidulum var. whitei,parentNameUsageID,NA,wfo-0001107915
 wfo-0001409641,Adiantum hispidulum var. whitei,taxonomicStatus,synonym,accepted
 wfo-0001409641,Adiantum hispidulum var. whitei,acceptedNameUsageID,wfo-0001409641,NA
+wfo-1200106100,Equisetum × moorei nothosubsp. moorei,scientificName,Equisetum × moorei nothosubsp. moorei,Equisetum moorei subsp. moorei
