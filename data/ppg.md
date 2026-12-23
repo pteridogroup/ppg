@@ -865,7 +865,7 @@
 
 *Synammia* C.Presl
 
-###### Subfamily **Grammitidoideae** Parris & Sundue
+###### Subfamily **Grammitidoideae** Parris & Sundue
 
 *Acrosorus* Copel.
 

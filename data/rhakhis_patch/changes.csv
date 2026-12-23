@@ -1,4 +1,293 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-0000148646,Microsorum diversifolium,taxonomicStatus,unchecked,synonym
+wfo-0000148646,Microsorum diversifolium,acceptedNameUsageID,NA,wfo-1000034943
+wfo-0001119772,Polypodium zurquinum,nomenclaturalStatus,NA,invalid
+wfo-1000074925,Micropolypodium zurquinum,(record),present,deprecated: dropped
+wfo-0001120206,Micropolypodium zurquinum,taxonomicStatus,unchecked,synonym
+wfo-0001120206,Micropolypodium zurquinum,acceptedNameUsageID,NA,wfo-0001043301
+wfo-0001252132,Grammitis sikkimensis,acceptedNameUsageID,wfo-0000145341,wfo-0000145342
+wfo-0001120211,Xiphopteris sikkimensis,acceptedNameUsageID,wfo-0000145341,wfo-0000145342
+wfo-0001260685,Ctenopteris sikkimensis,acceptedNameUsageID,wfo-0000145341,wfo-0000145342
+wfo-0000145342,Micropolypodium sikkimense,parentNameUsageID,NA,wfo-4000024185
+wfo-0000145342,Micropolypodium sikkimense,nomenclaturalStatus,NA,valid
+wfo-0000145342,Micropolypodium sikkimense,taxonomicStatus,unchecked,accepted
+wfo-0000145341,Micropolypodium sikkimense,parentNameUsageID,wfo-4000024185,NA
+wfo-0000145341,Micropolypodium sikkimense,nomenclaturalStatus,valid,NA
+wfo-0000145341,Micropolypodium sikkimense,taxonomicStatus,accepted,synonym
+wfo-0000145341,Micropolypodium sikkimense,acceptedNameUsageID,NA,wfo-0000145342
+wfo-0000150033,Polypodium sikkimense,acceptedNameUsageID,wfo-0000145341,wfo-0000145342
+wfo-0001260684,Micropolypodium sikkimensis,taxonomicStatus,unchecked,synonym
+wfo-0001260684,Micropolypodium sikkimensis,acceptedNameUsageID,NA,wfo-0000145342
+wfo-1000071958,Polypodium trichomanoides,acceptedNameUsageID,wfo-0000145341,wfo-0000145342
+wfo-0001327941,Micropolypodium serriculum,taxonomicStatus,unchecked,synonym
+wfo-0001327941,Micropolypodium serriculum,acceptedNameUsageID,NA,wfo-0001043296
+wfo-0001281465,Micropolypodium blepharolepis,taxonomicStatus,unchecked,synonym
+wfo-0001281465,Micropolypodium blepharolepis,acceptedNameUsageID,NA,wfo-0001043277
+wfo-0001043308,Micropolypodium bradei,scientificNameAuthorship,"Labiak & Matos, Fernando Bittencourt",Labiak & F.B.Matos
+wfo-0001043308,Micropolypodium bradei,taxonomicStatus,unchecked,synonym
+wfo-0001043308,Micropolypodium bradei,acceptedNameUsageID,NA,wfo-0000162860
+wfo-0001114534,Microgramma recreense,parentNameUsageID,wfo-4000024114,NA
+wfo-0001114534,Microgramma recreense,nomenclaturalStatus,valid,NA
+wfo-0001114534,Microgramma recreense,taxonomicStatus,accepted,synonym
+wfo-0001114534,Microgramma recreense,acceptedNameUsageID,NA,wfo-0000162767
+wfo-0001114523,Polypodium recreense,acceptedNameUsageID,wfo-0001114534,wfo-0000162767
+wfo-0000162767,Microgramma recreensis,parentNameUsageID,NA,wfo-4000024114
+wfo-0000162767,Microgramma recreensis,taxonomicStatus,unchecked,accepted
+wfo-0001349814,Microgramma crispatum,taxonomicStatus,unchecked,synonym
+wfo-0001349814,Microgramma crispatum,acceptedNameUsageID,NA,wfo-0001268261
+wfo-1200146518,Marginaria someyae f. awaense,taxonomicStatus,unchecked,synonym
+wfo-1200146518,Marginaria someyae f. awaense,acceptedNameUsageID,NA,wfo-0001384693
+wfo-1000083934,Marginaria lepidopteris,taxonomicStatus,unchecked,synonym
+wfo-1000083934,Marginaria lepidopteris,acceptedNameUsageID,NA,wfo-0000148982
+wfo-0000148481,Leptochilus labrusca,taxonomicStatus,unchecked,synonym
+wfo-0000148481,Leptochilus labrusca,acceptedNameUsageID,NA,wfo-0001108561
+wfo-1200097217,Loxogramme antrophyoides var. antrophyoides,parentNameUsageID,NA,wfo-0001115951
+wfo-1200097217,Loxogramme antrophyoides var. antrophyoides,nomenclaturalStatus,NA,valid
+wfo-1200097217,Loxogramme antrophyoides var. antrophyoides,taxonomicStatus,unchecked,accepted
+wfo-0001417421,Grammitis jubaeformis,taxonomicStatus,unchecked,synonym
+wfo-0001417421,Grammitis jubaeformis,acceptedNameUsageID,NA,wfo-0001119641
+wfo-0001128580,Lomaphlebia linearis,scientificNameAuthorship,J.Sm.,(Sw.) J.Sm.
+wfo-1000071812,Polypodium nudum,nomenclaturalStatus,illegitimate,NA
+wfo-1000094936,Lomaphlebia graminea,taxonomicStatus,unchecked,synonym
+wfo-1000094936,Lomaphlebia graminea,acceptedNameUsageID,NA,wfo-0001128580
+wfo-1000093471,Lepisorus microphyllus,taxonomicStatus,unchecked,synonym
+wfo-1000093471,Lepisorus microphyllus,acceptedNameUsageID,NA,wfo-1000051590
+wfo-0000162843,Lepicystis macrocarpa,taxonomicStatus,unchecked,synonym
+wfo-0000162843,Lepicystis macrocarpa,acceptedNameUsageID,NA,wfo-0001108687
+wfo-0001227512,Kaulinia pteropus var. minor,taxonomicStatus,unchecked,synonym
+wfo-0001227512,Kaulinia pteropus var. minor,acceptedNameUsageID,NA,wfo-0001035947
+wfo-1000036053,Kaulinia dilatata,taxonomicStatus,unchecked,synonym
+wfo-1000036053,Kaulinia dilatata,acceptedNameUsageID,NA,wfo-0001227477
+wfo-0000145518,Prosaptia subhamato-pilosa,taxonomicStatus,unchecked,synonym
+wfo-0000145518,Prosaptia subhamato-pilosa,acceptedNameUsageID,NA,wfo-1000006476
+wfo-1200106901,Polypodium vulgare var. virginianum,taxonomicStatus,unchecked,synonym
+wfo-1200106901,Polypodium vulgare var. virginianum,acceptedNameUsageID,NA,wfo-0001109259
+wfo-1200010226,Polypodium verrucosum,taxonomicStatus,unchecked,synonym
+wfo-1200010226,Polypodium verrucosum,acceptedNameUsageID,NA,wfo-0001115945
+wfo-0001254955,Prosaptia urceolaria,taxonomicStatus,unchecked,synonym
+wfo-0001254955,Prosaptia urceolaria,acceptedNameUsageID,NA,wfo-0001126886
+wfo-0001121856,Terpsichore asplenifolia,taxonomicStatus,unchecked,synonym
+wfo-0001121856,Terpsichore asplenifolia,acceptedNameUsageID,NA,wfo-1000069864
+wfo-0001276720,Terpsichore myriophylla,taxonomicStatus,unchecked,synonym
+wfo-0001276720,Terpsichore myriophylla,acceptedNameUsageID,NA,wfo-0001043286
+wfo-0001112983,Grammitis apiculata,scientificNameAuthorship,(Kuntze) F.Seym.,(Kunze ex Klotzsch) F.Seym.
+wfo-0001120218,Xiphopteris apiculata,scientificNameAuthorship,(Klotzsch) Copel.,(Kunze ex Klotzsch) Copel.
+wfo-0001120218,Xiphopteris apiculata,taxonomicStatus,unchecked,synonym
+wfo-0001120218,Xiphopteris apiculata,acceptedNameUsageID,NA,wfo-0001119598
+wfo-0001119598,Lellingeria apiculata,scientificNameAuthorship,(Kuntze) A.R.Sm. & R.C.Moran,(Kunze ex Klotzsch) A.R.Sm. & R.C.Moran
+wfo-1200107270,Polypodium apiculatum,(record),present,deprecated: dropped
+wfo-0001112981,Polypodium apiculatum,scientificNameAuthorship,Klotzsch,Kunze ex Klotzsch
+wfo-0001112981,Polypodium apiculatum,taxonomicStatus,unchecked,synonym
+wfo-0001112981,Polypodium apiculatum,acceptedNameUsageID,NA,wfo-0001119598
+wfo-0000149272,Polypodium bryophyllum,nomenclaturalStatus,NA,valid
+wfo-0001120243,Xiphopteris bryophylla,nomenclaturalStatus,NA,valid
+wfo-0001281662,Polypodium apoensis,taxonomicStatus,unchecked,synonym
+wfo-0001281662,Polypodium apoensis,acceptedNameUsageID,NA,wfo-0000144985
+wfo-0001120251,Xiphopteris glanduloso-pilosa,taxonomicStatus,unchecked,synonym
+wfo-0001120251,Xiphopteris glanduloso-pilosa,acceptedNameUsageID,NA,wfo-0000144985
+wfo-1200107287,Xiphopteris myosuroides,(record),present,deprecated: dropped
+wfo-1200107286,Xiphopteris mitchelliae,(record),present,deprecated: dropped
+wfo-0001113637,Xiphopteris mitchelliae,taxonomicStatus,unchecked,synonym
+wfo-0001113637,Xiphopteris mitchelliae,acceptedNameUsageID,NA,wfo-0001038730
+wfo-0001119039,Xiphopteris myosuroides,taxonomicStatus,unchecked,synonym
+wfo-0001119039,Xiphopteris myosuroides,acceptedNameUsageID,NA,wfo-0001040818
+wfo-0000150066,Polypodium stipitatum,scientificNameAuthorship,Hook. & Grev.; Hk.,Hook. & Grev.
+wfo-0001120282,Ctenopteris peruviana,scientificNameAuthorship,J.Sm.,(Desv.) J.Sm.
+wfo-1200107288,Xiphopteris peruviana,(record),present,deprecated: dropped
+wfo-0001120228,Xiphopteris peruviana,taxonomicStatus,unchecked,synonym
+wfo-0001120228,Xiphopteris peruviana,acceptedNameUsageID,NA,wfo-0001119660
+wfo-1000074893,Lellingeria saffordii,(record),present,deprecated: dropped
+wfo-1200107289,Xiphopteris saffordii,(record),present,deprecated: dropped
+wfo-0001120260,Xiphopteris saffordii,taxonomicStatus,unchecked,synonym
+wfo-0001120260,Xiphopteris saffordii,acceptedNameUsageID,NA,wfo-0001041423
+wfo-0001118576,Polypodium longipilosa,taxonomicStatus,unchecked,synonym
+wfo-0001118576,Polypodium longipilosa,acceptedNameUsageID,NA,wfo-1000075016
+wfo-0001118575,Zygophlebia longipilosa,taxonomicStatus,unchecked,synonym
+wfo-0001118575,Zygophlebia longipilosa,acceptedNameUsageID,NA,wfo-1000075016
+wfo-1200110232,Pecluma ursipes,taxonomicStatus,unchecked,synonym
+wfo-1200110232,Pecluma ursipes,acceptedNameUsageID,NA,wfo-1000075560
+wfo-1000082800,Leptochilus heterophyllus,nomenclaturalStatus,valid,NA
+wfo-1000082800,Leptochilus heterophyllus,taxonomicStatus,unchecked,synonym
+wfo-1000082800,Leptochilus heterophyllus,acceptedNameUsageID,NA,wfo-1000075027
+wfo-0001278488,Kontumia heterophylla,scientificNameAuthorship,S.K.Wu & P.K.Lôc,S.K.Wu & L.K.Phan
+wfo-0001278488,Kontumia heterophylla,nomenclaturalStatus,NA,valid
+wfo-1000083628,Diplazium clivicolum,scientificName,Diplazium clivicolum,Diplazium clivicola
+wfo-4100005073,Sericopteris,(record),absent,"synonym Jing Zhao, X.M.Zhou & Z.R.He"
+wfo-1000079399,Sericopteris auriculata,(record),absent,synonym (Franch.) Jing Zhao & X.M.Zhou
+wfo-1000079400,Sericopteris bipinnata,(record),absent,synonym (Christ) Jing Zhao & X.M.Zhou
+wfo-1000079401,Sericopteris sargentii,(record),absent,synonym (Christ) Jing Zhao & X.M.Zhou
+wfo-1000079402,Sericopteris vestita,(record),absent,synonym (Hook.) Jing Zhao & X.M.Zhou
+wfo-1200101180,Dicranopteris linearis var. typica,nomenclaturalStatus,valid,invalid
+wfo-1200101180,Dicranopteris linearis var. typica,taxonomicStatus,unchecked,synonym
+wfo-1200101180,Dicranopteris linearis var. typica,acceptedNameUsageID,NA,wfo-0001107285
+wfo-1000047290,Abacopteris philippinarum,taxonomicStatus,unchecked,synonym
+wfo-1000047290,Abacopteris philippinarum,acceptedNameUsageID,NA,wfo-0001128160
+wfo-1000090674,Athyrium langtangense,taxonomicStatus,unchecked,synonym
+wfo-1000090674,Athyrium langtangense,acceptedNameUsageID,NA,wfo-0001042398
+wfo-0001111316,Aspidium goldianum,taxonomicStatus,unchecked,synonym
+wfo-0001111316,Aspidium goldianum,acceptedNameUsageID,NA,wfo-1000067277
+wfo-1200040813,Aspidium unranked Nephrodium,(record),present,deprecated: dropped
+wfo-0000144573,Sagenia grandifolia,scientificNameAuthorship,(Presl) Hosok.,(C.Presl) Hosok.
+wfo-1000074105,Dryopteris pachyphylla,scientificNameAuthorship,(T.Moore) Kuntze,(Kunze) Kuntze
+wfo-1000072977,Aspidium crenatum,nomenclaturalStatus,illegitimate,NA
+wfo-1200097219,Tectaria crenata var. crenata,parentNameUsageID,NA,wfo-0001127395
+wfo-1200097219,Tectaria crenata var. crenata,nomenclaturalStatus,NA,valid
+wfo-1200097219,Tectaria crenata var. crenata,taxonomicStatus,unchecked,accepted
+wfo-0000142576,Didymochlaena polycarpa,taxonomicStatus,unchecked,synonym
+wfo-0000142576,Didymochlaena polycarpa,acceptedNameUsageID,NA,wfo-0000153038
+wfo-0000146105,Hymenophyllum zollingerianum,nomenclaturalStatus,NA,valid
+wfo-0000145865,Hymenophyllum dipteroneuron,scientificNameAuthorship,A.Br.; Kze.,A.Braun ex Kunze
+wfo-0000145865,Hymenophyllum dipteroneuron,nomenclaturalStatus,NA,invalid
+wfo-0001127412,Mecodium recurvum,scientificNameAuthorship,(Gaudich.Freyc.) Copel.,(Gaudich.) Copel.
+wfo-0000146356,Sphaerocionium gaudichaudii,nomenclaturalStatus,valid,superfluous
+wfo-0000146349,Sphaerocionium diffusum,scientificNameAuthorship,Hassk.,(Blume) Hassk.
+wfo-0001109744,Microtrichomanes parvulum,scientificNameAuthorship,(Poir.Lam.) Copel.,(Poir.) Copel.
+wfo-0001256936,Lindsaea subsemilunularis,nomenclaturalStatus,NA,valid
+wfo-1200103618,Lecanopteris saccata f. microcarpa,nomenclaturalStatus,NA,valid
+wfo-0001124416,Hymenophyllum hamuliferum,nomenclaturalStatus,NA,valid
+wfo-1200103347,Hymenolepis brachystachys var. mirabilis,nomenclaturalStatus,NA,valid
+wfo-0001230293,Hymenolepis spicata var. bakhuizenii,nomenclaturalStatus,NA,valid
+wfo-0000140224,Hemitelia arfakensis,nomenclaturalStatus,NA,valid
+wfo-0000140224,Hemitelia arfakensis,acceptedNameUsageID,wfo-0001255560,wfo-0001255484
+wfo-0001255487,Hemitelia perpunctulata,nomenclaturalStatus,NA,valid
+wfo-0001255275,Hemitelia subconfluens,nomenclaturalStatus,NA,valid
+wfo-0001231727,Dryopteris obtusata,taxonomicStatus,unchecked,synonym
+wfo-0001231727,Dryopteris obtusata,acceptedNameUsageID,NA,wfo-0001110853
+wfo-0000143399,Dryopteris subulifolia,nomenclaturalStatus,NA,valid
+wfo-0001269783,Drymoglossum tetragonum,nomenclaturalStatus,NA,valid
+wfo-0000148119,Drymoglossum metacoelum,nomenclaturalStatus,NA,valid
+wfo-0000154585,Diplazium montanum,nomenclaturalStatus,NA,valid
+wfo-0001269784,Drymoglossum brooksii,nomenclaturalStatus,NA,valid
+wfo-1200102922,Dryopteris urophylla var. teysmannii,nomenclaturalStatus,NA,valid
+wfo-1200147566,Dryopteris diversifolia subvar. rhombea,taxonomicStatus,unchecked,synonym
+wfo-1200147566,Dryopteris diversifolia subvar. rhombea,acceptedNameUsageID,NA,wfo-0001118430
+wfo-1200147551,Dryopteris diversifolia subvar. lanceola,taxonomicStatus,unchecked,synonym
+wfo-1200147551,Dryopteris diversifolia subvar. lanceola,acceptedNameUsageID,NA,wfo-0001118430
+wfo-0000148273,Goniophlebium laevigatum,taxonomicStatus,unchecked,synonym
+wfo-0000148273,Goniophlebium laevigatum,acceptedNameUsageID,NA,wfo-0001276712
+wfo-0001123413,Polypodium repandum,taxonomicStatus,synonym,unchecked
+wfo-0001123413,Polypodium repandum,acceptedNameUsageID,wfo-0001119861,NA
+wfo-1200107236,Ctenopteris chrysleri,(record),present,deprecated: dropped
+wfo-0001119861,Grammitis chrysleri,parentNameUsageID,wfo-4000016135,NA
+wfo-0001119861,Grammitis chrysleri,taxonomicStatus,accepted,synonym
+wfo-0001119861,Grammitis chrysleri,acceptedNameUsageID,NA,wfo-0001121859
+wfo-0001121860,Ctenopteris chrysleri,acceptedNameUsageID,wfo-0001119861,wfo-0001121859
+wfo-0001269952,Polypodium melleri,taxonomicStatus,unchecked,synonym
+wfo-0001269952,Polypodium melleri,acceptedNameUsageID,NA,wfo-0001108601
+wfo-0001320883,Polypodium rigescens f. genuinum,nomenclaturalStatus,NA,invalid
+wfo-0001320883,Polypodium rigescens f. genuinum,acceptedNameUsageID,wfo-0001115095,wfo-0001119655
+wfo-1000072426,Xiphopteris flabelliformis,(record),present,deprecated: dropped
+wfo-0001115095,Grammitis flabelliformis,parentNameUsageID,wfo-4000016135,NA
+wfo-0001115095,Grammitis flabelliformis,taxonomicStatus,accepted,synonym
+wfo-0001115095,Grammitis flabelliformis,acceptedNameUsageID,NA,wfo-0001119655
+wfo-1000074860,Grammitis flabelliformis,(record),present,deprecated: dropped
+wfo-0001110826,Xiphopteris flabelliformis,acceptedNameUsageID,wfo-0001115095,wfo-0001119655
+wfo-0001221451,Ctenopteris gracilis,acceptedNameUsageID,wfo-0001221414,wfo-0001221235
+wfo-1000074762,Ctenopteris gracilis,(record),present,deprecated: dropped
+wfo-1000074861,Grammitis gracilis,(record),present,deprecated: dropped
+wfo-0001221414,Grammitis gracilis,parentNameUsageID,wfo-4000016135,NA
+wfo-0001221414,Grammitis gracilis,taxonomicStatus,accepted,synonym
+wfo-0001221414,Grammitis gracilis,acceptedNameUsageID,NA,wfo-0001221235
+wfo-0000157933,Grammitis leptopodon,scientificNameAuthorship,(C.Wright) Vareschi,(C.H.Wright) Vareschi
+wfo-0001115912,Grammitis leptopoda,scientificNameAuthorship,(Wright) Copel.,(C.H.Wright) Copel.
+wfo-0000145315,Grammitis turquina,parentNameUsageID,wfo-4000016135,NA
+wfo-0000145315,Grammitis turquina,taxonomicStatus,accepted,synonym
+wfo-0000145315,Grammitis turquina,acceptedNameUsageID,NA,wfo-1000094937
+wfo-0000150168,Polypodium turquinum,acceptedNameUsageID,wfo-0000145315,wfo-1000094937
+wfo-1000094937,Lomaphlebia turquina,parentNameUsageID,NA,wfo-4000022106
+wfo-1000094937,Lomaphlebia turquina,taxonomicStatus,unchecked,accepted
+wfo-1200107285,Xiphopteris limula,(record),present,deprecated: dropped
+wfo-1200107250,Grammitis limula,(record),present,deprecated: dropped
+wfo-0001113632,Grammitis limula,parentNameUsageID,wfo-4000016135,NA
+wfo-0001113632,Grammitis limula,taxonomicStatus,accepted,synonym
+wfo-0001113632,Grammitis limula,acceptedNameUsageID,NA,wfo-0001039466
+wfo-0001119093,Xiphopteris limula,acceptedNameUsageID,wfo-0001113632,wfo-0001039466
+wfo-0001411824,Polypodium marginellum var. minus,scientificNameAuthorship,R.Knuth,(Klotzsch) R.Knuth
+wfo-0001411823,Polypodium marginellum var. majus,scientificNameAuthorship,R.Knuth,(Klotzsch) R.Knuth
+wfo-0001350477,Lellingeria randalii,taxonomicStatus,unchecked,synonym
+wfo-0001350477,Lellingeria randalii,acceptedNameUsageID,NA,wfo-0001035143
+wfo-0001120167,Micropolypodium grisebachii,scientificNameAuthorship,(C.Chr.) A.R.Sm.,(Underw. ex C.Chr.) A.R.Sm.
+wfo-0001120168,Grammitis grisebachii,taxonomicStatus,unchecked,synonym
+wfo-0001120168,Grammitis grisebachii,acceptedNameUsageID,NA,wfo-0001043282
+wfo-1200101109,Dicranopteris linearis var. dichotoma,taxonomicStatus,unchecked,synonym
+wfo-1200101109,Dicranopteris linearis var. dichotoma,acceptedNameUsageID,NA,wfo-0001114654
+wfo-0000144759,Dicranopteris klotzschii,taxonomicStatus,unchecked,synonym
+wfo-0000144759,Dicranopteris klotzschii,acceptedNameUsageID,NA,wfo-0001107285
+wfo-0000144758,Dicranopteris klotzschii,nomenclaturalStatus,NA,valid
+wfo-0001264083,Dicranoglossum lanceolatum,taxonomicStatus,unchecked,synonym
+wfo-0001264083,Dicranoglossum lanceolatum,acceptedNameUsageID,NA,wfo-0001425557
+wfo-0000748138,Acrostichum lingua,nomenclaturalStatus,NA,valid
+wfo-0001227356,Cyclophorus taiwanense,taxonomicStatus,unchecked,synonym
+wfo-0001227356,Cyclophorus taiwanense,acceptedNameUsageID,NA,wfo-0000748137
+wfo-0000148766,Niphobolus rupestris,scientificNameAuthorship,Spreng.,(R.Br.) Spreng.
+wfo-1000083933,Cyclophorus rupestris,taxonomicStatus,unchecked,synonym
+wfo-1000083933,Cyclophorus rupestris,acceptedNameUsageID,NA,wfo-0001286857
+wfo-0001349767,Ctenopteris repandula,taxonomicStatus,unchecked,synonym
+wfo-0001349767,Ctenopteris repandula,acceptedNameUsageID,NA,wfo-0001036043
+wfo-0001119036,Ctenopteris melanotrichia,taxonomicStatus,unchecked,synonym
+wfo-0001119036,Ctenopteris melanotrichia,acceptedNameUsageID,NA,wfo-0001119614
+wfo-0001119035,Ctenopteris melanosticta,taxonomicStatus,unchecked,synonym
+wfo-0001119035,Ctenopteris melanosticta,acceptedNameUsageID,NA,wfo-0001119657
+wfo-0001108653,Ctenopteris devoluta var. comorense,taxonomicStatus,unchecked,synonym
+wfo-0001108653,Ctenopteris devoluta var. comorense,acceptedNameUsageID,NA,wfo-0001276569
+wfo-0001125698,Ctenopteris schwackei,taxonomicStatus,unchecked,synonym
+wfo-0001125698,Ctenopteris schwackei,acceptedNameUsageID,NA,wfo-0001043281
+wfo-0001119044,Grammitis phlegmaria,parentNameUsageID,wfo-4000016135,NA
+wfo-0001119044,Grammitis phlegmaria,taxonomicStatus,accepted,synonym
+wfo-0001119044,Grammitis phlegmaria,acceptedNameUsageID,NA,wfo-0001119625
+wfo-0001121838,Lellingeria phlegmaria var. phlegmaria,acceptedNameUsageID,wfo-0001119044,wfo-0001119625
+wfo-0001119043,Ctenopteris phlegmaria,taxonomicStatus,unchecked,synonym
+wfo-0001119043,Ctenopteris phlegmaria,acceptedNameUsageID,NA,wfo-0001119625
+wfo-1000074766,Ctenopteris phlegmaria,scientificNameAuthorship,(J.Smith) Copel.,(J.Sm.) Copel.
+wfo-0001126865,Ctenopteris curtisii,taxonomicStatus,unchecked,synonym
+wfo-0001126865,Ctenopteris curtisii,acceptedNameUsageID,NA,wfo-1000023874
+wfo-0001226517,Ctenopteris albidula,taxonomicStatus,unchecked,synonym
+wfo-0001226517,Ctenopteris albidula,acceptedNameUsageID,NA,wfo-0001115503
+wfo-0001350438,Ctenopteris achilleifolium,taxonomicStatus,unchecked,synonym
+wfo-0001350438,Ctenopteris achilleifolium,acceptedNameUsageID,NA,wfo-0001043280
+wfo-0000147946,Colysis insigne,taxonomicStatus,unchecked,synonym
+wfo-0000147946,Colysis insigne,acceptedNameUsageID,NA,wfo-0001227477
+wfo-0000145055,Ctenopteris palao-insularis,taxonomicStatus,unchecked,synonym
+wfo-0000145055,Ctenopteris palao-insularis,acceptedNameUsageID,NA,wfo-0001282822
+wfo-0000145054,Ctenopteris pachycaula,taxonomicStatus,unchecked,synonym
+wfo-0000145054,Ctenopteris pachycaula,acceptedNameUsageID,NA,wfo-0000145098
+wfo-0000157931,Ctenopteris pseudocapillare,taxonomicStatus,unchecked,synonym
+wfo-0000157931,Ctenopteris pseudocapillare,acceptedNameUsageID,NA,wfo-0001119627
+wfo-0001350000,Ctenopteris suprasculptum,taxonomicStatus,unchecked,synonym
+wfo-0001350000,Ctenopteris suprasculptum,acceptedNameUsageID,NA,wfo-0001119640
+wfo-0001254374,Selliguea decurrens,acceptedNameUsageID,wfo-0001115283,wfo-0001256451
+wfo-0000147954,Colysis metallicus,taxonomicStatus,unchecked,synonym
+wfo-0000147954,Colysis metallicus,acceptedNameUsageID,NA,wfo-0001115283
+wfo-0000150224,Polypodium wurunuran,taxonomicStatus,unchecked,synonym
+wfo-0000150224,Polypodium wurunuran,acceptedNameUsageID,NA,wfo-0000150326
+wfo-0001126254,Campyloneurum laevigatum,taxonomicStatus,unchecked,synonym
+wfo-0001126254,Campyloneurum laevigatum,acceptedNameUsageID,NA,wfo-0001276712
+wfo-6500000509,Grammitidoideae,scientificNameAuthorship,Parris & Sundue,Parris & Sundue
+wfo-1000069278,Pleurogramme sulcata,nomenclaturalStatus,valid,invalid
+wfo-1000069277,Pleurogramme debilis,nomenclaturalStatus,valid,invalid
+wfo-0000145457,Pleurogramme intermedia,scientificNameAuthorship,Copel.,(Copel.) Copel.
+wfo-0000145457,Pleurogramme intermedia,nomenclaturalStatus,NA,valid
+wfo-0001374600,Vittaria pusilla var. minor,scientificNameAuthorship,(Fee) Alderw.,(Fée) Alderw.
+wfo-0001374600,Vittaria pusilla var. minor,taxonomicStatus,unchecked,synonym
+wfo-0001374600,Vittaria pusilla var. minor,acceptedNameUsageID,NA,wfo-0001126041
+wfo-0001374607,Vittaria pusilla var. wooroonooranii,scientificName,Vittaria pusilla var. wooroonooranii,Vittaria pusilla var. wooroonooran
+wfo-0001374607,Vittaria pusilla var. wooroonooranii,scientificNameAuthorship,(Bailey) Domin,(F.M.Bailey) Domin
+wfo-0001374607,Vittaria pusilla var. wooroonooranii,taxonomicStatus,unchecked,synonym
+wfo-0001374607,Vittaria pusilla var. wooroonooranii,acceptedNameUsageID,NA,wfo-0001120342
+wfo-0001377016,Pteris splendens var. organensis,acceptedNameUsageID,wfo-0001114244,wfo-1000076277
+wfo-0000150712,Litobrochia organensis,acceptedNameUsageID,wfo-0001114244,wfo-1000076277
+wfo-1000076277,Pteris organensis,parentNameUsageID,NA,wfo-4000031909
+wfo-1000076277,Pteris organensis,taxonomicStatus,unchecked,accepted
+wfo-0001230362,Rhipidopteris tripartita,taxonomicStatus,unchecked,synonym
+wfo-0001230362,Rhipidopteris tripartita,acceptedNameUsageID,NA,wfo-0001244154
+wfo-0000153854,Vittaria wooroonooranii,scientificName,Vittaria wooroonooranii,Vittaria wooroonooran
+wfo-0000153854,Vittaria wooroonooranii,nomenclaturalStatus,NA,valid
+wfo-0000153854,Vittaria wooroonooranii,taxonomicStatus,unchecked,synonym
+wfo-0000153854,Vittaria wooroonooranii,acceptedNameUsageID,NA,wfo-0001120342
+wfo-0001120343,Vittaria wooroonooran,scientificName,Vittaria wooroonooran,Vittaria pusilla var. wooroonooran
+wfo-0001120343,Vittaria wooroonooran,scientificNameAuthorship,F.M.Bailey,(F.M.Bailey) Domin
+wfo-0001120343,Vittaria wooroonooran,taxonRank,species,variety
+wfo-0001120343,Vittaria wooroonooran,nomenclaturalStatus,invalid,valid
 wfo-0000147841,Todea rivularis,scientificNameAuthorship,Sieb.,Sieber
 wfo-0001110931,Marsilea vestita subsp. tenuifolia,scientificNameAuthorship,(A.Braun) D.M.Johnson,(Engelm. ex A.Braun) D.M.Johnson
 wfo-0001110638,Zaluzianskya vestita,scientificNameAuthorship,Kuntze,(Hook. & Grev.) Kuntze
@@ -43,7 +332,6 @@ wfo-0001412156,Schizaea fistulosa var. australis,taxonomicStatus,unchecked,synon
 wfo-0001412156,Schizaea fistulosa var. australis,acceptedNameUsageID,NA,wfo-0000151379
 wfo-1000097658,Cyathea insulae-melliferae,nomenclaturalStatus,NA,valid
 wfo-0001377844,Serpyllopsis caespitosa var. typica,nomenclaturalStatus,NA,invalid
-wfo-0000146356,Sphaerocionium gaudichaudii,nomenclaturalStatus,valid,superfluous
 wfo-0000154638,Diplazium porphyrophyllum,nomenclaturalStatus,NA,valid
 wfo-0001262335,Dictyopteris hemiteliiformis,nomenclaturalStatus,NA,valid
 wfo-0001266952,Dictyopteris carinata,nomenclaturalStatus,NA,valid
@@ -329,7 +617,6 @@ wfo-0000139641,Alsophila lilianiae,parentNameUsageID,NA,wfo-4000001400
 wfo-0000139641,Alsophila lilianiae,nomenclaturalStatus,NA,valid
 wfo-0000139641,Alsophila lilianiae,taxonomicStatus,synonym,accepted
 wfo-0000139641,Alsophila lilianiae,acceptedNameUsageID,wfo-0001255560,NA
-wfo-0000140224,Hemitelia arfakensis,acceptedNameUsageID,wfo-0001255560,wfo-0001255484
 wfo-0001233408,Alsophila andersoni,scientificName,Alsophila andersoni,Alsophila andersonii
 wfo-0000139783,Alsophila woodlarkensis,(record),present,deprecated: dropped
 wfo-1000074393,Cyathea amazonica,taxonomicStatus,synonym,unchecked

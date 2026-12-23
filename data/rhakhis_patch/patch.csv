@@ -1,4 +1,175 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-0000148646,Microsorum diversifolium,(Willd.) Copel.,species,NA,NA,University of California Publications in Botany 16 1929,synonym,wfo-1000034943,2022-04-16,2026-12-23
+modify,wfo-0001119772,Polypodium zurquinum,Maxon ex Copel.,species,NA,invalid,"Amer. Fern J. 42(3): 99, pl. 9 (1952)",synonym,wfo-0001043301,2022-04-16,2026-12-23
+drop,wfo-1000074925,Micropolypodium zurquinum,Copel.,species,NA,NA,Novon 2: 423 (1992),synonym,wfo-0001043301,2024-09-13,2025-03-19
+modify,wfo-0001120206,Micropolypodium zurquinum,(Copel.) A.R.Sm.,species,NA,NA,Novon 2(4): 423 (1992),synonym,wfo-0001043301,2022-04-16,2026-12-23
+modify,wfo-0001252132,Grammitis sikkimensis,(Hieron.) Ching,species,NA,valid,Bull. Fan Mem. Inst. Biol. Bot. 10: 15 (1940),synonym,wfo-0000145342,2022-04-16,2026-12-23
+modify,wfo-0001120211,Xiphopteris sikkimensis,(Hieron.) Copel.,species,NA,NA,Gen. Fil. [Copeland] 215 (1947),synonym,wfo-0000145342,2022-04-16,2026-12-23
+modify,wfo-0001260685,Ctenopteris sikkimensis,(Hieron.) C.Chr. & Tardieu,species,NA,NA,Notul. Syst. (Paris) 8: 182 (1939),synonym,wfo-0000145342,2022-04-16,2026-12-23
+modify,wfo-0000145342,Micropolypodium sikkimense,(Hieron.) X.C.Zhang,species,wfo-4000024185,valid,Fl. Reipubl. Popularis Sin. 6(2): 305 (2000),accepted,NA,2022-04-16,2026-12-23
+modify,wfo-0000145341,Micropolypodium sikkimense,(Hieron.) Parris,species,NA,NA,Fern Gaz. 16(4): 202 (2001),synonym,wfo-0000145342,2022-04-16,2026-12-23
+modify,wfo-0000150033,Polypodium sikkimense,Hieron.,species,NA,NA,Hedwigia 44: 97 (1905),synonym,wfo-0000145342,2022-04-16,2026-12-23
+modify,wfo-0001260684,Micropolypodium sikkimensis,(Hieron.) X.C.Zhang,species,NA,NA,"Fl. Reipubl. Popularis Sin. 6(2): 305, pl. 71, f. 1–3 2000",synonym,wfo-0000145342,2022-04-16,2026-12-23
+modify,wfo-1000071958,Polypodium trichomanoides,Bedd.,species,NA,NA,Ferns Brit. India 1: t.2 (1865),synonym,wfo-0000145342,2024-09-12,2026-12-23
+modify,wfo-0001327941,Micropolypodium serriculum,(Fée) A.R.Sm.,species,NA,NA,Novon 2(4): 422. 1992 [22 Dec 1992],synonym,wfo-0001043296,2022-04-16,2026-12-23
+modify,wfo-0001281465,Micropolypodium blepharolepis,(C.Chr.) A.R.Sm.,species,NA,NA,NA,synonym,wfo-0001043277,2022-04-16,2026-12-23
+modify,wfo-0001043308,Micropolypodium bradei,Labiak & F.B.Matos,species,NA,NA,Brittonia 59: 182 2007,synonym,wfo-0000162860,2022-04-16,2026-12-23
+modify,wfo-0001114534,Microgramma recreense,(Hieron.) Lellinger,species,NA,NA,Amer. Fern J. 74: 59 (1984),synonym,wfo-0000162767,2022-04-16,2026-12-23
+modify,wfo-0001114523,Polypodium recreense,Hieron.,species,NA,NA,Bot. Jahrb. Syst. 34(4): 537 (1904),synonym,wfo-0000162767,2022-04-16,2026-12-23
+modify,wfo-0000162767,Microgramma recreensis,(Hieron.) Lellinger,species,wfo-4000024114,valid,NA,accepted,NA,2022-04-16,2026-12-23
+modify,wfo-0001349814,Microgramma crispatum,(Fée) R.M.Tryon & A.F.Tryon,species,NA,NA,NA,synonym,wfo-0001268261,2022-04-16,2026-12-23
+modify,wfo-1200146518,Marginaria someyae f. awaense,(Tagawa) Akasawa,form,NA,valid,Mem. Pl. 3: 5 (1984),synonym,wfo-0001384693,2026-12-02,2026-12-23
+modify,wfo-1000083934,Marginaria lepidopteris,(Langsd. & Fisch.) Trevis.,species,NA,valid,Herb. Crypt. Trevis. 1: 12 (1851),synonym,wfo-0000148982,2025-09-18,2026-12-23
+modify,wfo-0000148481,Leptochilus labrusca,(Christ) C.Chr.,species,NA,NA,Index Filic. : 386 (1906),synonym,wfo-0001108561,2022-04-16,2026-12-23
+modify,wfo-1200097217,Loxogramme antrophyoides var. antrophyoides,NA,variety,wfo-0001115951,valid,NA,accepted,NA,2024-05-03,2026-12-23
+modify,wfo-0001417421,Grammitis jubaeformis,(Kaulf.) Proctor,species,NA,NA,Rhodora 63: 35. 1961,synonym,wfo-0001119641,2022-04-16,2026-12-23
+modify,wfo-0001128580,Lomaphlebia linearis,(Sw.) J.Sm.,species,wfo-4000022106,valid,Hist. Fil. 183. 1875 (1875),accepted,NA,2022-04-16,2026-12-23
+modify,wfo-1000071812,Polypodium nudum,(Klotzsch) Mett.,species,NA,NA,"Abh. Senckenberg. Naturf. Ges. 2: 37, n. 18 (1857)",synonym,wfo-0001128580,2024-09-12,2026-12-23
+modify,wfo-1000094936,Lomaphlebia graminea,(Sw.) Parris,species,NA,valid,"Molec. Phylogen. Evol. 81, App. A, 2: [1 of 1] (2014)",synonym,wfo-0001128580,2026-10-01,2026-12-23
+modify,wfo-1000093471,Lepisorus microphyllus,"(C.Presl) C.F.Zhao, R.Wei & X.C.Zhang ex C.S.Chang, H.Kim & K.S.Chang",species,NA,valid,Checkl. Far E. Asian Vasc. Fl.1: 106 (2021),synonym,wfo-1000051590,2026-08-05,2026-12-23
+modify,wfo-0000162843,Lepicystis macrocarpa,(Bory ex Willd.) Paxton & Lindl.,species,NA,NA,Pocket Bot. Dict. ed. 2. Suppl.: 42. 1849,synonym,wfo-0001108687,2022-04-16,2026-12-23
+modify,wfo-0001227512,Kaulinia pteropus var. minor,(Bedd.) B.K.Nayar & S.Kaur,variety,NA,valid,Companion Beddome's Handb. Ferns Brit. India 87 1974,synonym,wfo-0001035947,2022-04-16,2026-12-23
+modify,wfo-1000036053,Kaulinia dilatata,(Bedd.) N.C.Nair & Bennet,species,NA,NA,Bull. Bot. Surv. India 11: 432. 1972 [1969 publ. 1972],synonym,wfo-0001227477,2022-08-12,2026-12-23
+modify,wfo-0000145518,Prosaptia subhamato-pilosa,(Alderw.) Ching,species,NA,NA,"Bull. Fan Mem. Inst. Biol., Bot. 10: 242 (1941)",synonym,wfo-1000006476,2022-04-16,2026-12-23
+modify,wfo-1200106901,Polypodium vulgare var. virginianum,(L.) D.C.Eaton,variety,NA,NA,"Man. Bot. ed. 2, 373 (1818)",synonym,wfo-0001109259,2024-09-12,2026-12-23
+modify,wfo-1200010226,Polypodium verrucosum,(Hook.) Wall. ex Mett.,species,NA,NA,Abh. Senckenberg. Naturf. Ges. 2(1): 81. 1856,synonym,wfo-0001115945,2022-08-12,2026-12-23
+modify,wfo-0001254955,Prosaptia urceolaria,(Hayata) Ching,species,NA,NA,Bull. Fan Mem. Inst. Biol. 10(1): 17 1940,synonym,wfo-0001126886,2022-04-16,2026-12-23
+modify,wfo-0001121856,Terpsichore asplenifolia,(L.) A.R.Sm.,species,NA,NA,Novon 3: 479 (1993),synonym,wfo-1000069864,2022-04-16,2026-12-23
+modify,wfo-0001276720,Terpsichore myriophylla,(Mett. ex Baker) A.R.Sm.,species,NA,NA,NA,synonym,wfo-0001043286,2022-04-16,2026-12-23
+modify,wfo-0001112983,Grammitis apiculata,(Kunze ex Klotzsch) F.Seym.,species,NA,valid,Phytologia 31: 176 (1975),synonym,wfo-0001119598,2022-04-16,2026-12-23
+modify,wfo-0001120218,Xiphopteris apiculata,(Kunze ex Klotzsch) Copel.,species,NA,NA,Fl. Mesoamer. 1: 377 1995,synonym,wfo-0001119598,2022-04-16,2026-12-23
+modify,wfo-0001119598,Lellingeria apiculata,(Kunze ex Klotzsch) A.R.Sm. & R.C.Moran,species,wfo-4000020962,valid,Amer. Fern J. 81(3): 83 (1991),accepted,NA,2022-04-16,2026-12-23
+drop,wfo-1200107270,Polypodium apiculatum,Kunze,species,NA,NA,NA,synonym,wfo-0001119598,2024-09-16,2024-12-16
+modify,wfo-0001112981,Polypodium apiculatum,Kunze ex Klotzsch,species,NA,NA,Linnaea 20: 378. 1847,synonym,wfo-0001119598,2022-04-16,2026-12-23
+modify,wfo-0000149272,Polypodium bryophyllum,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg Ser. 2, XVI: 35 (1914)",synonym,wfo-0000144985,2022-04-16,2026-12-23
+modify,wfo-0001120243,Xiphopteris bryophylla,(Alderw.) Parris,species,NA,valid,Fern Gaz. 12(2): 119 (1980),synonym,wfo-0000144985,2022-04-16,2026-12-23
+modify,wfo-0001281662,Polypodium apoensis,Copel.,species,NA,NA,"Philipp. J. Sci. 56: 105, t. 9 1935",synonym,wfo-0000144985,2022-04-16,2026-12-23
+modify,wfo-0001120251,Xiphopteris glanduloso-pilosa,(Brause) Copel.,species,NA,NA,Gen. Fil. : 215 (1947),synonym,wfo-0000144985,2022-04-16,2026-12-23
+drop,wfo-1200107287,Xiphopteris myosuroides,(Sw.) Vareschi,species,NA,NA,NA,synonym,wfo-0001040818,2024-09-16,2024-12-16
+drop,wfo-1200107286,Xiphopteris mitchelliae,(Hemsl.) Copel.,species,NA,NA,NA,synonym,wfo-0001038730,2024-09-16,2024-12-16
+modify,wfo-0001113637,Xiphopteris mitchelliae,(Baker) Copel.,species,NA,NA,Amer. Fern J. 42: 97 (1952),synonym,wfo-0001038730,2022-04-16,2026-12-23
+modify,wfo-0001119039,Xiphopteris myosuroides,(Sw.) Kaulf.,species,NA,NA,"Enum. Filic. 85, 275 (1824)",synonym,wfo-0001040818,2022-04-16,2026-12-23
+modify,wfo-0000150066,Polypodium stipitatum,Hook. & Grev.,species,NA,NA,Bot. Misc. 2: 239 (1831),synonym,wfo-0001119660,2022-04-16,2026-12-23
+modify,wfo-0001120282,Ctenopteris peruviana,(Desv.) J.Sm.,species,NA,NA,Hist. Fil. 184 (1875),synonym,wfo-0001119660,2022-04-16,2026-12-23
+drop,wfo-1200107288,Xiphopteris peruviana,(M.Martens & Galeotti) Crabbe,species,NA,NA,NA,synonym,wfo-0001119660,2024-09-16,2024-12-16
+modify,wfo-0001120228,Xiphopteris peruviana,(Desv.) Crabbe,species,NA,NA,Brit. Fern Gaz. 9: 319 (1967),synonym,wfo-0001119660,2022-04-16,2026-12-23
+drop,wfo-1000074893,Lellingeria saffordii,Maxon,species,NA,NA,Amer. Fern J. 81: 86 (1991),synonym,wfo-0001041423,2024-09-13,2026-05-04
+drop,wfo-1200107289,Xiphopteris saffordii,Maxon,species,NA,NA,NA,synonym,wfo-0001041423,2024-09-16,2024-12-16
+modify,wfo-0001120260,Xiphopteris saffordii,(Maxon) Copel.,species,NA,NA,Gen. Fil. : 215 (1947),synonym,wfo-0001041423,2022-04-16,2026-12-23
+modify,wfo-0001118576,Polypodium longipilosa,C.Chr.,species,NA,NA,Bot. Tidsskr. 25: 78 1903,synonym,wfo-1000075016,2022-04-16,2026-12-23
+modify,wfo-0001118575,Zygophlebia longipilosa,(C.Chr.) L.E.Bishop,species,NA,NA,Amer. Fern J. 79(3): 109 (1989),synonym,wfo-1000075016,2022-04-16,2026-12-23
+modify,wfo-1200110232,Pecluma ursipes,(Moritz ex C.Chr.) A.Rojas,species,NA,NA,Phytoneuron 2024-89: 4 (2024),synonym,wfo-1000075560,2025-01-09,2026-12-23
+modify,wfo-1000082800,Leptochilus heterophyllus,(S.K.Wu & L.K.Phan) R.Kr.Singh & V.K.Rawat,species,NA,NA,J. Biodivers. Conservation 9(2): 74 (2025),synonym,wfo-1000075027,2025-07-30,2026-12-23
+modify,wfo-0001278488,Kontumia heterophylla,S.K.Wu & L.K.Phan,species,NA,valid,Novon 15(1): 245 (-247; f.1-2) (2005),synonym,wfo-1000075027,2022-04-16,2026-12-23
+modify,wfo-1000083628,Diplazium clivicola,H.J.Wei & Z.Y.Zuo,species,NA,valid,PhytoKeys 261: 128 (2025),unchecked,NA,2025-09-18,2026-12-23
+add,wfo-4100005073,Sericopteris,"Jing Zhao, X.M.Zhou & Z.R.He",genus,NA,valid,Phytotaxa 693(2): 167 (2025),synonym,wfo-4000028034,2026-12-23,2026-12-23
+add,wfo-1000079399,Sericopteris auriculata,(Franch.) Jing Zhao & X.M.Zhou,species,NA,valid,Phytotaxa 693(2): 169 (2025),synonym,wfo-0001227041,2026-12-23,2026-12-23
+add,wfo-1000079400,Sericopteris bipinnata,(Christ) Jing Zhao & X.M.Zhou,species,NA,valid,Phytotaxa 693(2): 169 (2025),synonym,wfo-0001227041,2026-12-23,2026-12-23
+add,wfo-1000079401,Sericopteris sargentii,(Christ) Jing Zhao & X.M.Zhou,species,NA,valid,Phytotaxa 693(2): 169 (2025),synonym,wfo-0001227043,2026-12-23,2026-12-23
+add,wfo-1000079402,Sericopteris vestita,(Hook.) Jing Zhao & X.M.Zhou,species,NA,valid,Phytotaxa 693(2): 169 (2025),synonym,wfo-0001227039,2026-12-23,2026-12-23
+modify,wfo-1200101180,Dicranopteris linearis var. typica,(Alderw.) Nakai,variety,NA,invalid,Bull. Natl. Sci. Mus. Tokyo 29: 67 1950,synonym,wfo-0001107285,2024-08-01,2026-12-23
+modify,wfo-1000047290,Abacopteris philippinarum,Fée,species,NA,superfluous,"Mém. Foug., 5. Gen. Filic. 310 (1852)",synonym,wfo-0001128160,2023-05-03,2026-12-23
+modify,wfo-1000090674,Athyrium langtangense,Fraser-Jenk.,species,NA,NA,Annot. Checkl. Ind. Pterid. 2: 60 (2018),synonym,wfo-0001042398,2026-06-09,2026-12-23
+modify,wfo-0001111316,Aspidium goldianum,A.Gray,species,NA,NA,NA,synonym,wfo-1000067277,2022-04-16,2026-12-22
+drop,wfo-1200040813,Aspidium unranked Nephrodium,Christ,unranked,NA,valid,Farnkr. Erde 242. 1897,unchecked,NA,2023-06-12,2024-06-04
+modify,wfo-0000144573,Sagenia grandifolia,(C.Presl) Hosok.,species,NA,NA,Trans. Nat. Hist. Soc. Formosa 26: 71 (1936),synonym,wfo-0001127395,2022-04-16,2026-12-22
+modify,wfo-1000074105,Dryopteris pachyphylla,(Kunze) Kuntze,species,NA,NA,Revis. Gen. Pl. 2: 813 (1891),synonym,wfo-0001127395,2024-09-13,2026-12-22
+modify,wfo-1000072977,Aspidium crenatum,(Cav.) Ching,species,NA,NA,"Bull. Fan Mem. Inst. Biol., Bot. 10: 237 (1941)",synonym,wfo-0001127395,2024-09-13,2026-12-22
+modify,wfo-1200097219,Tectaria crenata var. crenata,NA,variety,wfo-0001127395,valid,NA,accepted,NA,2024-05-03,2026-12-22
+modify,wfo-0000142576,Didymochlaena polycarpa,(Blume) Baker,species,NA,NA,Syn. Fil. : 248 (1867),synonym,wfo-0000153038,2022-04-16,2026-12-22
+modify,wfo-0000146105,Hymenophyllum zollingerianum,Kunze,species,NA,valid,Bot. Zeitung (Berlin) 6: 305 (1848),synonym,wfo-0001226605,2022-04-16,2026-12-22
+modify,wfo-0000145865,Hymenophyllum dipteroneuron,A.Braun ex Kunze,species,NA,invalid,Bot. Zeitung (Berlin) 5: 225 (1847),synonym,wfo-0001226605,2022-04-16,2026-12-22
+modify,wfo-0001127412,Mecodium recurvum,(Gaudich.) Copel.,species,NA,NA,Philipp. J. Sci. 67: 20 (1938),synonym,wfo-0001108945,2022-04-16,2026-12-22
+modify,wfo-0000146356,Sphaerocionium gaudichaudii,Hassk.,species,NA,superfluous,Acta Soc. Regiae Sci. Indo-Neerl. 3(Art. 8): 29 (1858),synonym,wfo-0001108945,2022-04-16,2026-12-22
+modify,wfo-0000146349,Sphaerocionium diffusum,(Blume) Hassk.,species,NA,valid,Acta Soc. Regiae Sci. Indo-Neerl. 3(Art. 8): 26 (1858),synonym,wfo-1000026526,2022-04-16,2026-12-22
+modify,wfo-0001109744,Microtrichomanes parvulum,(Poir.) Copel.,species,NA,NA,Philipp. J. Sci. 67: 37 (1938),synonym,wfo-1000026526,2022-04-16,2026-12-22
+modify,wfo-0001256936,Lindsaea subsemilunularis,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 31 (1918)",synonym,wfo-0001255205,2022-04-16,2026-12-22
+modify,wfo-1200103618,Lecanopteris saccata f. microcarpa,Alderw.,form,NA,valid,(1918),synonym,wfo-0001271701,2024-08-13,2026-12-22
+modify,wfo-0001124416,Hymenophyllum hamuliferum,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 29 (1918)",synonym,wfo-0001124409,2022-04-16,2026-12-22
+modify,wfo-1200103347,Hymenolepis brachystachys var. mirabilis,Alderw.,variety,NA,valid,(1918),synonym,wfo-0000148445,2024-08-13,2026-12-22
+modify,wfo-0001230293,Hymenolepis spicata var. bakhuizenii,Alderw.,variety,NA,valid,"Malayan Fern Fern Allies 432, corr. 59 1917",synonym,wfo-0000148429,2022-04-16,2026-12-22
+modify,wfo-0000140224,Hemitelia arfakensis,(A.Gepp) Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 26 (1918)",synonym,wfo-0001255484,2022-04-16,2026-12-22
+modify,wfo-0001255487,Hemitelia perpunctulata,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 25 (1918)",synonym,wfo-0000139706,2022-04-16,2026-12-22
+modify,wfo-0001255275,Hemitelia subconfluens,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 25 (1918)",synonym,wfo-0001255271,2022-04-16,2026-12-22
+modify,wfo-0001231727,Dryopteris obtusata,F.Ballard,species,NA,NA,Bull. Misc. Inform. Kew 1932: 75 (1932),synonym,wfo-0001110853,2022-04-16,2026-12-22
+modify,wfo-0000143399,Dryopteris subulifolia,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 22 (1918)",synonym,wfo-0000153076,2022-04-16,2026-12-22
+modify,wfo-0001269783,Drymoglossum tetragonum,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 21, t.3 (1918)",synonym,wfo-1000070086,2022-04-16,2026-12-22
+modify,wfo-0000148119,Drymoglossum metacoelum,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 21, t.2 (1918)",synonym,wfo-0000150310,2022-04-16,2026-12-22
+modify,wfo-0000154585,Diplazium montanum,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 19 (1918)",synonym,wfo-1200102730,2022-04-16,2026-12-22
+modify,wfo-0001269784,Drymoglossum brooksii,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 318 (1918)",synonym,wfo-0001269785,2022-04-16,2026-12-22
+modify,wfo-1200102922,Dryopteris urophylla var. teysmannii,Alderw.,variety,NA,valid,"Bull. Jard. Bot. Buitenzorg, sér. 2, 28: 24 (1918)",synonym,wfo-0001118383,2024-08-13,2026-12-22
+modify,wfo-1200147566,Dryopteris diversifolia subvar. rhombea,Christ,subvariety,NA,valid,Philipp. J. Sci. 2: 200 (1907),synonym,wfo-0001118430,2026-12-02,2026-12-22
+modify,wfo-1200147551,Dryopteris diversifolia subvar. lanceola,Christ,subvariety,NA,valid,Philipp. J. Sci. 2: 200 (1907),synonym,wfo-0001118430,2026-12-02,2026-12-22
+modify,wfo-0000148273,Goniophlebium laevigatum,(Cav.) Conz.,species,NA,NA,"Fl. Taxon. Mex. 1, pt. 2: 103 (1939)",synonym,wfo-0001276712,2022-04-16,2026-12-22
+modify,wfo-0001123413,Polypodium repandum,Lour.,species,NA,NA,"Fl. Cochinch., ed. 2. 2: 826. 1793",unchecked,NA,2022-04-16,2026-12-22
+drop,wfo-1200107236,Ctenopteris chrysleri,Proctor,species,NA,NA,NA,synonym,wfo-0001121859,2024-09-16,2024-12-16
+modify,wfo-0001119861,Grammitis chrysleri,(Copel.) Proctor,species,NA,valid,Brit. Fern Gaz. 9: 218 (1965),synonym,wfo-0001121859,2022-04-16,2026-12-22
+modify,wfo-0001121860,Ctenopteris chrysleri,Copel.,species,NA,NA,Philipp. J. Sci. 84: 448 (1956),synonym,wfo-0001121859,2022-04-16,2026-12-22
+modify,wfo-0001269952,Polypodium melleri,Baker,species,NA,NA,Syn. Fil. : 359 (1868),synonym,wfo-0001108601,2022-04-16,2026-12-22
+modify,wfo-0001320883,Polypodium rigescens f. genuinum,Hieron.,form,NA,invalid,Bot. Jahrb. Syst. 34(4): 502 (1904),synonym,wfo-0001119655,2022-04-16,2026-12-22
+drop,wfo-1000072426,Xiphopteris flabelliformis,Poir.,species,NA,NA,"Bol. Soc. Brot. sér. 2, 41: 217 (1967)",synonym,wfo-0001119655,2024-09-12,2025-03-19
+modify,wfo-0001115095,Grammitis flabelliformis,(Poir.) C.V.Morton,species,NA,valid,Contr. U.S. Natl. Herb. 38: 57 (1967),synonym,wfo-0001119655,2022-04-16,2026-12-22
+drop,wfo-1000074860,Grammitis flabelliformis,Poir.,species,NA,NA,Contr. U.S. Natl. Herb. 38: 57 (1967),synonym,wfo-0001119655,2024-09-13,2026-05-08
+modify,wfo-0001110826,Xiphopteris flabelliformis,(Poir.) Schelpe,species,NA,NA,"Bol. Soc. Brot., sér. 2, 41: 217 (1967)",synonym,wfo-0001119655,2022-04-16,2026-12-22
+modify,wfo-0001221451,Ctenopteris gracilis,(Hook.) J.Sm.,species,NA,NA,Hist. Fil. 185. 1875. (1875),synonym,wfo-0001221235,2022-04-16,2026-12-22
+drop,wfo-1000074762,Ctenopteris gracilis,Hook.,species,NA,NA,Hist. Fil. 185 (1875),synonym,wfo-0001221235,2024-09-13,2025-03-19
+drop,wfo-1000074861,Grammitis gracilis,Hook.,species,NA,NA,"Fieldiana, Bot. 32: 96 (1993)",synonym,wfo-0001221235,2024-09-13,2025-03-19
+modify,wfo-0001221414,Grammitis gracilis,(Hook.) Stolze,species,NA,valid,"Fieldiana, Bot., n.s., 32: 96 (1993)",synonym,wfo-0001221235,2022-04-16,2026-12-22
+modify,wfo-0000157933,Grammitis leptopodon,(C.H.Wright) Vareschi,species,NA,NA,Fl. Venezuel. 1: 873. 1969,synonym,wfo-0001115912,2022-04-16,2026-12-22
+modify,wfo-0001115912,Grammitis leptopoda,(C.H.Wright) Copel.,species,wfo-4000016135,valid,Philipp. J. Sci. 80: 255 (1952),accepted,NA,2022-04-16,2026-12-22
+modify,wfo-0000145315,Grammitis turquina,(Maxon) Copel.,species,NA,valid,Gen. Fil. [Copeland] 211 (1947),synonym,wfo-1000094937,2022-04-16,2026-12-22
+modify,wfo-0000150168,Polypodium turquinum,Maxon,species,NA,NA,Proc. Biol. Soc. Washington 52: 115 (1939),synonym,wfo-1000094937,2022-04-16,2026-12-22
+modify,wfo-1000094937,Lomaphlebia turquina,(Maxon) Sundue & Ranker,species,wfo-4000022106,valid,"Molec. Phylogen. Evol. 81, App. A, 2: [1 of 1] (2014)",accepted,NA,2026-10-01,2026-12-22
+drop,wfo-1200107285,Xiphopteris limula,Christ,species,NA,NA,NA,synonym,wfo-0001039466,2024-09-16,2024-12-16
+drop,wfo-1200107250,Grammitis limula,Christ,species,NA,NA,NA,synonym,wfo-0001039466,2024-09-16,2024-12-16
+modify,wfo-0001113632,Grammitis limula,(Christ) Lellinger,species,NA,valid,Proc. Biol. Soc. Washington 89(61): 714 (1977),synonym,wfo-0001039466,2022-04-16,2026-12-22
+modify,wfo-0001119093,Xiphopteris limula,(Christ) Pic.Serm.,species,NA,NA,Webbia 28(2): 472 (1973),synonym,wfo-0001039466,2022-04-16,2026-12-22
+modify,wfo-0001411824,Polypodium marginellum var. minus,(Klotzsch) R.Knuth,variety,NA,NA,Repert. Spec. Nov. Regni Veg. Beih. 43: 67 (1926),synonym,wfo-0001115910,2022-04-16,2026-12-22
+modify,wfo-0001411823,Polypodium marginellum var. majus,(Klotzsch) R.Knuth,variety,NA,NA,Repert. Spec. Nov. Regni Veg. Beih. 43: 67 (1926),synonym,wfo-0001115910,2022-04-16,2026-12-22
+modify,wfo-0001350477,Lellingeria randalii,(Maxon) A.R.Sm. & R.C.Moran,species,NA,NA,Amer. Fern J. 81(3): 86. 1991 [Oct 1991],synonym,wfo-0001035143,2022-04-16,2026-12-22
+modify,wfo-0001120167,Micropolypodium grisebachii,(Underw. ex C.Chr.) A.R.Sm.,species,NA,NA,Novon 2(4): 422 (1992),synonym,wfo-0001043282,2022-04-16,2026-12-22
+modify,wfo-0001120168,Grammitis grisebachii,(Underw. ex C.Chr.) Proctor,species,NA,NA,"Bull. Inst. Jamaica, Sci. Ser. 5: 33, t.2(7-8). 1953",synonym,wfo-0001043282,2022-04-16,2026-12-22
+modify,wfo-1200101109,Dicranopteris linearis var. dichotoma,(Willd.) Holttum,variety,NA,valid,Reinwardtia 4(2): 277 1957,synonym,wfo-0001114654,2024-08-01,2026-12-22
+modify,wfo-0000144759,Dicranopteris klotzschii,(Hook.) Nakai,species,NA,NA,"Bull. Natl. Sci. Mus. Tokyo 29: 61. 1950, as 'klotschii'",synonym,wfo-0001107285,2022-04-16,2026-12-22
+modify,wfo-0000144758,Dicranopteris klotzschii,(Hook.) Ching,species,NA,valid,Sunyatsenia 5: 275 (1940),synonym,wfo-0001107285,2022-04-16,2026-12-22
+modify,wfo-0001264083,Dicranoglossum lanceolatum,(L.) Sm.,species,NA,NA,J. Bot. (Hooker) 4: 66 1842,synonym,wfo-0001425557,2022-04-16,2026-12-22
+modify,wfo-0000748138,Acrostichum lingua,Thunb.,species,NA,valid,"Fl. Jap. (Thunberg) 330, t.33 (1784)",synonym,wfo-0000748137,2022-04-16,2026-12-22
+modify,wfo-0001227356,Cyclophorus taiwanense,(Christ) C.Chr.,species,NA,NA,Index Filic. fasc. 4: 199–201 1905,synonym,wfo-0000748137,2022-04-16,2026-12-22
+modify,wfo-0000148766,Niphobolus rupestris,(R.Br.) Spreng.,species,NA,NA,"Syst. Veg., ed. 16 [Sprengel] 4(1): 44 (1827)",synonym,wfo-0001286857,2022-04-16,2026-12-22
+modify,wfo-1000083933,Cyclophorus rupestris,(R.Br.) Trevis.,species,NA,valid,Herb. Crypt. Trevis. 1: 11 (1851),synonym,wfo-0001286857,2025-09-18,2026-12-22
+modify,wfo-0001349767,Ctenopteris repandula,(Mett.) C.Chr. & Tardieu,species,NA,NA,Flore Generale de l'Indo-Chine 7(2) 1940,synonym,wfo-0001036043,2022-04-16,2026-12-22
+modify,wfo-0001119036,Ctenopteris melanotrichia,(Baker) Copel.,species,NA,NA,Philipp. J. Sci. 84: 430 (1956),synonym,wfo-0001119614,2022-04-16,2026-12-22
+modify,wfo-0001119035,Ctenopteris melanosticta,(Kunze) Copel.,species,NA,NA,Philipp. J. Sci. 84: 385 (1956),synonym,wfo-0001119657,2022-04-16,2026-12-22
+modify,wfo-0001108653,Ctenopteris devoluta var. comorense,(Baker) Tardieu,variety,NA,valid,Fl. Madagasc. 5(2): 88 1960,synonym,wfo-0001276569,2022-04-16,2026-12-22
+modify,wfo-0001125698,Ctenopteris schwackei,(Christ) Copel.,species,NA,NA,Philipp. J. Sci. 84: 438. 1956,synonym,wfo-0001043281,2022-04-16,2026-12-22
+modify,wfo-0001119044,Grammitis phlegmaria,(J.Sm.) Proctor,species,NA,valid,Rhodora 68: 467 (1966),synonym,wfo-0001119625,2022-04-16,2026-12-22
+modify,wfo-0001121838,Lellingeria phlegmaria var. phlegmaria,NA,variety,NA,NA,NA,synonym,wfo-0001119625,2022-04-16,2026-12-22
+modify,wfo-0001119043,Ctenopteris phlegmaria,(J.Sm.) Copel.,species,NA,NA,Philipp. J. Sci. 84: 435 (1956),synonym,wfo-0001119625,2022-04-16,2026-12-22
+modify,wfo-1000074766,Ctenopteris phlegmaria,(J.Sm.) Copel.,species,NA,NA,Philipp. J. Sci. 84: 435 (1956),synonym,wfo-0001119625,2024-09-13,2026-12-22
+modify,wfo-0001126865,Ctenopteris curtisii,(Baker) Tagawa,species,NA,NA,Acta Phytotax. Geobot. 15(6): 188 1954,synonym,wfo-1000023874,2022-04-16,2026-12-22
+modify,wfo-0001226517,Ctenopteris albidula,(Baker) Copel.,species,NA,NA,Philipp. J. Sci. 84: 467. 1956,synonym,wfo-0001115503,2022-04-16,2026-12-22
+modify,wfo-0001350438,Ctenopteris achilleifolium,(Kaulf.) J.Sm.,species,NA,NA,NA,synonym,wfo-0001043280,2022-04-16,2026-12-22
+modify,wfo-0000147946,Colysis insigne,(Blume) J.Sm.,species,NA,NA,Hist. Fil. 101. 1875. (1875),synonym,wfo-0001227477,2022-04-16,2026-12-22
+modify,wfo-0000145055,Ctenopteris palao-insularis,(Hosok.) H.Itô,species,NA,NA,Bot. Mag. (Tokyo) 67: 215 (1954),synonym,wfo-0001282822,2022-04-16,2026-12-22
+modify,wfo-0000145054,Ctenopteris pachycaula,(Copel.) Copel.,species,NA,NA,Fern Fl. Philip. 3: 529. 1960. (1960),synonym,wfo-0000145098,2022-04-16,2026-12-22
+modify,wfo-0000157931,Ctenopteris pseudocapillare,(Rosenst.) Copel.,species,NA,NA,NA,synonym,wfo-0001119627,2022-04-16,2026-12-22
+modify,wfo-0001350000,Ctenopteris suprasculptum,(Christ) Copel.,species,NA,NA,NA,synonym,wfo-0001119640,2022-04-16,2026-12-22
+modify,wfo-0001254374,Selliguea decurrens,(Wall. ex Hook. & Grev.) C.Presl,species,NA,NA,Tent. Pterid. 216 (1836),synonym,wfo-0001256451,2022-04-16,2026-12-22
+modify,wfo-0000147954,Colysis metallicus,(Bedd.) Rajkumar & Manickam,species,NA,NA,Indian Fern J. 18(1-2): 126. 2001,synonym,wfo-0001115283,2022-04-16,2026-12-22
+modify,wfo-0000150224,Polypodium wurunuran,(Domin) F.M.Bailey,species,NA,NA,Bot. Bull. Dept. Agric. Queensland (1913),synonym,wfo-0000150326,2022-04-16,2026-12-22
+modify,wfo-0001126254,Campyloneurum laevigatum,(Cav.) C.Presl,species,NA,NA,Tent. Pterid. 190. 1836. (1836),synonym,wfo-0001276712,2022-04-16,2026-12-22
+modify,wfo-6500000509,Grammitidoideae,Parris & Sundue,subfamily,wfo-7000000489,valid,J. Syst. Evol. 54(6): 594 (2016),accepted,NA,2022-04-16,2026-12-22
+modify,wfo-1000069278,Pleurogramme sulcata,Mett.,species,NA,invalid,Linnaea36: 68 (1869),synonym,wfo-0001275428,2024-08-13,2026-12-22
+modify,wfo-1000069277,Pleurogramme debilis,Mett.,species,NA,invalid,Linnaea36: 67 (1869),synonym,wfo-0001275428,2024-08-13,2026-12-22
+modify,wfo-0000145457,Pleurogramme intermedia,(Copel.) Copel.,species,NA,valid,Leafl. Philipp. Bot. 2: 408 (1908),synonym,wfo-0001275428,2022-04-16,2026-12-22
+modify,wfo-0001374600,Vittaria pusilla var. minor,(Fée) Alderw.,variety,NA,NA,Malayan Ferns 1908,synonym,wfo-0001126041,2022-04-16,2026-12-22
+modify,wfo-0001374607,Vittaria pusilla var. wooroonooran,(F.M.Bailey) Domin,variety,NA,NA,Repertorium Specierum Novarum Regni Vegetabilis 10 1911,synonym,wfo-0001120342,2022-04-16,2026-12-22
+modify,wfo-0001377016,Pteris splendens var. organensis,(Fée) Dutra,variety,NA,NA,Anais Reunião Sul-Amer. Bot. 2: 33 (1940),synonym,wfo-1000076277,2022-04-16,2026-12-22
+modify,wfo-0000150712,Litobrochia organensis,Fée,species,NA,NA,Crypt. Vasc. Bresil 1: 240 (1869),synonym,wfo-1000076277,2022-04-16,2026-12-22
+modify,wfo-1000076277,Pteris organensis,(Fée) J.Prado & R.Y.Hirai,species,wfo-4000031909,valid,Bol. Soc. Argent. Bot. 59(3): 265 (2024),accepted,NA,2024-11-21,2026-12-22
+modify,wfo-0001230362,Rhipidopteris tripartita,(Hook. & Grev.) Fée,species,NA,NA,Mém. Foug. 2: 79 1845,synonym,wfo-0001244154,2022-04-16,2026-12-22
+modify,wfo-0000153854,Vittaria wooroonooran,F.M.Bailey,species,NA,valid,"Report on New Plants, Preliminary to General Report on Botanical Results on Meston's Expedition to the Bellenden-Ker Range 1889",synonym,wfo-0001120342,2022-04-16,2026-12-22
+modify,wfo-0001120343,Vittaria pusilla var. wooroonooran,(F.M.Bailey) Domin,variety,NA,valid,Rep. Bellenden-Ker Range 75 (1889),synonym,wfo-0001120342,2022-04-16,2026-12-22
 modify,wfo-0000147841,Todea rivularis,Sieber,species,NA,NA,Fl. mixt. n. 232. 1837 ; & Kze. Anal. 7 t. 4. 1837,unchecked,NA,2022-04-16,2026-12-22
 modify,wfo-0001110931,Marsilea vestita subsp. tenuifolia,(Engelm. ex A.Braun) D.M.Johnson,subspecies,NA,NA,Syst. Bot. Monogr. 11: 69 (1986),synonym,wfo-0001109030,2022-04-16,2026-12-22
 modify,wfo-0001110638,Zaluzianskya vestita,(Hook. & Grev.) Kuntze,species,NA,NA,Revis. Gen. Pl. 2: 823 1891,synonym,wfo-0001109030,2022-04-16,2026-12-22
@@ -22,7 +193,6 @@ modify,wfo-0000151402,Schizaea hallieri,A.Richter,species,NA,NA,"Meded. Rijks-He
 modify,wfo-0001412156,Schizaea fistulosa var. australis,(Gaudich.) Skottsb.,variety,NA,NA,Wiss. Ergebn. Schwed. Südpolar-Exped. [1901-1903] 4(10): 38 (1909),synonym,wfo-0000151379,2022-04-16,2026-12-22
 modify,wfo-1000097658,Cyathea insulae-melliferae,Schwartsb. & B.A.S.M.Carvalho,species,NA,valid,Amer. Fern J. 116(4): 264 (2026),unchecked,NA,2026-12-17,2026-12-22
 modify,wfo-0001377844,Serpyllopsis caespitosa var. typica,C.Chr.,variety,NA,invalid,"Ark. Bot. 10, n.° 2: 29 (1910)",unchecked,NA,2022-04-16,2026-12-22
-modify,wfo-0000146356,Sphaerocionium gaudichaudii,Hassk.,species,NA,superfluous,Acta Soc. Regiae Sci. Indo-Neerl. 3(Art. 8): 29 (1858),synonym,wfo-0001108945,2022-04-16,2026-12-22
 modify,wfo-0000154638,Diplazium porphyrophyllum,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 18 (1918)",synonym,wfo-0001269354,2022-04-16,2026-12-22
 modify,wfo-0001262335,Dictyopteris hemiteliiformis,(Racib.) Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg Ser. 2, XI: 7 (1913)",synonym,wfo-0001262334,2022-04-16,2026-12-22
 modify,wfo-0001266952,Dictyopteris carinata,Alderw.,species,NA,valid,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 18 (1918)",synonym,wfo-0001347075,2022-04-16,2026-12-22
@@ -270,7 +440,6 @@ modify,wfo-0001256299,Alsophila wallacei,Mett. ex Kuhn,species,NA,NA,Linnaea 36(
 add,wfo-1200150001,Gymnosphaera boivinii var. boivinii,NA,variety,wfo-0001109892,valid,NA,accepted,NA,2026-12-21,2026-12-21
 modify,wfo-0001254760,Cyathea arfakensis,A.Gepp,species,NA,NA,Fl. Arfak Mts. [Gibbs] 69 (1917),synonym,wfo-0000139641,2022-04-16,2026-12-21
 modify,wfo-0000139641,Alsophila lilianiae,R.M.Tryon,species,wfo-4000001400,valid,Contr. Gray Herb. 200: 34 (1970),accepted,NA,2022-04-16,2026-12-21
-modify,wfo-0000140224,Hemitelia arfakensis,(A.Gepp) Alderw.,species,NA,NA,"Bull. Jard. Bot. Buitenzorg sér. 2, 28: 26 (1918)",synonym,wfo-0001255484,2022-04-16,2026-12-21
 modify,wfo-0001233408,Alsophila andersonii,J.Scott ex Bedd.,species,NA,valid,Ferns Brit. India 3: t.310 (1869),synonym,wfo-0001233407,2022-04-16,2026-12-21
 drop,wfo-0000139783,Alsophila woodlarkensis,Copel.,species,NA,NA,NA,unchecked,NA,2022-04-16,2024-06-04
 modify,wfo-1000074393,Cyathea amazonica,(L.Linden) Domin,species,NA,invalid,Acta Bot. Bohem. 9: 90 (1930),unchecked,NA,2024-09-13,2026-12-21
