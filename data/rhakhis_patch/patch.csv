@@ -1,4 +1,115 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-0001376775,Polypodium pectinatum var. glaziovii,Baker,variety,NA,invalid,Ark. Bot. 1: 240 (1903),synonym,wfo-0000144982,2022-04-16,2026-12-23
+modify,wfo-0000145115,Grammitis argyrata,(Bory ex Willd.) C.V.Morton,species,NA,valid,Contr. U.S. Natl. Herb. 38: 255 (1973),synonym,wfo-0000144977,2022-04-16,2026-12-23
+modify,wfo-0000145003,Ctenopteris argyrata,(Bory ex Willd.) Tardieu,species,NA,NA,Notul. Syst. (Paris) 15: 445 (1959),synonym,wfo-0000144977,2022-04-16,2026-12-23
+modify,wfo-0000148570,Marginaria argyrata,(Bory ex Willd.) Bory,species,NA,NA,Dict. Class. Hist. Nat. [Bory] 10: 177 (1826),synonym,wfo-0000144977,2022-04-16,2026-12-23
+modify,wfo-0000144977,Ceradenia argyrata,(Bory ex Willd.) Parris,species,wfo-4000007305,valid,Kew Bull. 57(2): 424 (2002),accepted,NA,2022-04-16,2026-12-23
+modify,wfo-1000074761,Ctenopteris albidula,(Baker) Copel.,species,NA,NA,Philipp. J. Sci. 84: 467 (1956),synonym,wfo-0001115503,2024-09-13,2026-12-23
+modify,wfo-1000068072,Calymmodon seramensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068071,Calymmodon schultzei,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068069,Calymmodon reconditus,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068068,Calymmodon pseudordinatus,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068063,Calymmodon murkelensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068062,Calymmodon morobensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068060,Calymmodon linearis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068058,Calymmodon kinabaluensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068057,Calymmodon kanikehensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000004204,Grammitis urania,Christenh.,species,NA,superfluous,Global Fl. 4: 50 (2018),synonym,wfo-0001120248,2022-08-04,2026-12-23
+modify,wfo-1000068051,Calymmodon coriaceus,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068050,Calymmodon borneensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068049,Calymmodon binaiyensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068047,Calymmodon acrosoroides,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-1000068048,Calymmodon acutangularis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-0000149973,Polypodium savaiense,Powell ex Baker,species,NA,valid,J. Bot. 14: 344 (1876),synonym,wfo-0001335789,2022-04-16,2026-12-23
+add,wfo-1200150011,Alansmia stella var. stella,NA,variety,wfo-0001041870,valid,NA,accepted,NA,2026-12-23,2026-12-23
+modify,wfo-1000088494,Grammitis spathulata,A.Rojas,species,NA,valid,Actual. Biol. 35(98): 8 (2013),unchecked,NA,2026-03-06,2026-12-23
+modify,wfo-0000147474,Arthropteris heteromorpha,(Hook. & Grev.) J.Sm.,species,NA,NA,Hist. Fil. 225 (1875),synonym,wfo-0001041857,2022-04-16,2026-12-23
+modify,wfo-0001423120,Grammitis elastica,(Bory ex Willd.) Christenh.,species,NA,valid,Global Fl. 4: 43 (2018),synonym,wfo-0001041838,2022-04-16,2026-12-23
+modify,wfo-0001108646,Ctenopteris elastica,(Bory ex Willd.) Copel.,species,NA,NA,Philipp. J. Sci. 84: 426 (1956),synonym,wfo-0001041838,2022-04-16,2026-12-23
+modify,wfo-1000074715,Grammitis cultrata,(Willd.) J.E.Burrows,species,NA,NA,Kirkia 14(1): 89 (1993),synonym,wfo-0001041832,2024-09-13,2026-12-23
+modify,wfo-0001120221,Xiphopteris cultrata,(Willd.) Schelpe,species,NA,NA,"Bol. Soc. Brot. sér. 2, 41: 217 (1967)",synonym,wfo-0001041832,2022-04-16,2026-12-23
+modify,wfo-0001125638,Terpsichore concinna,(A.R.Sm.) A.R.Sm.,species,NA,valid,Novon 3(4): 486 (1993),synonym,wfo-0001041830,2022-04-16,2026-12-23
+modify,wfo-0000144938,Adenophorus haalilioanus,(Brack.) K.A.Wilson,species,wfo-4000000647,valid,Amer. Fern J. 54(2): 69 (1964),accepted,NA,2022-04-16,2026-12-23
+modify,wfo-0001109392,Adenophorus haaliloanus,(Brack.) K.A.Wilson,species,NA,NA,NA,synonym,wfo-0000144938,2022-04-16,2026-12-23
+modify,wfo-1000067779,Acrosorus vallatus,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-23
+modify,wfo-0000145509,Prosaptia reineckei,(Christ) Christ,species,NA,NA,Nachtr. Fl. Schutzgeb. Südsee [Schumann & Lauterbach] 41 (1905),synonym,wfo-0000144930,2022-04-16,2026-12-23
+modify,wfo-0000140610,Davallia reineckei,Christ,species,NA,NA,"Bot. Jahrb. Syst. 23(3): 341, t.5, f.1 (1896)",synonym,wfo-0000144930,2022-04-16,2026-12-23
+modify,wfo-0000149809,Polypodium friderici-et-pauli,(Christ) Christ,species,NA,NA,Ann. Jard. Bot. Buitenzorg II(4): 37. 1904,synonym,wfo-0000144926,2022-04-16,2026-12-23
+modify,wfo-0000162809,Polypodium ptilodon,Kunze,species,NA,NA,Linnaea 9. 42. (1834),synonym,wfo-0001114546,2022-04-16,2026-12-23
+modify,wfo-0000162761,Polypodium pozuzoensis,Baker,species,NA,NA,NA,synonym,wfo-0001115514,2022-04-16,2026-12-23
+modify,wfo-0001320880,Polypodium pectinatum f. typicum,Rosenst.,form,NA,invalid,Hedwigia 43: 228 (1904),synonym,wfo-0001115600,2022-04-16,2026-12-23
+modify,wfo-0001320876,Polypodium menisciifolium f. genuinum,Hieron.,form,NA,invalid,Hedwigia 48: 264 (1909),synonym,wfo-0001279621,2022-04-16,2026-12-23
+modify,wfo-0000162770,Polypodium subsessilis,Baker,species,NA,NA,NA,synonym,wfo-0001119639,2022-04-16,2026-12-23
+modify,wfo-0001120210,Polypodium sikkimensis,Hieron.,species,NA,NA,Hedwigia 44(2): 97 1905,synonym,wfo-0000145342,2022-04-16,2026-12-23
+modify,wfo-0000162836,Polypodium roraimensis,Baker,species,NA,NA,Timehri 5: 214. 1886,synonym,wfo-0001344259,2022-04-16,2026-12-23
+modify,wfo-0001113605,Polypodium suspensum var. asplenifolium,(L.) Krug,variety,NA,NA,Bot. Jahrb. Syst. 24(1): 127 (1897),synonym,wfo-1000069864,2022-04-16,2026-12-23
+modify,wfo-0001126665,Polypodium suspensum f. minor,Kuhn ex Krug,form,NA,NA,Bot. Jahrb. Syst. 24: 127 1897,synonym,wfo-0001119641,2022-04-16,2026-12-23
+modify,wfo-0000162838,Polypodium surucuchensis,Hook.,species,NA,NA,NA,synonym,wfo-0001276708,2022-04-16,2026-12-23
+modify,wfo-0000150177,Polypodium variabilis,Mett. ex Kuhn,species,NA,NA,NA,synonym,wfo-0001041875,2022-04-16,2026-12-23
+modify,wfo-0001112769,Polypodium denticulatum,Sw.,species,NA,valid,Prodr. [O. P. Swartz] 134. 1788 [20 Jun-29 Jul 1788],synonym,wfo-1200105026,2022-04-16,2026-12-23
+modify,wfo-1200137850,Polypodium serrato-dentatum var. major,Alderw.,variety,NA,NA,"Bull. Jard. Bot. Buitenzorg sér. 2, 16: 59 (1914)",synonym,wfo-1000056165,2026-11-10,2026-12-23
+modify,wfo-0000149142,Polypodiodes raishanensis,(Rosenst.) S.G.Lu,species,NA,NA,Taiwania 50(2): 140 (2005),synonym,wfo-1000032359,2022-04-16,2026-12-23
+modify,wfo-0000150037,Polypodium simplicifolium,(J.Sm. ex Hook.) Hook.,species,NA,NA,Sp. Fil. 5. 2 (1863),synonym,wfo-0000153062,2022-04-16,2026-12-23
+modify,wfo-1200144400,Polypodium phyllomanes var. ovatum,(Wall. ex Hook. & Grev.) Christ,variety,NA,NA,NA,synonym,wfo-1200105994,2026-11-11,2026-12-23
+modify,wfo-0001384587,Goniophlebium amoenum var. pilosum,(C.B.Clarke) X.C.Zhang,variety,wfo-0001117982,valid,Lycophytes Ferns China : 620 (2012),accepted,NA,2022-04-16,2026-12-23
+modify,wfo-0001230400,Polypodiodes amoena f. pilosa,(Rosenst.) Ching,form,NA,NA,Fl. Xizang. 1: 294 (1983),synonym,wfo-0001384587,2022-04-16,2026-12-23
+add,wfo-1200150008,Goniophlebium amoenum var. amoenum,NA,variety,wfo-0001117982,valid,NA,accepted,NA,2026-12-23,2026-12-23
+modify,wfo-0001380044,Polypodiodes amoena var. pinnatifida,(Dhir) P.C.Pande,variety,NA,invalid,Indian Fern J. 11(1-2): 32 (1995),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-1200104137,Polypodiodes amoena var. duclouxii,(Christ) Ching,variety,NA,NA,Fl. Reipubl. Popularis Sin. [Fl. China Ed. Committee] 6(2): 25 (2000),synonym,wfo-0001117982,2024-08-13,2026-12-23
+modify,wfo-1200106862,Polypodiodes amoena var. duclouxii,(Christ) Ching ex S.G.Lu,variety,NA,NA,Fl. Reipubl. Popul. Sin. 6(2): 25 (2000),synonym,wfo-0001117982,2024-09-12,2026-12-23
+modify,wfo-1200106861,Polypodiodes amoena var. duclouxii,(Christ) Ching ex P.S.Wang & X.Y.Wang,variety,NA,NA,Pterid. Fl. Guizhou 514 (2001),synonym,wfo-0001117982,2024-09-12,2026-12-23
+modify,wfo-0001402666,Polypodium amoenum var. xerophyticum,(Mehra) Mehra & Bir,variety,NA,valid,"Res. Bull. (N. S.) Panjab Univ., Sci. 15: 166 (1964)",synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-1000069284,Polypodiastrum amoenum,(Wall. ex Mett.) Ching,species,NA,NA,Acta Phytotax. Sin. 16(4): 27 (1978),synonym,wfo-0001117982,2024-08-13,2026-12-23
+modify,wfo-0001227618,Goniophlebium amoenum var. arisanense,(Hayata) Rödl-Linder,variety,NA,NA,Blumea 34(2): 391 (1990),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001227617,Marginaria arisanensis,(Hayata) Nakai ex H.Ito,species,NA,NA,J. Jap. Bot. 11: 94 (1935),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0000148567,Marginaria amoena,C.Presl,species,NA,invalid,Tent. Pterid. 188 (1836),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-1200103280,Goniophlebium amoenum var. latedeltoideum,(Christ) Rödl-Linder,variety,NA,valid,Blumea 34(2): 391 (1990),synonym,wfo-0001117982,2024-08-13,2026-12-23
+modify,wfo-1200105074,Goniophlebium amoenum,(Wall.) J.Sm.,species,NA,invalid,"Hook. & Baker, Gen. Fil. t. 51 (1840)",synonym,wfo-0001117982,2024-08-14,2026-12-23
+modify,wfo-0000149140,Polypodiodes pinnatifida,H.C.Pande & P.C.Pande,species,NA,NA,Pteridology in Western Himalaya (Kumaun) 43 (2002),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001117722,Polypodium amoenum,Wall.,species,NA,NA,Numer. List [Wallich] n. 290 (1829),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001118565,Polypodiodes amoena,(Wall. ex Mett.) Ching,species,NA,NA,Acta Phytotax. Sin. 16(4): 27 (1978),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001125835,Polypodium duclouxii,Christ,species,NA,NA,Notul. Syst. (Paris) 1: 34 (1909),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001126675,Polypodium valdealatum,Christ,species,NA,NA,Bull. Herb. Boissier 7: 4 (1899),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001128874,Polypodium arisanense,Hayata,species,NA,NA,"Icon. Pl. Formosan. 4: 243, f.170 (1914)",synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001227607,Schellolepis amoena,(Wall. ex Mett.) J.Sm.,species,NA,NA,Hist. Fil. 93 (1875),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001227611,Polypodium amoenum var. latedeltoideum,Christ,variety,NA,valid,Bull. Acad. Int. Géogr. Bot. 17(212): 142 1907,synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001227616,Polypodium amoenum var. duclouxii,(Christ) Ching,variety,NA,valid,Contr. Inst. Bot. Natl. Acad. Peiping 2(3): 46 1933,synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001259779,Polypodiodes amoena var. duclouxi,(Christ) Ching ex S.G.Lu,variety,NA,NA,Fl. Reipubl. Popularis Sin. 6(2): 25 (2000),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001375397,Polypodium amoenum var. pinnatifidum,Dhir,variety,NA,NA,Ferns N.-West. Himalayas 119 (1980),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001380045,Polypodiodes amoena var. xerophytica,(Mehra & Bir) P.C.Pande & H.C.Pande,variety,NA,NA,Ill. Fern Fl. Kumaon Himalaya 1: 87 (2003),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-1200104141,Polypodium amoenum var. tonglense,C.B.Clarke,variety,NA,valid,"Trans. Linn. Soc. London, Bot., ser. 2, 1: 550 (1880)",synonym,wfo-0001117982,2024-08-13,2026-12-23
+modify,wfo-1200104196,Polypodium lachnopum var. xerophyticum,Mehra,variety,NA,NA,"Publ. Dept. Bot. Univ. Panjab 7: 22 (1939), nom. illeg.",synonym,wfo-0001117982,2024-08-13,2026-12-23
+modify,wfo-1000071514,Polypodium amoenum,Wall. ex Mett.,species,NA,NA,Abh. Senckenberg. Naturf. Ges. 2: 131 (1856),synonym,wfo-0001117982,2024-09-12,2026-12-23
+modify,wfo-1000071539,Polypodium aureum,D.Don,species,NA,illegitimate,Prodr. Fl. Nepal. 3 (1825),synonym,wfo-0001117982,2024-09-12,2026-12-23
+modify,wfo-0000148270,Goniophlebium krameri,Panigrahi & Sarn.Singh,species,NA,NA,Ferns Fern-Allies Arunachal Pradesh 2: 461 (-463; f.163) (2005),synonym,wfo-0001117982,2022-04-16,2026-12-23
+modify,wfo-0001117982,Goniophlebium amoenum,(Wall. ex Mett.) J.Sm. ex Bedd.,species,wfo-4000016002,valid,Ferns Brit. India 1: 5 (1865),accepted,NA,2022-04-16,2026-12-23
+modify,wfo-0001227664,Polypodiodes transpianensis,(Yamam.) Saiki,species,NA,NA,J. Phytogeogr. Taxon. 35(2): 80 (1987),unchecked,NA,2022-04-16,2026-12-23
+modify,wfo-1200110231,Polypodium ursipes,Moritz ex C.Chr.,species,NA,valid,Index Filic. 572 (1906),synonym,wfo-1000075560,2025-01-09,2026-12-23
+modify,wfo-1000077725,Pleopeltis scolopendrium,(Buch.-Ham. ex D.Don) Panigrahi,species,NA,NA,Pl. Sci. Res. (India) 20(1-2): 22 (1998),synonym,wfo-0001118562,2025-01-09,2026-12-23
+modify,wfo-0000149215,Polypodium asininum,Spruce ex Salomon,species,NA,invalid,"Nomencl. Gefässkrypt. 289, nomen (1883)",unchecked,NA,2022-04-16,2026-12-23
+modify,wfo-1200115806,Pleopeltis oligolepida,(Baker) Panigrahi & Sarn.Singh,species,NA,NA,J. Hill Res. 3: 18 (1990),synonym,wfo-0001115960,2025-12-01,2026-12-23
+modify,wfo-0001128814,Pleopeltis oligolepida,(Baker) Á.Löve & D.Löve,species,NA,valid,Taxon 26(2-3): 325 (1977),synonym,wfo-0001115960,2022-04-16,2026-12-23
+modify,wfo-0001271698,Polypodium nieuwenhuisenii,(Christ) Alderw.,species,NA,NA,Malayan Ferns 626 1908,synonym,wfo-1200105085,2022-04-16,2026-12-23
+modify,wfo-0001271699,Pleopeltis nieuwenhuisenii,(Christ) Alderw.,species,NA,valid,Bull. Dép. Agric. Indes Néerl. 27: 3 1909,synonym,wfo-1200105085,2022-04-16,2026-12-23
+modify,wfo-0001113097,Pleopeltis munchii,(Christ) A.R.Sm.,species,NA,valid,"Proc. Calif. Acad. Sci., ser. 4, 40: 230 (1975)",synonym,wfo-1000069267,2022-04-16,2026-12-23
+modify,wfo-0000162850,Pleopeltis kuchenensis,(Y.C.Wu) Panigrahi & Sarn.Singh,species,NA,NA,J. Hill Res. 3: 17 (1990),synonym,wfo-0001117827,2022-04-16,2026-12-23
+modify,wfo-0000147996,Crypsinus cartilagineoserratus,(Ching & S.K.Wu) Nakaike,species,NA,NA,"Bull. Natl. Sci. Mus. Tokyo, B 13(3): 95 (1987)",synonym,wfo-0001337499,2022-04-16,2026-12-23
+modify,wfo-1000093588,Pleopeltis annuifrons,(Makino) Nakai ex H.Hara,species,NA,valid,J. Jap. Bot.9: 185 (1933),synonym,wfo-0001107327,2026-08-05,2026-12-23
+modify,wfo-0001128543,Phlebodium aureum var. areolatum,(Humb. & Bonpl. ex Willd.) Farw.,variety,NA,NA,Syn. Fil. 347 1867,synonym,wfo-0001115404,2022-04-16,2026-12-23
+modify,wfo-0001235466,Pessopteris anocarpa,(Kunze) Pic.Serm.,species,NA,NA,Webbia 31(1): 248 (1977),synonym,wfo-0001115996,2022-04-16,2026-12-23
+modify,wfo-0001122160,Polypodium plectolepidioides,Rosenst.,species,NA,valid,Repert. Spec. Nov. Regni Veg. 10: 278 (1912),synonym,wfo-1000077429,2022-04-16,2026-12-23
+modify,wfo-0001122161,Polypodium loriceum var. umbricatum,Christ,variety,NA,NA,"Bull. Herb. Boissier, sér. 2, 5(1): 5 1905",synonym,wfo-1000077429,2022-04-16,2026-12-23
+modify,wfo-1000077429,Pecluma plectolepidioides,(Rosenst.) A.Rojas,species,wfo-4000028385,valid,Phytoneuron 2024-89: 4 (2024),accepted,NA,2025-01-09,2026-12-23
+modify,wfo-1200110230,Pecluma pinnatissima,(R.C.Moran) A.Rojas,species,NA,NA,Phytoneuron 2024-89: 4 (2024),synonym,wfo-1000075559,2025-01-09,2026-12-23
+modify,wfo-0001227294,Niphobolus adnascens var. spissum,(Bory ex Willd.) Keyserl.,variety,NA,NA,Polyp. Herb. Bunge 37 1873,synonym,wfo-1000024410,2022-04-16,2026-12-23
+modify,wfo-0001110156,Polypodium spissum,Bory ex Willd.,species,NA,NA,"Sp. Pl., ed. 4 [Willdenow] 5: 146 (1810)",synonym,wfo-1000024410,2022-04-16,2026-12-23
+modify,wfo-0001036024,Neocheiropteris ovata,(Fée) Fraser-Jenk.,species,NA,NA,New Sp. Syndr. Indian Pteridol. : 180 (1997),synonym,wfo-1200105994,2022-04-16,2026-12-23
+modify,wfo-0000148667,Microsorum myriocarpum,(C.Presl) Ching,species,NA,NA,Bull. Fan Mem. Inst. Biol. 10(5): 239. 1941 [15 Mar 1941],synonym,wfo-0001270331,2022-04-16,2026-12-23
+modify,wfo-1000084928,Microsorum katuae,(Brownlie) Sykes ex Heenan,species,NA,valid,New Zealand J. Bot. 63(5): 1350 (2025),synonym,wfo-1000069104,2025-10-27,2026-12-23
+modify,wfo-1200146567,Microsorum pteropus f. minus,(Bedd.) Ching,form,NA,valid,Bull. Fan Mem. Inst. Biol. 4: 312 (1933),synonym,wfo-0001035947,2026-12-02,2026-12-23
+modify,wfo-0001227506,Kaulinia zosteriformis,(Wall. ex Mett.) B.K.Nayar & S.Kaur,species,NA,NA,Companion Handb. Ferns Brit. India 87 (1974),synonym,wfo-0001035947,2022-04-16,2026-12-23
+modify,wfo-0001227512,Kaulinia pteropus var. minor,(Bedd.) B.K.Nayar & S.Kaur,variety,NA,valid,Companion Beddome's Handb. Ferns Brit. India 87 1974,synonym,wfo-0001035947,2022-04-16,2026-12-23
+modify,wfo-0001227507,Pleopeltis pteropus-minor,Bedd.,species,NA,NA,Suppl. Ferns S. Ind. 23 1876,synonym,wfo-0001035947,2022-04-16,2026-12-23
 modify,wfo-0000148646,Microsorum diversifolium,(Willd.) Copel.,species,NA,NA,University of California Publications in Botany 16 1929,synonym,wfo-1000034943,2022-04-16,2026-12-23
 modify,wfo-0001119772,Polypodium zurquinum,Maxon ex Copel.,species,NA,invalid,"Amer. Fern J. 42(3): 99, pl. 9 (1952)",synonym,wfo-0001043301,2022-04-16,2026-12-23
 drop,wfo-1000074925,Micropolypodium zurquinum,Copel.,species,NA,NA,Novon 2: 423 (1992),synonym,wfo-0001043301,2024-09-13,2025-03-19
@@ -28,7 +139,6 @@ modify,wfo-1000071812,Polypodium nudum,(Klotzsch) Mett.,species,NA,NA,"Abh. Senc
 modify,wfo-1000094936,Lomaphlebia graminea,(Sw.) Parris,species,NA,valid,"Molec. Phylogen. Evol. 81, App. A, 2: [1 of 1] (2014)",synonym,wfo-0001128580,2026-10-01,2026-12-23
 modify,wfo-1000093471,Lepisorus microphyllus,"(C.Presl) C.F.Zhao, R.Wei & X.C.Zhang ex C.S.Chang, H.Kim & K.S.Chang",species,NA,valid,Checkl. Far E. Asian Vasc. Fl.1: 106 (2021),synonym,wfo-1000051590,2026-08-05,2026-12-23
 modify,wfo-0000162843,Lepicystis macrocarpa,(Bory ex Willd.) Paxton & Lindl.,species,NA,NA,Pocket Bot. Dict. ed. 2. Suppl.: 42. 1849,synonym,wfo-0001108687,2022-04-16,2026-12-23
-modify,wfo-0001227512,Kaulinia pteropus var. minor,(Bedd.) B.K.Nayar & S.Kaur,variety,NA,valid,Companion Beddome's Handb. Ferns Brit. India 87 1974,synonym,wfo-0001035947,2022-04-16,2026-12-23
 modify,wfo-1000036053,Kaulinia dilatata,(Bedd.) N.C.Nair & Bennet,species,NA,NA,Bull. Bot. Surv. India 11: 432. 1972 [1969 publ. 1972],synonym,wfo-0001227477,2022-08-12,2026-12-23
 modify,wfo-0000145518,Prosaptia subhamato-pilosa,(Alderw.) Ching,species,NA,NA,"Bull. Fan Mem. Inst. Biol., Bot. 10: 242 (1941)",synonym,wfo-1000006476,2022-04-16,2026-12-23
 modify,wfo-1200106901,Polypodium vulgare var. virginianum,(L.) D.C.Eaton,variety,NA,NA,"Man. Bot. ed. 2, 373 (1818)",synonym,wfo-0001109259,2024-09-12,2026-12-23

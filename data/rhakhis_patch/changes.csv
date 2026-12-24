@@ -1,4 +1,196 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-0001376775,Polypodium pectinatum var. glaziovii,nomenclaturalStatus,NA,invalid
+wfo-0000145115,Grammitis argyrata,scientificNameAuthorship,(Willd.) C.V.Morton,(Bory ex Willd.) C.V.Morton
+wfo-0000145003,Ctenopteris argyrata,scientificNameAuthorship,(Willd.) Tardieu,(Bory ex Willd.) Tardieu
+wfo-0000148570,Marginaria argyrata,scientificNameAuthorship,(Willd.) Bory,(Bory ex Willd.) Bory
+wfo-0000144977,Ceradenia argyrata,scientificNameAuthorship,(Willd.) Parris,(Bory ex Willd.) Parris
+wfo-1000074761,Ctenopteris albidula,scientificNameAuthorship,(Baker ex Mart.) Copel.,(Baker) Copel.
+wfo-1000068072,Calymmodon seramensis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068072,Calymmodon seramensis,nomenclaturalStatus,valid,invalid
+wfo-1000068072,Calymmodon seramensis,taxonomicStatus,accepted,unchecked
+wfo-1000068071,Calymmodon schultzei,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068071,Calymmodon schultzei,nomenclaturalStatus,valid,invalid
+wfo-1000068071,Calymmodon schultzei,taxonomicStatus,accepted,unchecked
+wfo-1000068069,Calymmodon reconditus,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068069,Calymmodon reconditus,nomenclaturalStatus,valid,invalid
+wfo-1000068069,Calymmodon reconditus,taxonomicStatus,accepted,unchecked
+wfo-1000068068,Calymmodon pseudordinatus,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068068,Calymmodon pseudordinatus,nomenclaturalStatus,valid,invalid
+wfo-1000068068,Calymmodon pseudordinatus,taxonomicStatus,accepted,unchecked
+wfo-1000068063,Calymmodon murkelensis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068063,Calymmodon murkelensis,nomenclaturalStatus,valid,invalid
+wfo-1000068063,Calymmodon murkelensis,taxonomicStatus,accepted,unchecked
+wfo-1000068062,Calymmodon morobensis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068062,Calymmodon morobensis,nomenclaturalStatus,valid,invalid
+wfo-1000068062,Calymmodon morobensis,taxonomicStatus,accepted,unchecked
+wfo-1000068060,Calymmodon linearis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068060,Calymmodon linearis,nomenclaturalStatus,valid,invalid
+wfo-1000068060,Calymmodon linearis,taxonomicStatus,accepted,unchecked
+wfo-1000068058,Calymmodon kinabaluensis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068058,Calymmodon kinabaluensis,nomenclaturalStatus,valid,invalid
+wfo-1000068058,Calymmodon kinabaluensis,taxonomicStatus,accepted,unchecked
+wfo-1000068057,Calymmodon kanikehensis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068057,Calymmodon kanikehensis,nomenclaturalStatus,valid,invalid
+wfo-1000068057,Calymmodon kanikehensis,taxonomicStatus,accepted,unchecked
+wfo-1000004204,Grammitis urania,nomenclaturalStatus,illegitimate,superfluous
+wfo-1000068051,Calymmodon coriaceus,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068051,Calymmodon coriaceus,nomenclaturalStatus,valid,invalid
+wfo-1000068051,Calymmodon coriaceus,taxonomicStatus,accepted,unchecked
+wfo-1000068050,Calymmodon borneensis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068050,Calymmodon borneensis,nomenclaturalStatus,valid,invalid
+wfo-1000068050,Calymmodon borneensis,taxonomicStatus,accepted,unchecked
+wfo-1000068049,Calymmodon binaiyensis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068049,Calymmodon binaiyensis,nomenclaturalStatus,valid,invalid
+wfo-1000068049,Calymmodon binaiyensis,taxonomicStatus,accepted,unchecked
+wfo-1000068047,Calymmodon acrosoroides,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068047,Calymmodon acrosoroides,nomenclaturalStatus,valid,invalid
+wfo-1000068047,Calymmodon acrosoroides,taxonomicStatus,accepted,unchecked
+wfo-1000068048,Calymmodon acutangularis,parentNameUsageID,wfo-4000006274,NA
+wfo-1000068048,Calymmodon acutangularis,nomenclaturalStatus,valid,invalid
+wfo-1000068048,Calymmodon acutangularis,taxonomicStatus,accepted,unchecked
+wfo-0000149973,Polypodium savaiense,scientificNameAuthorship,Powell; Bak.,Powell ex Baker
+wfo-1200150011,Alansmia stella var. stella,(record),absent,accepted NA
+wfo-1000088494,Grammitis spathulata,nomenclaturalStatus,NA,valid
+wfo-0000147474,Arthropteris heteromorpha,scientificNameAuthorship,J.Sm.,(Hook. & Grev.) J.Sm.
+wfo-0001423120,Grammitis elastica,scientificNameAuthorship,(Bory; Willd.) Christenh.,(Bory ex Willd.) Christenh.
+wfo-0001108646,Ctenopteris elastica,scientificNameAuthorship,(Willd.) Copel.,(Bory ex Willd.) Copel.
+wfo-1000074715,Grammitis cultrata,scientificNameAuthorship,(Bory ex Willd.) J.E.Burrows,(Willd.) J.E.Burrows
+wfo-0001120221,Xiphopteris cultrata,scientificNameAuthorship,(Bory ex Willd.) Schelpe,(Willd.) Schelpe
+wfo-0001125638,Terpsichore concinna,nomenclaturalStatus,NA,valid
+wfo-0000144938,Adenophorus haalilioanus,scientificNameAuthorship,(Brack.) K.Wilson,(Brack.) K.A.Wilson
+wfo-0001109392,Adenophorus haaliloanus,scientificNameAuthorship,K.A.Wilson,(Brack.) K.A.Wilson
+wfo-1000067779,Acrosorus vallatus,parentNameUsageID,wfo-4000000458,NA
+wfo-1000067779,Acrosorus vallatus,nomenclaturalStatus,valid,invalid
+wfo-1000067779,Acrosorus vallatus,taxonomicStatus,accepted,unchecked
+wfo-0000145509,Prosaptia reineckei,scientificNameAuthorship,Christ,(Christ) Christ
+wfo-0000140610,Davallia reineckei,scientificNameAuthorship,(Christ) Christ,Christ
+wfo-0000149809,Polypodium friderici-et-pauli,scientificNameAuthorship,Christ,(Christ) Christ
+wfo-0000162809,Polypodium ptilodon,taxonomicStatus,unchecked,synonym
+wfo-0000162809,Polypodium ptilodon,acceptedNameUsageID,NA,wfo-0001114546
+wfo-0000162761,Polypodium pozuzoensis,taxonomicStatus,unchecked,synonym
+wfo-0000162761,Polypodium pozuzoensis,acceptedNameUsageID,NA,wfo-0001115514
+wfo-0001320880,Polypodium pectinatum f. typicum,nomenclaturalStatus,NA,invalid
+wfo-0001320880,Polypodium pectinatum f. typicum,taxonomicStatus,unchecked,synonym
+wfo-0001320880,Polypodium pectinatum f. typicum,acceptedNameUsageID,NA,wfo-0001115600
+wfo-0001320876,Polypodium menisciifolium f. genuinum,nomenclaturalStatus,NA,invalid
+wfo-0001320876,Polypodium menisciifolium f. genuinum,taxonomicStatus,unchecked,synonym
+wfo-0001320876,Polypodium menisciifolium f. genuinum,acceptedNameUsageID,NA,wfo-0001279621
+wfo-0000162770,Polypodium subsessilis,taxonomicStatus,unchecked,synonym
+wfo-0000162770,Polypodium subsessilis,acceptedNameUsageID,NA,wfo-0001119639
+wfo-0001120210,Polypodium sikkimensis,taxonomicStatus,unchecked,synonym
+wfo-0001120210,Polypodium sikkimensis,acceptedNameUsageID,NA,wfo-0000145342
+wfo-0000162836,Polypodium roraimensis,taxonomicStatus,unchecked,synonym
+wfo-0000162836,Polypodium roraimensis,acceptedNameUsageID,NA,wfo-0001344259
+wfo-0001113605,Polypodium suspensum var. asplenifolium,scientificNameAuthorship,Krug,(L.) Krug
+wfo-0001113605,Polypodium suspensum var. asplenifolium,taxonomicStatus,unchecked,synonym
+wfo-0001113605,Polypodium suspensum var. asplenifolium,acceptedNameUsageID,NA,wfo-1000069864
+wfo-0001126665,Polypodium suspensum f. minor,taxonomicStatus,unchecked,synonym
+wfo-0001126665,Polypodium suspensum f. minor,acceptedNameUsageID,NA,wfo-0001119641
+wfo-0000162838,Polypodium surucuchensis,taxonomicStatus,unchecked,synonym
+wfo-0000162838,Polypodium surucuchensis,acceptedNameUsageID,NA,wfo-0001276708
+wfo-0000150177,Polypodium variabilis,taxonomicStatus,unchecked,synonym
+wfo-0000150177,Polypodium variabilis,acceptedNameUsageID,NA,wfo-0001041875
+wfo-0001112769,Polypodium denticulatum,nomenclaturalStatus,NA,valid
+wfo-1200137850,Polypodium serrato-dentatum var. major,nomenclaturalStatus,valid,NA
+wfo-1200137850,Polypodium serrato-dentatum var. major,taxonomicStatus,unchecked,synonym
+wfo-1200137850,Polypodium serrato-dentatum var. major,acceptedNameUsageID,NA,wfo-1000056165
+wfo-0000149142,Polypodiodes raishanensis,taxonomicStatus,unchecked,synonym
+wfo-0000149142,Polypodiodes raishanensis,acceptedNameUsageID,NA,wfo-1000032359
+wfo-0000150037,Polypodium simplicifolium,taxonomicStatus,unchecked,synonym
+wfo-0000150037,Polypodium simplicifolium,acceptedNameUsageID,NA,wfo-0000153062
+wfo-1200144400,Polypodium phyllomanes var. ovatum,taxonomicStatus,unchecked,synonym
+wfo-1200144400,Polypodium phyllomanes var. ovatum,acceptedNameUsageID,NA,wfo-1200105994
+wfo-0001384587,Goniophlebium amoenum var. pilosum,parentNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001230400,Polypodiodes amoena f. pilosa,taxonomicStatus,unchecked,synonym
+wfo-0001230400,Polypodiodes amoena f. pilosa,acceptedNameUsageID,NA,wfo-0001384587
+wfo-1200150008,Goniophlebium amoenum var. amoenum,(record),absent,accepted NA
+wfo-0001380044,Polypodiodes amoena var. pinnatifida,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1200104137,Polypodiodes amoena var. duclouxii,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1200106862,Polypodiodes amoena var. duclouxii,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1200106861,Polypodiodes amoena var. duclouxii,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001402666,Polypodium amoenum var. xerophyticum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1000069284,Polypodiastrum amoenum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001227618,Goniophlebium amoenum var. arisanense,scientificNameAuthorship,Rödl-Linder,(Hayata) Rödl-Linder
+wfo-0001227618,Goniophlebium amoenum var. arisanense,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001227617,Marginaria arisanensis,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0000148567,Marginaria amoena,nomenclaturalStatus,NA,invalid
+wfo-0000148567,Marginaria amoena,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1200103280,Goniophlebium amoenum var. latedeltoideum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1200105074,Goniophlebium amoenum,scientificNameAuthorship,(Wall. ex Mett) J.Sm.,(Wall.) J.Sm.
+wfo-1200105074,Goniophlebium amoenum,parentNameUsageID,wfo-4000016002,NA
+wfo-1200105074,Goniophlebium amoenum,nomenclaturalStatus,valid,invalid
+wfo-1200105074,Goniophlebium amoenum,taxonomicStatus,accepted,synonym
+wfo-1200105074,Goniophlebium amoenum,acceptedNameUsageID,NA,wfo-0001117982
+wfo-0000149140,Polypodiodes pinnatifida,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001117722,Polypodium amoenum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001118565,Polypodiodes amoena,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001125835,Polypodium duclouxii,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001126675,Polypodium valdealatum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001128874,Polypodium arisanense,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001227607,Schellolepis amoena,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001227611,Polypodium amoenum var. latedeltoideum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001227616,Polypodium amoenum var. duclouxii,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001259779,Polypodiodes amoena var. duclouxi,taxonomicStatus,unchecked,synonym
+wfo-0001259779,Polypodiodes amoena var. duclouxi,acceptedNameUsageID,NA,wfo-0001117982
+wfo-0001375397,Polypodium amoenum var. pinnatifidum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001380045,Polypodiodes amoena var. xerophytica,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1200104141,Polypodium amoenum var. tonglense,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1200104196,Polypodium lachnopum var. xerophyticum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1000071514,Polypodium amoenum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-1000071539,Polypodium aureum,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0000148270,Goniophlebium krameri,acceptedNameUsageID,wfo-1200105074,wfo-0001117982
+wfo-0001117982,Goniophlebium amoenum,parentNameUsageID,NA,wfo-4000016002
+wfo-0001117982,Goniophlebium amoenum,taxonomicStatus,synonym,accepted
+wfo-0001117982,Goniophlebium amoenum,acceptedNameUsageID,wfo-1200105074,NA
+wfo-0001227664,Polypodiodes transpianensis,scientificNameAuthorship,(Yamamoto) Saiki,(Yamam.) Saiki
+wfo-1200110231,Polypodium ursipes,taxonomicStatus,unchecked,synonym
+wfo-1200110231,Polypodium ursipes,acceptedNameUsageID,NA,wfo-1000075560
+wfo-1000077725,Pleopeltis scolopendrium,taxonomicStatus,unchecked,synonym
+wfo-1000077725,Pleopeltis scolopendrium,acceptedNameUsageID,NA,wfo-0001118562
+wfo-0000149215,Polypodium asininum,scientificNameAuthorship,(Spruce) Salomon,Spruce ex Salomon
+wfo-0000149215,Polypodium asininum,nomenclaturalStatus,NA,invalid
+wfo-1200115806,Pleopeltis oligolepida,taxonomicStatus,unchecked,synonym
+wfo-1200115806,Pleopeltis oligolepida,acceptedNameUsageID,NA,wfo-0001115960
+wfo-0001128814,Pleopeltis oligolepida,nomenclaturalStatus,NA,valid
+wfo-0001271698,Polypodium nieuwenhuisenii,taxonomicStatus,unchecked,synonym
+wfo-0001271698,Polypodium nieuwenhuisenii,acceptedNameUsageID,NA,wfo-1200105085
+wfo-0001271699,Pleopeltis nieuwenhuisenii,taxonomicStatus,unchecked,synonym
+wfo-0001271699,Pleopeltis nieuwenhuisenii,acceptedNameUsageID,NA,wfo-1200105085
+wfo-0001113097,Pleopeltis munchii,taxonomicStatus,unchecked,synonym
+wfo-0001113097,Pleopeltis munchii,acceptedNameUsageID,NA,wfo-1000069267
+wfo-0000162850,Pleopeltis kuchenensis,taxonomicStatus,unchecked,synonym
+wfo-0000162850,Pleopeltis kuchenensis,acceptedNameUsageID,NA,wfo-0001117827
+wfo-0000147996,Crypsinus cartilagineoserratus,scientificNameAuthorship,(Ching & Wu) Nakaike,(Ching & S.K.Wu) Nakaike
+wfo-1000093588,Pleopeltis annuifrons,taxonomicStatus,unchecked,synonym
+wfo-1000093588,Pleopeltis annuifrons,acceptedNameUsageID,NA,wfo-0001107327
+wfo-0001128543,Phlebodium aureum var. areolatum,taxonomicStatus,unchecked,synonym
+wfo-0001128543,Phlebodium aureum var. areolatum,acceptedNameUsageID,NA,wfo-0001115404
+wfo-0001235466,Pessopteris anocarpa,taxonomicStatus,unchecked,synonym
+wfo-0001235466,Pessopteris anocarpa,acceptedNameUsageID,NA,wfo-0001115996
+wfo-0001122160,Polypodium plectolepidioides,parentNameUsageID,wfo-4000030796,NA
+wfo-0001122160,Polypodium plectolepidioides,taxonomicStatus,accepted,synonym
+wfo-0001122160,Polypodium plectolepidioides,acceptedNameUsageID,NA,wfo-1000077429
+wfo-0001122161,Polypodium loriceum var. umbricatum,acceptedNameUsageID,wfo-0001122160,wfo-1000077429
+wfo-1000077429,Pecluma plectolepidioides,parentNameUsageID,NA,wfo-4000028385
+wfo-1000077429,Pecluma plectolepidioides,taxonomicStatus,unchecked,accepted
+wfo-1200110230,Pecluma pinnatissima,taxonomicStatus,unchecked,synonym
+wfo-1200110230,Pecluma pinnatissima,acceptedNameUsageID,NA,wfo-1000075559
+wfo-0001227294,Niphobolus adnascens var. spissum,taxonomicStatus,unchecked,synonym
+wfo-0001227294,Niphobolus adnascens var. spissum,acceptedNameUsageID,NA,wfo-1000024410
+wfo-0001110156,Polypodium spissum,scientificNameAuthorship,Bory; Willd.,Bory ex Willd.
+wfo-0001036024,Neocheiropteris ovata,taxonomicStatus,unchecked,synonym
+wfo-0001036024,Neocheiropteris ovata,acceptedNameUsageID,NA,wfo-1200105994
+wfo-0000148667,Microsorum myriocarpum,taxonomicStatus,unchecked,synonym
+wfo-0000148667,Microsorum myriocarpum,acceptedNameUsageID,NA,wfo-0001270331
+wfo-1000084928,Microsorum katuae,taxonomicStatus,unchecked,synonym
+wfo-1000084928,Microsorum katuae,acceptedNameUsageID,NA,wfo-1000069104
+wfo-1200146567,Microsorum pteropus f. minus,taxonomicStatus,unchecked,synonym
+wfo-1200146567,Microsorum pteropus f. minus,acceptedNameUsageID,NA,wfo-0001035947
+wfo-0001227506,Kaulinia zosteriformis,scientificNameAuthorship,(Mett.) B.K.Nayar & S.Kaur,(Wall. ex Mett.) B.K.Nayar & S.Kaur
+wfo-0001227512,Kaulinia pteropus var. minor,taxonomicStatus,unchecked,synonym
+wfo-0001227512,Kaulinia pteropus var. minor,acceptedNameUsageID,NA,wfo-0001035947
+wfo-0001227507,Pleopeltis pteropus-minor,taxonomicStatus,unchecked,synonym
+wfo-0001227507,Pleopeltis pteropus-minor,acceptedNameUsageID,NA,wfo-0001035947
 wfo-0000148646,Microsorum diversifolium,taxonomicStatus,unchecked,synonym
 wfo-0000148646,Microsorum diversifolium,acceptedNameUsageID,NA,wfo-1000034943
 wfo-0001119772,Polypodium zurquinum,nomenclaturalStatus,NA,invalid
@@ -54,8 +246,6 @@ wfo-1000093471,Lepisorus microphyllus,taxonomicStatus,unchecked,synonym
 wfo-1000093471,Lepisorus microphyllus,acceptedNameUsageID,NA,wfo-1000051590
 wfo-0000162843,Lepicystis macrocarpa,taxonomicStatus,unchecked,synonym
 wfo-0000162843,Lepicystis macrocarpa,acceptedNameUsageID,NA,wfo-0001108687
-wfo-0001227512,Kaulinia pteropus var. minor,taxonomicStatus,unchecked,synonym
-wfo-0001227512,Kaulinia pteropus var. minor,acceptedNameUsageID,NA,wfo-0001035947
 wfo-1000036053,Kaulinia dilatata,taxonomicStatus,unchecked,synonym
 wfo-1000036053,Kaulinia dilatata,acceptedNameUsageID,NA,wfo-0001227477
 wfo-0000145518,Prosaptia subhamato-pilosa,taxonomicStatus,unchecked,synonym
