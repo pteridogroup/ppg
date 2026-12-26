@@ -1,4 +1,5 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-4000009926,Cryptosorus,Fée,genus,NA,superfluous,Congr. Sci. France 10(1): 178 (1843),synonym,wfo-4000031224,2022-04-16,2026-12-25
 modify,wfo-0001376775,Polypodium pectinatum var. glaziovii,Baker,variety,NA,invalid,Ark. Bot. 1: 240 (1903),synonym,wfo-0000144982,2022-04-16,2026-12-23
 modify,wfo-0000145115,Grammitis argyrata,(Bory ex Willd.) C.V.Morton,species,NA,valid,Contr. U.S. Natl. Herb. 38: 255 (1973),synonym,wfo-0000144977,2022-04-16,2026-12-23
 modify,wfo-0000145003,Ctenopteris argyrata,(Bory ex Willd.) Tardieu,species,NA,NA,Notul. Syst. (Paris) 15: 445 (1959),synonym,wfo-0000144977,2022-04-16,2026-12-23

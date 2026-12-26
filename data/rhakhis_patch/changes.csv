@@ -1,4 +1,6 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-4000009926,Cryptosorus,nomenclaturalStatus,NA,superfluous
+wfo-4000009926,Cryptosorus,acceptedNameUsageID,wfo-4000023700,wfo-4000031224
 wfo-0001376775,Polypodium pectinatum var. glaziovii,nomenclaturalStatus,NA,invalid
 wfo-0000145115,Grammitis argyrata,scientificNameAuthorship,(Willd.) C.V.Morton,(Bory ex Willd.) C.V.Morton
 wfo-0000145003,Ctenopteris argyrata,scientificNameAuthorship,(Willd.) Tardieu,(Bory ex Willd.) Tardieu
