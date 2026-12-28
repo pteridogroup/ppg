@@ -1,1 +1,58 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-1000069891,Tomophyllum warburgii,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0001337989,2024-08-13,2026-12-28
+modify,wfo-1000069890,Tomophyllum themelioides,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069889,Tomophyllum terpsichoroides,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069888,Tomophyllum plicatum,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069887,Tomophyllum dissitum,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069886,Tomophyllum daymanense,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069885,Tomophyllum cumingii,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069180,Oreogrammitis katoi,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0000145382,2024-08-13,2026-12-27
+modify,wfo-1000069176,Oreogrammitis gibbsiae,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000023874,2024-08-13,2026-12-27
+modify,wfo-0000145303,Grammitis stipitata,Brownlie,species,NA,NA,"Nova Hedwigia, Beih. 55: 345 (1977)",synonym,wfo-0000145345,2022-04-16,2026-12-27
+modify,wfo-0001423176,Grammitis kjellbergii,(C.Chr.) Christenh.,species,NA,valid,Global Fl. 4: 45 (2018),synonym,wfo-0001283512,2022-04-16,2026-12-27
+modify,wfo-0001283511,Polypodium kjellbergii,C.Chr.,species,NA,NA,Bot. Jahrb. Syst. 66(1): 63 (1933),synonym,wfo-0001283512,2022-04-16,2026-12-27
+drop,wfo-1200107271,Polypodium delicatulum,Mazé,species,NA,NA,NA,synonym,wfo-0001329180,2024-09-16,2024-12-16
+modify,wfo-0001113615,Ctenopteris delicatula,(M.Martens & Galeotti) J.Sm.,species,NA,NA,Bot. Voy. Herald [Seemann] 6: 227 (1854),synonym,wfo-0001329180,2022-04-16,2026-12-27
+modify,wfo-0000149377,Polypodium deliculatum,M.Martens & Galeotti,species,NA,NA,"Nouv. Mém. Acad. Roy. Sci. Bruxelles 15: 35, t. 7 (1842)",synonym,wfo-0001329180,2022-04-16,2026-12-27
+modify,wfo-0001112987,Polypodium delicatulum,M.Martens & Galeotti,species,NA,NA,Nouv. Mém. Acad. Roy. Sci. Bruxelles 15(5): 35 (1842),synonym,wfo-0001329180,2022-04-16,2026-12-27
+modify,wfo-0000145077,Ctenopteris subscabra,(Klotzsch) J.Sm.,species,NA,NA,Hist. Fil. 185 (1875),synonym,wfo-0001329181,2022-04-16,2026-12-27
+drop,wfo-1000073626,Gymnogramma sinuata,T.Moore ex Benth.,species,NA,NA,Ann. Bot. (Oxford) 5: 483 (1891),synonym,wfo-0001125096,2024-09-13,2024-12-16
+modify,wfo-0001327701,Gymnogramma sinuata,T.Moore ex Baker,species,NA,NA,Ann. Bot. (Oxford) 5(4): 483. 1891 [Nov 1891],synonym,wfo-0001125096,2022-04-16,2026-12-27
+modify,wfo-0001108612,Polypodium beaumontii,Léperv. ex Kuhn,species,NA,NA,"Filic. Afr. [Kuhn] 146, 209 (1868)",synonym,wfo-0001276534,2022-04-16,2026-12-27
+modify,wfo-0001119012,Grammitis campbellii,(Baker) Proctor,species,NA,valid,Ferns Jamaica 567 (1985),synonym,wfo-0001119008,2022-04-16,2026-12-27
+modify,wfo-0001119011,Glyphotaenium campbellii,(Baker) Copel.,species,NA,NA,Gen. Fil. [Copeland] 212 (1947),synonym,wfo-0001119008,2022-04-16,2026-12-27
+modify,wfo-0001125099,Goniopteris crispata,(J.Sm.) T.Moore,species,NA,NA,Index Fil. (T.Moore) 2: lxxii (1857),synonym,wfo-0001121818,2022-04-16,2026-12-27
+modify,wfo-0001121822,Polypodium crispatum,L.,species,NA,NA,Sp. Pl. 2: 1080 (1753),unchecked,NA,2022-04-16,2026-12-27
+modify,wfo-1000071973,Polypodium villosum,Fée,species,NA,NA,Crypt. Vasc. Brésil 2: 54 (1873),synonym,wfo-1000075016,2024-09-12,2026-12-27
+modify,wfo-0001118574,Zygophlebia mathewsii,(Kunze ex Mett.) L.E.Bishop,species,NA,NA,Amer. Fern J. 79(3): 108 (1989),synonym,wfo-1000032108,2022-04-16,2026-12-27
+modify,wfo-0001349755,Glyphotaenium percrassa,(Baker) Copel.,species,NA,NA,NA,synonym,wfo-0001121817,2022-04-16,2026-12-27
+modify,wfo-0001121825,Glyphotaenium percrassum,(Baker) Copel.,species,NA,NA,Gen. Fil. : 212 (1947),synonym,wfo-0001121817,2022-04-16,2026-12-27
+modify,wfo-0001118578,Polypodium sectifrons,Kunze ex Mett.,species,NA,NA,"Abh. Senckenberg. Naturf. Ges. 2(1): 99, t.2, f.3, 4. 1856 ; & Uber einige Farngattungen 99. 1857",synonym,wfo-1000032109,2022-04-16,2026-12-27
+modify,wfo-0001108652,Polypodium torulosum,Baker,species,NA,NA,"J. Linn. Soc., Bot. 16: 204 (1877)",synonym,wfo-1000032111,2022-04-16,2026-12-27
+modify,wfo-0000162796,Polypodium stenopterum,Baker,species,NA,NA,J. Bot. 26: 229 (1888),synonym,wfo-0001337377,2022-04-16,2026-12-27
+modify,wfo-0001232689,Polypodium stenopteron,Baker,species,NA,NA,J. Bot. 24: 183 (1886),synonym,wfo-0001337377,2022-04-16,2026-12-27
+modify,wfo-0000145023,Ctenopteris fuscata,(Blume) Kunze,species,NA,NA,Bot. Zeitung (Berlin) 4: 425 (1846),synonym,wfo-0000145097,2022-04-16,2026-12-27
+modify,wfo-0000145044,Ctenopteris micropaleata,Copel.,species,NA,superfluous,Gen. Fil. [Copeland] 219 (1947),synonym,wfo-0000145099,2022-04-16,2026-12-27
+modify,wfo-0000149952,Polypodium rufidulum,C.Chr.,species,NA,valid,"Index Filic., Suppl. Tert. 157 (1934)",synonym,wfo-0000145099,2022-04-16,2026-12-27
+modify,wfo-0000145068,Ctenopteris rufidula,(C.Chr.) Parris,species,NA,superfluous,Fern Gaz. 12(2): 118 (1980),synonym,wfo-0000145099,2022-04-16,2026-12-27
+modify,wfo-1000068332,Dasygrammitis kinabaluensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-27
+modify,wfo-1000068333,Dasygrammitis seramensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-27
+modify,wfo-0000149754,Polypodium nutans,Blume,species,NA,valid,Enum. Pl. Javae 2: 128 (1828),synonym,wfo-0000145499,2022-04-16,2026-12-27
+modify,wfo-1000068147,Ctenopterella fluvialis,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000083398,2024-08-13,2026-12-27
+modify,wfo-0000150840,Taenitis seminuda,(Willd.) Kuhn,species,NA,NA,Filic. Afr. 59 (1868),synonym,wfo-0001109540,2022-04-16,2026-12-27
+modify,wfo-0000145455,Pleurogramme graminifolia,(Hook.) C.Presl,species,NA,NA,Tent. Pterid. 223 (1836),synonym,wfo-0001109540,2022-04-16,2026-12-27
+modify,wfo-0001264069,Monogramma graminifolia,(Hook.) Hook.,species,NA,NA,Sp. Fil. [W. J. Hooker] 5: 125 (1864),synonym,wfo-0001109540,2022-04-16,2026-12-27
+modify,wfo-0001128570,Pleurogramme seminuda,(Willd.) J.Sm.,species,NA,NA,Hist. Fil. 178 (1875),synonym,wfo-0001109540,2022-04-16,2026-12-27
+modify,wfo-0001109540,Cochlidium seminudum,(Willd.) Maxon,species,wfo-4000008746,valid,Pter. Porto Rico 407 (1926),accepted,NA,2022-04-16,2026-12-27
+modify,wfo-1000070018,Xiphopteris duale,(Maxon) Vareschi,species,NA,superfluous,(1968),synonym,wfo-0001109541,2024-08-13,2026-12-27
+modify,wfo-0001108625,Xiphopteris orientalis,(Desv.) E.Fourn.,species,NA,NA,Compt. rendus 81: 1140 (1875),synonym,wfo-0001109541,2022-04-16,2026-12-27
+modify,wfo-0001108623,Asplenium serrulatum,(Sw.) Sw.,species,NA,NA,Fl. Ind. Occid. 3. 1607 (1806),synonym,wfo-0001109541,2022-04-16,2026-12-27
+modify,wfo-1000071870,Polypodium punctatum,(Raddi) Hook.,species,NA,NA,Sp. Fil. 4: 172 (1862),synonym,wfo-0001115706,2024-09-12,2026-12-27
+modify,wfo-0001221420,Grammitis pumila,(C.Chr.) Stolze,species,NA,NA,"Fieldiana, Bot. 32: 82 (1993)",synonym,wfo-0001115702,2022-04-16,2026-12-27
+modify,wfo-0000153753,Monogramma immersa,(Fée) Hook.,species,NA,superfluous,Sp. Fil. [W. J. Hooker] 5: 125 (1864),synonym,wfo-0001113447,2022-04-16,2026-12-27
+modify,wfo-0000145456,Pleurogramme immersa,Fée,species,NA,superfluous,1851,synonym,wfo-0001113447,2022-04-16,2026-12-27
+modify,wfo-0001128576,Pleurogramme furcata,(Desv.) J.Sm.,species,NA,NA,Hist. Fil. 178 (1875),synonym,wfo-0001115701,2022-04-16,2026-12-27
+modify,wfo-0001422533,Grammitis connellii,(Baker ex C.H.Wright) Christenh.,species,NA,valid,Global Fl. 4: 42 (2018),synonym,wfo-0001115715,2022-04-16,2026-12-27
+modify,wfo-1000068059,Calymmodon ledermannii,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000025907,2024-08-13,2026-12-27
+modify,wfo-1000068070,Calymmodon redactus,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000025907,2024-08-13,2026-12-27
+modify,wfo-1000068052,Calymmodon debilis,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000025907,2024-08-13,2026-12-27
