@@ -1,4 +1,41 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-1000071923,Polypodium sessilifolium,Hook.,species,NA,NA,"Sp. Fil. 4: 168, t. 272 (1862)",synonym,wfo-0001251400,2024-09-12,2026-12-29
+modify,wfo-0001126881,Polypodium sundaicum,C.Chr.,species,NA,valid,"Index Filic., Suppl. Tert. 160 (1934)",synonym,wfo-0000145427,2022-04-16,2026-12-29
+modify,wfo-0000145295,Grammitis setigera,(Blume) Ching,species,NA,NA,"Bull. Fan Mem. Inst. Biol., Bot. 10: 241 (1941)",synonym,wfo-1000033476,2022-04-16,2026-12-29
+modify,wfo-0000145294,Grammitis setigera,(Hook. & Arn.) J.Sm.,species,NA,valid,Hist. Fil. 181. 1875 (1875),synonym,wfo-0000145379,2022-04-16,2026-12-29
+modify,wfo-0000150173,Polypodium universum,Baker,species,NA,NA,Ann. Bot. (Oxford) 5: 464 (1891),synonym,wfo-0000145445,2022-04-16,2026-12-28
+modify,wfo-0000145399,Oreogrammitis murrayana,(C.Chr.) Parris,species,NA,valid,Gard. Bull. Singapore 58(2): 263 (2007),synonym,wfo-0000145441,2022-04-16,2026-12-28
+modify,wfo-1000068569,Grammitis solomonensis,Parris,species,NA,invalid,sp. nov. ined.,synonym,wfo-1000023875,2024-08-13,2026-12-28
+modify,wfo-1000069193,Oreogrammitis tidorensis,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000069182,2024-08-13,2026-12-28
+modify,wfo-1000069192,Oreogrammitis tenella,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000023875,2024-08-13,2026-12-28
+modify,wfo-1000069191,Oreogrammitis subtenuis,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000023875,2024-08-13,2026-12-28
+modify,wfo-1000069183,Oreogrammitis murudensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069170,Oreogrammitis celebica,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0000145425,2024-08-13,2026-12-28
+modify,wfo-1000069169,Oreogrammitis celata,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000023888,2024-08-13,2026-12-28
+modify,wfo-1000069172,Oreogrammitis distincta,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0000145440,2024-08-13,2026-12-28
+modify,wfo-1000069173,Oreogrammitis elata,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000023874,2024-08-13,2026-12-28
+modify,wfo-1000069174,Oreogrammitis exilis,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000023882,2024-08-13,2026-12-28
+modify,wfo-1000069178,Oreogrammitis incognita,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0000145420,2024-08-13,2026-12-28
+modify,wfo-1000069402,Prosaptia wobbensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069401,Prosaptia sulawesica,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069398,Prosaptia seramensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069397,Prosaptia rivularis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069396,Prosaptia repens,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069395,Prosaptia pinnata,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069394,Prosaptia novae-hiberniae,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069393,Prosaptia mulierum,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069392,Prosaptia morobensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069391,Prosaptia koitakiensis,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0001118078,2024-08-13,2026-12-28
+modify,wfo-1000069390,Prosaptia idenbergensis,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0001118611,2024-08-13,2026-12-28
+modify,wfo-1000069389,Prosaptia giluwensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069388,Prosaptia fungosa,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0000145498,2024-08-13,2026-12-28
+modify,wfo-1000069387,Prosaptia crenata,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069386,Prosaptia borneensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000069385,Prosaptia binaiyensis,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
+modify,wfo-1000070017,Xiphopterella major,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000067758,2024-08-13,2026-12-28
+modify,wfo-1000070016,Xiphopterella lenbrassii,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0000145591,2024-08-13,2026-12-28
+modify,wfo-1000070015,Xiphopterella corneri,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000067758,2024-08-13,2026-12-28
+modify,wfo-1000070014,Xiphopterella coriacea,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-1000067758,2024-08-13,2026-12-28
 modify,wfo-1000069891,Tomophyllum warburgii,Parris,species,NA,invalid,sp. nov. in prep.,synonym,wfo-0001337989,2024-08-13,2026-12-28
 modify,wfo-1000069890,Tomophyllum themelioides,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
 modify,wfo-1000069889,Tomophyllum terpsichoroides,Parris,species,NA,invalid,sp. nov. in prep.,unchecked,NA,2024-08-13,2026-12-28
