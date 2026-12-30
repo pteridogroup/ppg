@@ -1,4 +1,16 @@
 taxonID,scientificName,field,export,rhakhis
+wfo-0001116769,Diplazium nipponicum,scientificNameAuthorship,Tgawa,Tagawa
+wfo-1000071832,Polypodium papuanum,nomenclaturalStatus,illegitimate,NA
+wfo-1000071849,Polypodium politum,nomenclaturalStatus,illegitimate,NA
+wfo-0000145416,Oreogrammitis pseudolocellata,parentNameUsageID,wfo-4000027085,NA
+wfo-0000145416,Oreogrammitis pseudolocellata,taxonomicStatus,accepted,synonym
+wfo-0000145416,Oreogrammitis pseudolocellata,acceptedNameUsageID,NA,wfo-1000065386
+wfo-0000149249,Polypodium blumeanum,nomenclaturalStatus,NA,invalid
+wfo-0001118041,Polypodium sumatranum,taxonomicStatus,unchecked,synonym
+wfo-0001118041,Polypodium sumatranum,acceptedNameUsageID,NA,wfo-0000145435
+wfo-0001422472,Grammitis mneme,nomenclaturalStatus,valid,superfluous
+wfo-0000145309,Grammitis subspathulata,scientificNameAuthorship,Farw.,(Brack.) Farw.
+wfo-0000145309,Grammitis subspathulata,nomenclaturalStatus,NA,valid
 wfo-1000071923,Polypodium sessilifolium,nomenclaturalStatus,illegitimate,NA
 wfo-0001126881,Polypodium sundaicum,nomenclaturalStatus,NA,valid
 wfo-0000145295,Grammitis setigera,nomenclaturalStatus,illegitimate,NA

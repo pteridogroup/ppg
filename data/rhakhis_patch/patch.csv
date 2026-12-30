@@ -1,4 +1,12 @@
 op,taxonID,scientificName,scientificNameAuthorship,taxonRank,parentNameUsageID,nomenclaturalStatus,namePublishedIn,taxonomicStatus,acceptedNameUsageID,created,modified
+modify,wfo-0001116769,Diplazium nipponicum,Tagawa,species,wfo-4000011939,valid,Acta Phytotax. Geobot. 2(3): 197 (1933),accepted,NA,2022-04-16,2026-12-30
+modify,wfo-1000071832,Polypodium papuanum,Ridl.,species,NA,NA,"Trans. Linn. Soc. London, Bot. 9: 260 (1916)",synonym,wfo-0000145410,2024-09-12,2026-12-29
+modify,wfo-1000071849,Polypodium politum,Brause,species,NA,NA,Bot. Jahrb. Syst. 56: 185 (1920),synonym,wfo-0000145415,2024-09-12,2026-12-29
+modify,wfo-0000145416,Oreogrammitis pseudolocellata,(Parris) Parris,species,NA,valid,Gard. Bull. Singapore 58(2): 266 (2007),synonym,wfo-1000065386,2022-04-16,2026-12-29
+modify,wfo-0000149249,Polypodium blumeanum,C.Presl,species,NA,invalid,Tent. Pterid. 290. 1836 (1836),synonym,wfo-0000145435,2022-04-16,2026-12-29
+modify,wfo-0001118041,Polypodium sumatranum,Baker,species,NA,NA,J. Bot. 18: 214 (1880),synonym,wfo-0000145435,2022-04-16,2026-12-29
+modify,wfo-0001422472,Grammitis mneme,Christenh.,species,NA,superfluous,Global Fl. 4: 46 (2018),synonym,wfo-0000145434,2022-04-16,2026-12-29
+modify,wfo-0000145309,Grammitis subspathulata,(Brack.) Farw.,species,NA,valid,Amer. Midl. Naturalist 12: 294 (1931),synonym,wfo-0000145434,2022-04-16,2026-12-29
 modify,wfo-1000071923,Polypodium sessilifolium,Hook.,species,NA,NA,"Sp. Fil. 4: 168, t. 272 (1862)",synonym,wfo-0001251400,2024-09-12,2026-12-29
 modify,wfo-0001126881,Polypodium sundaicum,C.Chr.,species,NA,valid,"Index Filic., Suppl. Tert. 160 (1934)",synonym,wfo-0000145427,2022-04-16,2026-12-29
 modify,wfo-0000145295,Grammitis setigera,(Blume) Ching,species,NA,NA,"Bull. Fan Mem. Inst. Biol., Bot. 10: 241 (1941)",synonym,wfo-1000033476,2022-04-16,2026-12-29
